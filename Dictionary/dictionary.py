@@ -210,15 +210,15 @@ my_dict = {
 
 
 # -------------- Dictionary Comprehension ----------------
-import random
-# new_dict = {new_key:new_value for item(key,value) in list(dict.items) if condition}
+# import random
+# # new_dict = {new_key:new_value for item(key,value) in list(dict.items) if condition}
 
-city_names = ['Paris','London', 'Rome', 'Berlin']
-city_temps = {city: random.randint(20, 30) for city in city_names}
-print(city_temps)   # {'Paris': 24, 'London': 25, 'Rome': 21, 'Berlin': 28}
+# city_names = ['Paris','London', 'Rome', 'Berlin']
+# city_temps = {city: random.randint(20, 30) for city in city_names}
+# print(city_temps)   # {'Paris': 24, 'London': 25, 'Rome': 21, 'Berlin': 28}
 
 
-above_25 = {city: temp for (city,temp) in city_temps.items() if temp>25}
-print(above_25) # {'Paris': 29, 'London': 30}
+# above_25 = {city: temp for (city,temp) in city_temps.items() if temp>25}
+# print(above_25) # {'Paris': 29, 'London': 30}
 
 
