@@ -7,11 +7,13 @@
 # print(count_word_frequency(words)) 
 
 def merge_dicts(dict1, dict2):
-    dict3 = dict1
-    dict1.update(dict2)
-
-    dict4 = {key:value for key,value in enumerate(dict3)}
-    return dict4
+    dict3 = dict()
+    for key,values in enumerate(dict1):
+        if values not in dict2:
+            dict3.update(values)
+        dict3[key] = dict1[key]+dict2[key]
+    return dict3
+        
      
 
 dict1 = {'a': 1, 'b': 2, 'c': 3}
