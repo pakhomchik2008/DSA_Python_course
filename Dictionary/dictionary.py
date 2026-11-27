@@ -141,4 +141,13 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # print(my_dict.get('city')) 
 
 #items()
-my_dict.items()
+# print(my_dict.items())  # dict_items([('name', 'Edy'), ('age', 27), ('address', 'London')])
+
+#keys()
+# print(my_dict.keys())   #dict_keys(['name', 'age', 'address'])
+
+#popitem() return and removes an arbitary element
+# print(my_dict.popitem())    #('address', 'London')
+# print(my_dict)
+
+#setdefault() method return the value of key if key in the dictioary if not inserts key with the value
