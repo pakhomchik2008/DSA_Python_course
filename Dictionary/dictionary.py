@@ -122,7 +122,23 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # print(my_dict)
 
 #copy()
-dict = my_dict.copy()   # initialized a copy
-print(dict)
+# dict = my_dict.copy()   # initialized a copy
+# print(dict)
 
-# fromkeys() method
+# # fromkeys() method
+# new_dict = {}.fromkeys([1,2,3],0)
+# print(new_dict) # {1: 0, 2: 0, 3: 0}
+
+# new_dict1 = {}.fromkeys([1,2,3])
+# print(new_dict1)    # {1: None, 2: None, 3: None}
+
+#get()
+#return value for specified key
+
+# print(my_dict.get('age',29)) #it return 27 because 'age' has 27 it ignores 29
+
+# print(my_dict.get('city',29)) 
+# print(my_dict.get('city')) 
+
+#items()
+my_dict.items()
