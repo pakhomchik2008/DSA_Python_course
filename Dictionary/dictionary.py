@@ -77,16 +77,28 @@
 
 
 # ------------------------------------------- Linear search -------------------------------
-my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+# my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 
 # del my_dict['age']
 # print(my_dict) #age key is deleted  --------->O(1)
 
-removed_element = my_dict.pop('age')
-print(removed_element)
+# removed_element = my_dict.pop('age')
+# print(removed_element)
 
+# removed_element = my_dict.pop('ageSSSSS',None) # it is not dound so it will return None(or whatever) --->O(1)
+# print(removed_element)
 #Space complexity -->O(1)
 
+
+# removed_element1 = my_dict.popitem()
+# print(removed_element)
+# print(my_dict)
+
+# my_dict.clear() #Clears everything
+# print(my_dict)
+
+# Time complexity -> O(n)
+# Space complexity ->O(1)
 
 
 # def searchDict(dict,value):
@@ -100,4 +112,12 @@ print(removed_element)
 
 # Time complexity ----> O(n)
 # Space complexity ---> O(1)
+
+# ---------------------------------------- Dictionary Method -----------------------------
+
+my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+
+#clear()
+# my_dict.clear()
+# print(my_dict)
 
