@@ -168,12 +168,12 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # --------------------------- Dictionary Operations / build in functions ---------------------------
 
 my_dict = {
-    3:'three',
-    5:'five',
-    9:'nine',
-    2:'two',
-    1:'one',
-    4:'four'
+    0:'three',
+    1:'five',
+    18:'nine',
+    25:'two',
+    0:'one',
+    0:'four'
 }
 
 # print(0 in my_dict)
@@ -191,4 +191,11 @@ my_dict = {
 # All Keys are tRue - True
 #All keys are false - false
 # one key is true - false
+# One key is true - true
+
+#any()
+# 1.All keys true - True
+# 2.all keys false - false
+
+print(any(my_dict))
 
