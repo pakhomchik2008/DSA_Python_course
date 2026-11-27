@@ -124,3 +124,5 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 #copy()
 dict = my_dict.copy()   # initialized a copy
 print(dict)
+
+# fromkeys() method
