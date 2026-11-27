@@ -50,15 +50,24 @@
 
 # engToSp = {'one':'uno',}
 
-my_dict = {'name':'Edy', 'age': 26,}
-my_dict['age'] = 27 #updating an element
-print(my_dict)  #{'name': 'Edy', 'age': 27}
+# my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+# my_dict['age'] = 27 #updating an element
+# print(my_dict)  #{'name': 'Edy', 'age': 27}
 
 # Time complexity: O(1)
 # Space compelxity O(1)
 
 # Addition
-my_dict['address'] = 'London'
-print(my_dict)  #{'name': 'Edy', 'age': 27, 'address': 'London'}
+# my_dict['address'] = 'London'
+# print(my_dict)  #{'name': 'Edy', 'age': 27, 'address': 'London'}
 # Time complexity: O(1)
 # Space complexity: amortized O(1)
+
+
+my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+
+def traverseDict(dict):
+    for key in dict:
+        print(key,dict[key])
+
+traverseDict(my_dict)
