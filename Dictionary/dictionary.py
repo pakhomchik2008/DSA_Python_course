@@ -151,3 +151,15 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # print(my_dict)
 
 #setdefault() method return the value of key if key in the dictioary if not inserts key with the value
+# print(my_dict.setdefault('name1','added'))
+# print(my_dict)  # {'name': 'Edy', 'age': 27, 'address': 'London', 'name1': 'added'} it is added in the end
+
+# pop() - removes and return last element
+# print(my_dict.pop('1','not'))
+
+# values() - returns a view object that displays a list object in the dictionary
+# print(my_dict.values()) #dict_values(['Edy', 27, 'London'])
+
+# update() - updates dict w an element from another object if the kry is in the dictionary
+my_dict.update()
+
