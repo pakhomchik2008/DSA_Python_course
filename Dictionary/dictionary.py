@@ -181,3 +181,6 @@ my_dict = {
 
 # but if we want to check the value?
 # print('three' in my_dict.values())
+
+# len()
+print(len(my_dict)) # it is taken each pair as a 1 element
