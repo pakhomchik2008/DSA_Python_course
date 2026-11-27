@@ -9,7 +9,8 @@
 def merge_dicts(dict1, dict2):
     result = dict1.copy()
     for key,value in dict2.items():
-        result[key] = result.get(key,0)+value
+        result[key] = result.get(key,0)
+    return result
 
 
 dict1 = {'a': 1, 'b': 2, 'c': 3}
