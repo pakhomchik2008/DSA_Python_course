@@ -64,13 +64,40 @@
 # Space complexity: amortized O(1)
 
 
-my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+# my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 
-def traverseDict(dict):
-    for key in dict:    
-        print(key,dict[key])    #------>O(1)
+# def traverseDict(dict):
+#     for key in dict:    
+#         print(key,dict[key])    #------>O(1)
 
-traverseDict(my_dict)
+# traverseDict(my_dict)
 
 # Time complexity --> O(n)
 # Space complexity --> O(1)
+
+
+# ------------------------------------------- Linear search -------------------------------
+my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+
+# del my_dict['age']
+# print(my_dict) #age key is deleted  --------->O(1)
+
+removed_element = my_dict.pop('age')
+print(removed_element)
+
+#Space complexity -->O(1)
+
+
+
+# def searchDict(dict,value):
+#     for k in dict:  #---------->O(n)
+#         if dict[k] == value:    # ---------> O(1)
+#             return k,value  #-------->O(1)
+#     return 'value does not exist'
+
+# print(searchDict(my_dict,value=27)) #('age', 27)
+# print(searchDict(my_dict,value=25))
+
+# Time complexity ----> O(n)
+# Space complexity ---> O(1)
+
