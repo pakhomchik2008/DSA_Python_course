@@ -221,4 +221,3 @@ my_dict = {
 # above_25 = {city: temp for (city,temp) in city_temps.items() if temp>25}
 # print(above_25) # {'Paris': 29, 'London': 30}
 
-
