@@ -196,6 +196,11 @@ my_dict = {
 #any()
 # 1.All keys true - True
 # 2.all keys false - false
+# print(any(my_dict))
 
-print(any(my_dict))
+# any([False, True, False])  # True
+# all([False, True, False])  # False
+
+# any([False, False, False]) # False
+# all([True, True, True])    # True
 
