@@ -205,4 +205,11 @@ my_dict = {
 # all([True, True, True])    # True
 
 #sorted()
-print(sorted(my_dict)) # list of sorted keys
+# print(sorted(my_dict)) # list of sorted keys
+
+
+
+# -------------- Dictionary Comprehension ----------------
+
+# new_dict = {new_key:new_value for item in list}
+
