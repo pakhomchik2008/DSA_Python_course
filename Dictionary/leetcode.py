@@ -1,8 +1,15 @@
 
-def count_word_frequency(words):
-    new_dict = {value: len(value) for value in words}
-    return new_dict
+# def count_word_frequency(words):
+#     new_dict = {value: len(value) for value in words}
+#     return new_dict
 
-words = ['apple', 'orange', 'banana', 'apple', 'orange', 'apple'] 
-print(count_word_frequency(words)) 
+# words = ['apple', 'orange', 'banana', 'apple', 'orange', 'apple'] 
+# print(count_word_frequency(words)) 
 
+def merge_dicts(dict1, dict2):
+    dict_3 = dict1.update(dict2)
+    return dict_3
+
+dict1 = {'a': 1, 'b': 2, 'c': 3}
+dict2 = {'b': 3, 'c': 4, 'd': 5}
+new_dict
