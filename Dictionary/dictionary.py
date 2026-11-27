@@ -188,4 +188,7 @@ my_dict = {
 # all() function
 # print(all(my_dict))    #Return True if bool(x) is True for all values x in the iterable. If the iterable is empty, return True.
 
+# All Keys are tRue - True
+#All keys are false - false
+# one key is true - false
 
