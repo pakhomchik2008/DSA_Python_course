@@ -168,7 +168,7 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # --------------------------- Dictionary Operations / build in functions ---------------------------
 
 my_dict = {
-    0:'three',
+    3:'three',
     5:'five',
     9:'nine',
     2:'two',
@@ -183,4 +183,9 @@ my_dict = {
 # print('three' in my_dict.values())
 
 # len()
-print(len(my_dict)) # it is taken each pair as a 1 element
+# print(len(my_dict)) # it is taken each pair as a 1 element
+
+# all() function
+# print(all(my_dict))    #Return True if bool(x) is True for all values x in the iterable. If the iterable is empty, return True.
+
+
