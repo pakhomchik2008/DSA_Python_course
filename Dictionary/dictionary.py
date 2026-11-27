@@ -218,7 +218,7 @@ city_temps = {city: random.randint(20, 30) for city in city_names}
 print(city_temps)   # {'Paris': 24, 'London': 25, 'Rome': 21, 'Berlin': 28}
 
 
-above_25 = {city: temp for (city,temp) in city_temps.items() if take>25}
-print(above_25)
+above_25 = {city: temp for (city,temp) in city_temps.items() if temp>25}
+print(above_25) # {'Paris': 29, 'London': 30}
 
 
