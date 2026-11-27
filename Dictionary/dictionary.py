@@ -166,3 +166,18 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # print(my_dict)
 
 # --------------------------- Dictionary Operations / build in functions ---------------------------
+
+my_dict = {
+    0:'three',
+    5:'five',
+    9:'nine',
+    2:'two',
+    1:'one',
+    4:'four'
+}
+
+# print(0 in my_dict)
+# print('three' in my_dict) # in operator work with they keys not with the values
+
+# but if we want to check the value?
+# print('three' in my_dict.values())
