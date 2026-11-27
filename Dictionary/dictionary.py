@@ -161,5 +161,8 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 # print(my_dict.values()) #dict_values(['Edy', 27, 'London'])
 
 # update() - updates dict w an element from another object if the kry is in the dictionary
-my_dict.update()
+# new_dict = {'a':1,'b':2,'c':3}
+# my_dict.update(new_dict)    # {'name': 'Edy', 'age': 27, 'address': 'London', 'a': 1, 'b': 2, 'c': 3}
+# print(my_dict)
 
+# --------------------------- Dictionary Operations / build in functions ---------------------------
