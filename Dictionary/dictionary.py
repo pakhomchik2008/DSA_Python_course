@@ -67,7 +67,9 @@
 my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 
 def traverseDict(dict):
-    for key in dict:
-        print(key,dict[key])
+    for key in dict:    
+        print(key,dict[key])    #------>O(1)
 
 traverseDict(my_dict)
+
+# Time complexity --> O(n)
