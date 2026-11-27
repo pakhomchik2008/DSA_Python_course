@@ -204,3 +204,5 @@ my_dict = {
 # any([False, False, False]) # False
 # all([True, True, True])    # True
 
+#sorted()
+print(sorted(my_dict)) # list of sorted keys
