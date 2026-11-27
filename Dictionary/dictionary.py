@@ -210,6 +210,12 @@ my_dict = {
 
 
 # -------------- Dictionary Comprehension ----------------
+import random
+# new_dict = {new_key:new_value for item(key,value) in list(dict.items) if condition}
 
-# new_dict = {new_key:new_value for item in list}
+city_names = ['Paris','London', 'Rome', 'Berlin']
+new_dict = {city: random.randint(20,30) for city in city_names}
+print(new_dict)
+
+
 
