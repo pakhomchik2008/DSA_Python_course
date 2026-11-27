@@ -5,3 +5,4 @@ def count_word_frequency(words):
 
 words = ['apple', 'orange', 'banana', 'apple', 'orange', 'apple'] 
 print(count_word_frequency(words)) 
+
