@@ -214,8 +214,11 @@ import random
 # new_dict = {new_key:new_value for item(key,value) in list(dict.items) if condition}
 
 city_names = ['Paris','London', 'Rome', 'Berlin']
-new_dict = {city: random.randint(20,30) for city in city_names}
-print(new_dict)
+city_temps = {city: random.randint(20, 30) for city in city_names}
+print(city_temps)   # {'Paris': 24, 'London': 25, 'Rome': 21, 'Berlin': 28}
 
+
+above_25 = {city: temp for (city,temp) in city_temps.items() if take>25}
+print(above_25)
 
 
