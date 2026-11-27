@@ -73,3 +73,4 @@ def traverseDict(dict):
 traverseDict(my_dict)
 
 # Time complexity --> O(n)
+# Space complexity --> O(1)
