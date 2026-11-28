@@ -70,14 +70,27 @@
 #     for key,value in my_dict.items():
 #         if 
 
-my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
+# --------------------------------------------------------------------------------
 
-for k,value in my_dict.items():
-    new_dict = dict()
-    print(k,value)
-    if lambda k, v: v % 2 == 0:
-        new_dict[k] = v
+# my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
+# new_dict = dict()
+# for k,v in my_dict.items():
+#     print(k,v)
+#     if 
+#         new_dict[k] = v
 
-print(new_dict) 
+# print(new_dict) 
 
 # filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0)
+
+def filter_dict(my_dict, condition):
+    new_dict = dict()
+    for k,v in my_dict.items():
+        if (condition == True):
+            new_dict[k] = v
+    return new_dict
+
+
+
+my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
+filtered_dict = filter_dict(my_dict, lambda k, v
