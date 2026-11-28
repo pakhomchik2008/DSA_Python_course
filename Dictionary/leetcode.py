@@ -48,8 +48,8 @@
 def reverse_dict(my_dict):
     new_dict = dict()
     for key,value in my_dict.items():
-        new_dict.update(value,key)
+        new_dict[value] = key
     return new_dict
 
 my_dict = {'a': 1, 'b': 2, 'c': 3}
-reverse_dict(my_dict)
+print(reverse_dict(my_dict))
