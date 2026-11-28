@@ -32,11 +32,15 @@
 
 def max_value_key(my_dict):
     max = 0
+    max_key = ''
     for key,item in my_dict.items():
         if max<item:
             max = item
+            max_key = key
+    return max_key
+
     
 
 my_dict = {'a': 5, 'b': 9, 'c': 2}
 # print(my_dict = 5)
-max_value_key(my_dict)
+print(max_value_key(my_dict))
