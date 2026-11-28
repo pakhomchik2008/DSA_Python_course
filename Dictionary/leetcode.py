@@ -103,7 +103,8 @@
 
         
 def check_same_frequency(list1, list2):
-    return li
+    return {k:v for k,v in list1}
+
     
 
 
