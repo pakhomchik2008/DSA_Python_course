@@ -8,5 +8,7 @@
 # -----------------------------------------------------------------------
 
 newTuple= 'a','b','c','d','e'
-newTuple = ()
-print(newTuple)
+newTuple1 = ('a','b','c','d')
+newTuple2 = ('a')
+print(newTuple1)
+print(newTuple2)
