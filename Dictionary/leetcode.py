@@ -13,10 +13,29 @@
 #     return result
 
 
-dict1 = {'a': 1, 'b': 2, 'c': 3}
-dict2 = {'b': 3, 'c': 4, 'd': 5}
-# print(merge_dicts(dict1,dict2)) 
+# dict1 = {'a': 1, 'b': 2, 'c': 3}
+# dict2 = {'b': 3, 'c': 4, 'd': 5}
+# # print(merge_dicts(dict1,dict2)) 
 
-result = dict1.copy()
-print(result.get('b',0)+2)
+# result = dict1.copy()
+# print(result.get('b',0)+2)
 
+# def merge_dicts(dict1, dict2):
+#     dict3 = dict1.copy()
+#     for key,value in dict2.items():
+#         dict3[key] = dict3.get(key,0)+value
+
+
+# dict1 = {'a': 1, 'b': 2, 'c': 3}
+# dict2 = {'b': 3, 'c': 4, 'd': 5}
+# merge_dicts(dict1, dict2)
+
+def max_value_key(my_dict):
+    max = 0
+    for key,item in my_dict.items():
+        if max<item:
+            max = item
+    return my_dict[item]
+
+my_dict = {'a': 5, 'b': 9, 'c': 2}
+max_value_key(my_dict)
