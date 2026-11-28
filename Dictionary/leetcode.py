@@ -35,7 +35,7 @@ def max_value_key(my_dict):
     for key,item in my_dict.items():
         if max<item:
             max = item
-    print(max)
+    
 
 my_dict = {'a': 5, 'b': 9, 'c': 2}
 # print(my_dict = 5)
