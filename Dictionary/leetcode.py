@@ -46,9 +46,12 @@
 # # print(my_dict = 5)
 # print(max_value_key(my_dict))
 def reverse_dict(my_dict):
-    new_dict = dict()
-    for key,value in my_dict.items():
-        new_dict[value] = key
+    # new_dict = dict()
+    # for key,value in my_dict.items():
+    #     new_dict[value] = key
+    # return new_dict
+
+    new_dict = {v:k for k,v in my_dict.items()}
     return new_dict
 
 my_dict = {'a': 1, 'b': 2, 'c': 3}
