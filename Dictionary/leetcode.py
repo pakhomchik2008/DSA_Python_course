@@ -83,16 +83,28 @@
 
 # filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0)
 
-def filter_dict(my_dict, condition):
-    new_dict = dict()
-    for k,v in my_dict.items():
-        if condition(k,v):
-            new_dict[k]=v
-    return new_dict
+# def filter_dict(my_dict, condition):
+#     new_dict = dict()
+#     for k,v in my_dict.items():
+#         if condition(k,v):
+#             new_dict[k]=v
+#     return new_dict
+
+
+# def filter_dict(my_dict, condition):
+#     return {k: v for k, v in my_dict.items() if condition(k, v)}     
+
+# my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
+# filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0) 
+# print(filtered_dict)
+
+# ------------------------------------------------------------------------------
+
+
         
+list1 = [1, 2, 3, 2, 1]
+list2 = [3, 1, 2, 1, 3]
 
-
-
-my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
-filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0) 
-print(filtered_dict)
+for item1 in list1:
+    for item2 in list2:
+        print(item1,item2)
