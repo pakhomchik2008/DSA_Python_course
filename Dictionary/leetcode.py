@@ -30,18 +30,26 @@
 # dict2 = {'b': 3, 'c': 4, 'd': 5}
 # merge_dicts(dict1, dict2)
 
-def max_value_key(my_dict):
-    return max(my_dict, key=my_dict.get)
-    # max = 0
-    # max_key = ''
-    # for key,item in my_dict.items():
-    #     if max<item:
-    #         max = item
-    #         max_key = key
-    # return max_key
+# def max_value_key(my_dict):
+#     return max(my_dict, key=my_dict.get)
+#     # max = 0
+#     # max_key = ''
+#     # for key,item in my_dict.items():
+#     #     if max<item:
+#     #         max = item
+#     #         max_key = key
+#     # return max_key
 
     
 
-my_dict = {'a': 5, 'b': 9, 'c': 2}
-# print(my_dict = 5)
-print(max_value_key(my_dict))
+# my_dict = {'a': 5, 'b': 9, 'c': 2}
+# # print(my_dict = 5)
+# print(max_value_key(my_dict))
+def reverse_dict(my_dict):
+    new_dict = dict()
+    for key,value in my_dict.items():
+        new_dict.update(value,key)
+    return new_dict
+
+my_dict = {'a': 1, 'b': 2, 'c': 3}
+reverse_dict(my_dict)
