@@ -102,9 +102,19 @@
 
 
         
-list1 = [1, 2, 3, 2, 1]
-list2 = [3, 1, 2, 1, 3]
+def check_same_frequency(list1, list2):
+    new_dict = dict()
+    new_dict2 = dict()
+    for i in list1:
+        new_dict[i] = new_dict.get(i,0)+1
+    for j in list2:
+        new_dict2[j] = new_dict.get(j,0)+1
+    if new_dict==new_dict2:
+        return True
+    return False
 
-for item1 in list1:
-    for item2 in list2:
-        print(item1,item2)
+
+list1 = [1, 2, 3, 2, 1]
+list2 = [1, 2, 3, 2, 1]
+print(check_same_frequency(list1, list2))
+
