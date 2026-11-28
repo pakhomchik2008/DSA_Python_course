@@ -31,13 +31,14 @@
 # merge_dicts(dict1, dict2)
 
 def max_value_key(my_dict):
-    max = 0
-    max_key = ''
-    for key,item in my_dict.items():
-        if max<item:
-            max = item
-            max_key = key
-    return max_key
+    return max(my_dict, key=my_dict.get)
+    # max = 0
+    # max_key = ''
+    # for key,item in my_dict.items():
+    #     if max<item:
+    #         max = item
+    #         max_key = key
+    # return max_key
 
     
 
