@@ -14,3 +14,6 @@ newT = tuple('abcde')
 print(newTuple1)
 print(newTuple2)
 print(newT)         # ('a', 'b', 'c', 'd', 'e')
+
+# time complexity O(1)
+# Space complexity: O(n)
