@@ -86,11 +86,13 @@
 def filter_dict(my_dict, condition):
     new_dict = dict()
     for k,v in my_dict.items():
-        if (condition == True):
-            new_dict[k] = v
+        if condition(k,v):
+            new_dict[k]=v
     return new_dict
+        
 
 
 
 my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
-filtered_dict = filter_dict(my_dict, lambda k, v
+filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0) 
+print(filtered_dict)
