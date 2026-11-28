@@ -1,4 +1,4 @@
-
+# --------------------------------------------------------------------------------
 # def count_word_frequency(words):
 #     new_dict = {value: len(value) for value in words}
 #     return new_dict
@@ -6,6 +6,7 @@
 # words = ['apple', 'orange', 'banana', 'apple', 'orange', 'apple'] 
 # print(count_word_frequency(words)) 
 
+# --------------------------------------------------------------------------------
 # def merge_dicts(dict1, dict2):
 #     result = dict1.copy()
 #     for key,value in dict2.items():
@@ -20,6 +21,8 @@
 # result = dict1.copy()
 # print(result.get('b',0)+2)
 
+
+# --------------------------------------------------------------------------------
 # def merge_dicts(dict1, dict2):
 #     dict3 = dict1.copy()
 #     for key,value in dict2.items():
@@ -30,6 +33,7 @@
 # dict2 = {'b': 3, 'c': 4, 'd': 5}
 # merge_dicts(dict1, dict2)
 
+# --------------------------------------------------------------------------------
 # def max_value_key(my_dict):
 #     return max(my_dict, key=my_dict.get)
 #     # max = 0
@@ -45,14 +49,35 @@
 # my_dict = {'a': 5, 'b': 9, 'c': 2}
 # # print(my_dict = 5)
 # print(max_value_key(my_dict))
-def reverse_dict(my_dict):
-    # new_dict = dict()
-    # for key,value in my_dict.items():
-    #     new_dict[value] = key
-    # return new_dict
 
-    new_dict = {v:k for k,v in my_dict.items()}
-    return new_dict
+# --------------------------------------------------------------------------------
 
-my_dict = {'a': 1, 'b': 2, 'c': 3}
-print(reverse_dict(my_dict))
+# def reverse_dict(my_dict):
+#     # new_dict = dict()
+#     # for key,value in my_dict.items():
+#     #     new_dict[value] = key
+#     # return new_dict
+
+#     new_dict = {v:k for k,v in my_dict.items()}
+#     return new_dict
+
+# my_dict = {'a': 1, 'b': 2, 'c': 3}
+# print(reverse_dict(my_dict))
+
+# --------------------------------------------------------------------------------
+
+# def filter_dict(my_dict, condition):
+#     for key,value in my_dict.items():
+#         if 
+
+my_dict = {'a': 1, 'b': 2, 'c': 3, 'd': 4} 
+
+for k,value in my_dict.items():
+    new_dict = dict()
+    print(k,value)
+    if lambda k, v: v % 2 == 0:
+        new_dict[k] = v
+
+print(new_dict) 
+
+# filtered_dict = filter_dict(my_dict, lambda k, v: v % 2 == 0)

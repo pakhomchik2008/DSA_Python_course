@@ -115,7 +115,7 @@
 
 # ---------------------------------------- Dictionary Method -----------------------------
 
-my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
+# my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 
 #clear()
 # my_dict.clear()
@@ -167,14 +167,14 @@ my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
 
 # --------------------------- Dictionary Operations / build in functions ---------------------------
 
-my_dict = {
-    0:'three',
-    1:'five',
-    18:'nine',
-    25:'two',
-    0:'one',
-    0:'four'
-}
+# my_dict = {
+#     0:'three',
+#     1:'five',
+#     18:'nine',
+#     25:'two',
+#     0:'one',
+#     0:'four'
+# }
 
 # print(0 in my_dict)
 # print('three' in my_dict) # in operator work with they keys not with the values
