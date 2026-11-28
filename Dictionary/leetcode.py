@@ -103,15 +103,8 @@
 
         
 def check_same_frequency(list1, list2):
-    new_dict = dict()
-    new_dict2 = dict()
-    for i in list1:
-        new_dict[i] = new_dict.get(i,0)+1
-    for j in list2:
-        new_dict2[j] = new_dict.get(j,0)+1
-    if new_dict==new_dict2:
-        return True
-    return False
+    return li
+    
 
 
 list1 = [1, 2, 3, 2, 1]
