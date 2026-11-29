@@ -130,3 +130,10 @@ print(myTuple+myTuple1)
 # - iterating through a tuple is faster than with list
 # - tuples that contain immutable elements can be used as a key for a dictionary
 # - if u have data taht doesnt change, implementing it as a tuple will guarantee that it remains write-protected
+ 
+# -------------------------------------------------------------------------------
+
+init_tuple_a = 1, 2
+init_tuple_b = (3, 4)
+ 
+[print(sum(x)) for x in [init_tuple_a + init_tuple_b]]
