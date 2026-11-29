@@ -110,8 +110,14 @@ tuple1 = 0,1,2,3,4,5,6,7
 # print(list1)
 
 # tuple -------------------------------------
-tuple1[1]=3
-print(tuple1) # we cannot change it is immutable
-tuple1 = 7,8,9,0 # we can reasing
-print(tuple1)
-del tuple1[0] # it is not possible
+# tuple1[1]=3
+# print(tuple1) # we cannot change it is immutable
+# tuple1 = 7,8,9,0 # we can reasing
+# print(tuple1)
+# del tuple1[0] # it is not possible
+
+# - Tuples can be stored in Lists
+# - Lists can be stored in Tuples
+
+list1 = [(1,2),(9,0),(3,4)]
+print(list1)
