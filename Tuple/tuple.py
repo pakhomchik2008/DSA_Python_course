@@ -123,7 +123,7 @@ list1 = [(1,2),(9,0),(3,4)]
 tuple1 = ([1,2],[3,4],[5,6])
 tuple2 = ((1,2),(3,4),(5,6))
 print(list1)
-print(tuple1)
+print(len(tuple1))
 print(tuple2)
 # both tuples and lists can be nested
 # - we generally use tuples for different data types and lists for similar data types
