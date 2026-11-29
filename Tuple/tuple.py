@@ -126,3 +126,7 @@ print(list1)
 print(tuple1)
 print(tuple2)
 # both tuples and lists can be nested
+# - we generally use tuples for different data types and lists for similar data types
+# - iterating through a tuple is faster than with list
+# - tuples that contain immutable elements can be used as a key for a dictionary
+# - if u have data taht doesnt change, implementing it as a tuple will guarantee that it remains write-protected
