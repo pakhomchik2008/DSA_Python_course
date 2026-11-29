@@ -47,22 +47,29 @@
 # -----------------------------------------------------------------------
 
 # Search for an element in tuple
-newTuple = ('a','b','c','d','e')
-print('a' in newTuple)
-print('f' in newTuple)
-# Time complexity -> O(n)
+# newTuple = ('a','b','c','d','e')
+# print('a' in newTuple)
+# print('f' in newTuple)
+# # Time complexity -> O(n)
 
-# index method
-print(newTuple.index('c'))
-# Time complexity -> O(n)
+# # index method
+# print(newTuple.index('c'))
+# # Time complexity -> O(n)
 
-# custom way
-def searchTuple(p_tuple,element):
-    for i in range(0,len(p_tuple)):
-        if p_tuple[i] == element:
-            return f'the element is found at {i} index'
-    return 'The element is not found'
+# # custom way
+# def searchTuple(p_tuple,element):
+#     for i in range(0,len(p_tuple)):
+#         if p_tuple[i] == element:
+#             return f'the element is found at {i} index'
+#     return 'The element is not found'
 
-print(searchTuple(newTuple,'b'))
+# print(searchTuple(newTuple,'b'))
 # Time complexity -> O(n)
 # Space complexity -> O(1)
+
+# -----------------------------------------------------------------------
+
+#concatination
+myTuple = (1,4,3,2,5)
+myTuple1 = (1,2,6,9,8,7)
+print(myTuple+myTuple1)
