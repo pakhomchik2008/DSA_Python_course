@@ -9,8 +9,9 @@
 
 newTuple= 'a','b','c','d','e'
 newTuple1 = ('a','b','c','d')
-newTuple2 = ('a','b')
+newTuple2 = ('a',)
 newT = tuple('abcde')
+
 print(newTuple1)
 print(newTuple2)
 print(newT)         # ('a', 'b', 'c', 'd', 'e')
