@@ -120,4 +120,6 @@ tuple1 = 0,1,2,3,4,5,6,7
 # - Lists can be stored in Tuples
 
 list1 = [(1,2),(9,0),(3,4)]
+tuple1 = ([1,2],[3,4],[5,6])
 print(list1)
+print(tuple1)
