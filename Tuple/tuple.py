@@ -22,9 +22,46 @@
 # -----------------------------------------------------------------------
 
 # how to access eements of tuple
-newTuple = ('a','b','c','d','e')
+# newTuple = ('a','b','c','d','e')
 
-print(newTuple[1]) 
-print(newTuple[-1])
-print(newTuple[1:3]) # from 1 to 2 element
-print(newTuple[0:3])
+# # newTuple[0] = 'f' #errors, tuples are immutable
+# print(newTuple[1]) 
+# print(newTuple[-1])
+# print(newTuple[1:3]) # from 1 to 2 element
+# print(newTuple[0:3])
+
+# -----------------------------------------------------------------------
+# how to traverse a tuple
+
+# newTuple = ('a','b','c','d','e')
+
+# for i in newTuple:
+#     print(i)
+
+# for i in range(len(newTuple)):  # by index
+#     print(newTuple[i])
+
+# Time compelxity - O(n)
+# Space complexity - O(1)
+
+# -----------------------------------------------------------------------
+
+# Search for an element in tuple
+newTuple = ('a','b','c','d','e')
+print('a' in newTuple)
+print('f' in newTuple)
+# Time complexity -> O(n)
+
+# index method
+print(newTuple.index('c'))
+# Time complexity -> O(n)
+
+# custom way
+def searchTuple(p_tuple,element):
+    for i in range(0,len(p_tuple)):
+        if p_tuple[i] == element:
+            return f'the element is found at {i} index'
+    return 'The element is not found'
+
+print(searchTuple(newTuple,'b'))
+# Time complexity -> O(n)
