@@ -121,5 +121,8 @@ tuple1 = 0,1,2,3,4,5,6,7
 
 list1 = [(1,2),(9,0),(3,4)]
 tuple1 = ([1,2],[3,4],[5,6])
+tuple2 = ((1,2),(3,4),(5,6))
 print(list1)
 print(tuple1)
+print(tuple2)
+# both tuples and lists can be nested
