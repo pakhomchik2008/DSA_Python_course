@@ -69,11 +69,11 @@
 
 # -----------------------------------------------------------------------
 
-# myTuple = (1,4,3,2,5)
-# myTuple1 = (1,2,6,9,8,7)
+myTuple = (1,4,3,2,5)
+myTuple1 = (1,2,6,9,8,7)
 
-# #concatination
-# print(myTuple+myTuple1)
+#concatination
+print(myTuple+myTuple1)
 
 # # start operator
 # print(myTuple * 4)
@@ -99,8 +99,8 @@
 
 # ---------------------------------- Tuple vs List -----------------------
 
-list1 = [0,1,2,3,4,5,6,7]
-tuple1 = 0,1,2,3,4,5,6,7
+# list1 = [0,1,2,3,4,5,6,7]
+# tuple1 = 0,1,2,3,4,5,6,7
 
 # list -----------------------------------
 # list1[1] = 3
@@ -119,12 +119,12 @@ tuple1 = 0,1,2,3,4,5,6,7
 # - Tuples can be stored in Lists
 # - Lists can be stored in Tuples
 
-list1 = [(1,2),(9,0),(3,4)]
-tuple1 = ([1,2],[3,4],[5,6])
-tuple2 = ((1,2),(3,4),(5,6))
-print(list1)
-print(len(tuple1))
-print(tuple2)
+# list1 = [(1,2),(9,0),(3,4)]
+# tuple1 = ([1,2],[3,4],[5,6])
+# tuple2 = ((1,2),(3,4),(5,6))
+# print(list1)
+# print(len(tuple1))
+# print(tuple2)
 # both tuples and lists can be nested
 # - we generally use tuples for different data types and lists for similar data types
 # - iterating through a tuple is faster than with list
