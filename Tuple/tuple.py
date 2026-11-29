@@ -69,7 +69,32 @@
 
 # -----------------------------------------------------------------------
 
-#concatination
 myTuple = (1,4,3,2,5)
 myTuple1 = (1,2,6,9,8,7)
+
+#concatination
 print(myTuple+myTuple1)
+
+# start operator
+print(myTuple * 4)
+
+# in - whether exist or no
+print(4 in myTuple)
+
+# count() method
+print(myTuple(2))
+
+#index() method
+print(myTuple.index(4))
+
+# len() method
+print(len(myTuple))
+
+# max() and min() method
+print(max(myTuple1))
+print(min(myTuple1))
+
+# tuple() method (list to tuple)
+print(tuple([1,2,3,4]))
+
+# ---------------------------------- Tuple vs List -----------------------
