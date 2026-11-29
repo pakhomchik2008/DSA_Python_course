@@ -65,3 +65,4 @@ def searchTuple(p_tuple,element):
 
 print(searchTuple(newTuple,'b'))
 # Time complexity -> O(n)
+# Space complexity -> O(1)
