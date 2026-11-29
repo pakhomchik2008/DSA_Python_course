@@ -69,32 +69,43 @@
 
 # -----------------------------------------------------------------------
 
-myTuple = (1,4,3,2,5)
-myTuple1 = (1,2,6,9,8,7)
+# myTuple = (1,4,3,2,5)
+# myTuple1 = (1,2,6,9,8,7)
 
-#concatination
-print(myTuple+myTuple1)
+# #concatination
+# print(myTuple+myTuple1)
 
-# start operator
-print(myTuple * 4)
+# # start operator
+# print(myTuple * 4)
 
-# in - whether exist or no
-print(4 in myTuple)
+# # in - whether exist or no
+# print(4 in myTuple)
 
-# count() method
-print(myTuple(2))
+# # count() method
+# print(myTuple(2))
 
-#index() method
-print(myTuple.index(4))
+# #index() method
+# print(myTuple.index(4))
 
-# len() method
-print(len(myTuple))
+# # len() method
+# print(len(myTuple))
 
-# max() and min() method
-print(max(myTuple1))
-print(min(myTuple1))
+# # max() and min() method
+# print(max(myTuple1))
+# print(min(myTuple1))
 
-# tuple() method (list to tuple)
-print(tuple([1,2,3,4]))
+# # tuple() method (list to tuple)
+# print(tuple([1,2,3,4]))
 
 # ---------------------------------- Tuple vs List -----------------------
+
+list1 = [0,1,2,3,4,5,6,7]
+tuple1 = 0,1,2,3,4,5,6,7
+
+
+list1[1] = 3
+list1 = [7,6,5,4,3,2,1,0] # we can reasign 
+del list1[0]
+tuple1[1]=3
+
+print(list1)
