@@ -40,17 +40,19 @@
 
 # ------------------------------------------------------------------
 
-def get_diagonal(tup):
-    newt = tuple()
-    for i in tup:
-        newt.__add__(tup[i][i])
-    return newt
+# def get_diagonal(tup):
+#     newt = tuple()
+#     for i in tup:
+#         newt.__add__(tup[i][i])
+#     return newt
 
 
-input_tuple = (
-    (1, 2, 3),
-    (4, 5, 6),
-    (7, 8, 9)
-)
-output_tuple = get_diagonal(input_tuple)
-print(output_tuple)  # Expected output: (1, 5, 9)
+# input_tuple = (
+#     (1, 2, 3),
+#     (4, 5, 6),
+#     (7, 8, 9)
+# )
+# output_tuple = get_diagonal(input_tuple)
+# print(output_tuple)  # Expected output: (1, 5, 9)
+
+# ------------------------------------------------------------------
