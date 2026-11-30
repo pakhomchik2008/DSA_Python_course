@@ -1,14 +1,26 @@
 
-def sum_product(input_tuple):
-    sum = 0
-    product = 1
-    for i in input_tuple:
-        sum+=i
-    for pr in input_tuple:
-        product*=pr
+# def sum_product(input_tuple):
+#     sum = 0
+#     product = 1
+#     for i in input_tuple:
+#         sum+=i
+#     for pr in input_tuple:
+#         product*=pr
         
-    return sum,product
+#     return sum,product
         
-input_tuple = (1, 2, 3, 4)
-sum_result, product_result = sum_product(input_tuple)
-print(sum_result, product_result)  # Expected output: 10, 24
+# input_tuple = (1, 2, 3, 4)
+# sum_result, product_result = sum_product(input_tuple)
+# print(sum_result, product_result)  # Expected output: 10, 24
+
+# ---------------------------
+
+
+def insert_value_front(input_tuple, value_to_insert):
+    input_tu
+
+
+input_tuple = (2, 3, 4)
+value_to_insert = 1
+output_tuple = insert_value_front(input_tuple, value_to_insert)
+print(output_tuple)  # Expected output: (1, 2, 3, 4)
