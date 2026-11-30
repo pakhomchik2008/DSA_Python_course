@@ -17,8 +17,9 @@
 
 
 def insert_value_front(input_tuple, value_to_insert):
-    input_tu
-
+    new_t = list(input_tuple)
+    new_t.insert(0,value_to_insert)
+    return tuple(new_t)
 
 input_tuple = (2, 3, 4)
 value_to_insert = 1
