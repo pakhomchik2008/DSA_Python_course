@@ -30,8 +30,7 @@
 # ------------------------------------------------------------------
 
 def concatenate_strings(input_tuple):
-    new_l =  [x for x in input_tuple]
-    a = ' '.join(new_l)
+    a = ' '.join(input_tuple)
     return a
 
 
