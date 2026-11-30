@@ -13,16 +13,26 @@
 # sum_result, product_result = sum_product(input_tuple)
 # print(sum_result, product_result)  # Expected output: 10, 24
 
-# ---------------------------
+# ------------------------------------------------------------------
 
+# def insert_value_front(input_tuple, value_to_insert):
+#     # new_t = list(input_tuple)
+#     # new_t.insert(0,value_to_insert)
+#     # return tuple(new_t)
 
-def insert_value_front(input_tuple, value_to_insert):
-    # new_t = list(input_tuple)
-    # new_t.insert(0,value_to_insert)
-    # return tuple(new_t)
+#     return (value_to_insert,)+input_tuple
 
-    return (value_to_insert,)+input_tuple
+# input_tuple = (2, 3, 4)
+# value_to_insert = 1
+# output_tuple = insert_value_front(input_tuple, value_to_insert)
+# print(output_tuple)  # Expected output: (1, 2, 3, 4)
+
+# ------------------------------------------------------------------
+
+def concatenate_strings(input_tuple):
+    
+
 
 input_tuple = ('Hello', 'World', 'from', 'Python')
 output_string = concatenate_strings(input_tuple)
-print(output_string)
+print(output_string)  # Expected output: 'Hello World from Python'
