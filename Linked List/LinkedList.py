@@ -12,3 +12,12 @@
 # ptthon list - we have indexes -----> O(1) time complexity
 #linked list - elements are not located not to each other, they are spread -----> have the pointers
 
+# --------------------------------------------------------------------------------------------------------
+
+
+# Types of Linked lists
+# - Singly Linked List
+# - Circular Singly Linked List
+# - Doubly Linked List
+# - circular Doubly Linked List
+#
