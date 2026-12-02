@@ -57,19 +57,24 @@
 
 # ------------------------------------------------------------------
 
-# def get_diagonal(tup):
-#     l = []
-#     for i in input_tuple:
-#         l.append(i)
-
-        
-
+def get_diagonal(tup):
+    l = tuple()
+    for i in range(len(tup)):
+        l += (tup[i][i],)
+    return l 
+    # l = []
+    # dg = []
+    # for i in tup:
+    #     l.append(i)
+    # for i in range(len(l)):
+    #     dg.append(l[i][i])
+    # return tuple(dg)
 
 input_tuple = (
     (1, 2, 3),
     (4, 5, 6),
     (7, 8, 9)
 )
+output_tuple = get_diagonal(input_tuple)
+print(output_tuple)  # Expected output: (1, 5, 9)
 
-# output_tuple = get_diagonal(input_tuple)
-# print(output_tuple)  # Expected output: (1, 5, 9)
