@@ -32,3 +32,6 @@ class Node:
         self.next = None
 new_node = Node(10)
 print(new_node)
+print(new_node.value)
+
+# Time and Space Complexity --->O(1)
