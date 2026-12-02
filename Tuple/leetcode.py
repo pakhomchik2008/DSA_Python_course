@@ -94,3 +94,5 @@
 
 # output_tuple = common_elements(tuple1, tuple2)
 # print(output_tuple)  # Expected output: (4, 5)
+
+# ------------------------------------------------------------------
