@@ -151,3 +151,17 @@ arr = [1, 7, 3, 4, 9, 5]
 # list1 = [1,3,2,4]
 # list2 = [4,3,2,1]
 # print(permutation(list1,list2))
+
+# --------------------------------------------------------------------
+
+def rotate(matrix):
+    l = []
+    r = []
+    for i in matrix:
+        l.append(i)
+    for j in range(len(l)):
+        r.append(l[-j][j])
+    return r 
+
+
+print(rotate([[1,2,3],[4,5,6],[7,8,9]]))
