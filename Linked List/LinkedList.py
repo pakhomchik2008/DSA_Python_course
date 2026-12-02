@@ -51,6 +51,11 @@ class Node:
 #         self.tail = new_node
 
 class LinkedList:
-    def __init__(self):
+    def __init__(self,value):
         self.head = None
         self.tail = None
+        self.length = 1
+
+new_linked_list = LinkedList(10)
+print(new_linked_list)
+print(new_linked_list.head.value)
