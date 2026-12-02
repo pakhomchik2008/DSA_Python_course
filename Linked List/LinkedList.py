@@ -9,5 +9,6 @@
 
 # Linked list vs Python list
 
-# ptthon list - we have indexes
-#linked list - elements are not located not to each other, they are spread
+# ptthon list - we have indexes -----> O(1) time complexity
+#linked list - elements are not located not to each other, they are spread -----> have the pointers
+
