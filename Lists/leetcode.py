@@ -154,14 +154,19 @@ arr = [1, 7, 3, 4, 9, 5]
 
 # --------------------------------------------------------------------
 
-def rotate(matrix):
-    l = []
-    r = []
-    for i in matrix:
-        l.append(i)
-    for j in range(len(l)):
-        r.append(l[-j][j])
-    return r 
+# def rotate(matrix):
+#     l = []
+#     r = []
+#     for i in matrix:
+#         l.append(i)
+#     for j in range(len(l)):
+#         r.append(l[-j][j])
+#     return r 
 
 
-print(rotate([[1,2,3],[4,5,6],[7,8,9]]))
+matrix = [[1,2,3],[4,5,6],[7,8,9]]
+l = []
+r = []
+for i in range(len(matrix)):
+    l.append(matrix[-(i+1)][0])
+print(l)
