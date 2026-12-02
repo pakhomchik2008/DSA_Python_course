@@ -165,10 +165,11 @@ arr = [1, 7, 3, 4, 9, 5]
 
 
 matrix = [[1,2,3],[4,5,6],[7,8,9]]
-l = []
 r = []
 
 for j in range(len(matrix)):
+    l = []
     for i in range(len(matrix)):
         l.append(matrix[-i+1][j])
-print(l)
+    r.append(l)
+print(r)
