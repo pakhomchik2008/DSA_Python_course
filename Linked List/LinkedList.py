@@ -14,7 +14,6 @@
 
 # --------------------------------------------------------------------------------------------------------
 
-
 # Types of Linked lists
 # - Singly Linked List
 # - Circular Singly Linked List
