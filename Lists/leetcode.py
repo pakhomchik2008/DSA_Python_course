@@ -167,7 +167,8 @@ arr = [1, 7, 3, 4, 9, 5]
 matrix = [[1,2,3],[4,5,6],[7,8,9]]
 l = []
 r = []
+
 for i in range(len(matrix)):
-    for i in range(len(i)):
-        l.append(matrix[-(i+1)][0])
+    l.append(matrix[-(i+1)][j])
+    j+=1
 print(l)
