@@ -5,3 +5,9 @@
 # head - first node
 # tail - last node(has null)
 # nodes - data and references
+
+
+# Linked list vs Python list
+
+# ptthon list - we have indexes
+#linked list - elements are not located not to each other, they are spread
