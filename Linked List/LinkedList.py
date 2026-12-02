@@ -58,4 +58,4 @@ class LinkedList:
 
 new_linked_list = LinkedList(10)
 print(new_linked_list)
-print(new_linked_list.head.value)
+print(new_linked_list.head)
