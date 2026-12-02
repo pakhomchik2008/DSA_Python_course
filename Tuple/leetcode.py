@@ -57,24 +57,40 @@
 
 # ------------------------------------------------------------------
 
-def get_diagonal(tup):
-    l = tuple()
-    for i in range(len(tup)):
-        l += (tup[i][i],)
-    return l 
-    # l = []
-    # dg = []
-    # for i in tup:
-    #     l.append(i)
-    # for i in range(len(l)):
-    #     dg.append(l[i][i])
-    # return tuple(dg)
+# def get_diagonal(tup):
+#     l = tuple()
+#     for i in range(len(tup)):
+#         l += (tup[i][i],)
+#     return l 
+#     # l = []
+#     # dg = []
+#     # for i in tup:
+#     #     l.append(i)
+#     # for i in range(len(l)):
+#     #     dg.append(l[i][i])
+#     # return tuple(dg)
 
-input_tuple = (
-    (1, 2, 3),
-    (4, 5, 6),
-    (7, 8, 9)
-)
-output_tuple = get_diagonal(input_tuple)
-print(output_tuple)  # Expected output: (1, 5, 9)
+# input_tuple = (
+#     (1, 2, 3),
+#     (4, 5, 6),
+#     (7, 8, 9)
+# )
+# output_tuple = get_diagonal(input_tuple)
+# print(output_tuple)  # Expected output: (1, 5, 9)
 
+# ------------------------------------------------------------------
+
+def common_elements(tuple1, tuple2):
+    return tuple(x for x in tuple1 and x in tuple2)
+    # t3 = tuple1+tuple2
+    # t4 = tuple()
+    # for i in t3:
+    #     if t3.count(i)>1:
+    #         t4+=(i,)
+
+
+tuple1 = (1, 2, 3, 4, 5)
+tuple2 = (4, 5, 6, 7, 8)
+
+output_tuple = common_elements(tuple1, tuple2)
+print(output_tuple)  # Expected output: (4, 5)
