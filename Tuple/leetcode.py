@@ -80,17 +80,17 @@
 
 # ------------------------------------------------------------------
 
-def common_elements(tuple1, tuple2):
-    return tuple(x for x in tuple1 and x in tuple2)
-    # t3 = tuple1+tuple2
-    # t4 = tuple()
-    # for i in t3:
-    #     if t3.count(i)>1:
-    #         t4+=(i,)
+# def common_elements(tuple1, tuple2):
+#     return tuple(x for x in tuple1 and x in tuple2)
+#     # t3 = tuple1+tuple2
+#     # t4 = tuple()
+#     # for i in t3:
+#     #     if t3.count(i)>1:
+#     #         t4+=(i,)
 
 
-tuple1 = (1, 2, 3, 4, 5)
-tuple2 = (4, 5, 6, 7, 8)
+# tuple1 = (1, 2, 3, 4, 5)
+# tuple2 = (4, 5, 6, 7, 8)
 
-output_tuple = common_elements(tuple1, tuple2)
-print(output_tuple)  # Expected output: (4, 5)
+# output_tuple = common_elements(tuple1, tuple2)
+# print(output_tuple)  # Expected output: (4, 5)
