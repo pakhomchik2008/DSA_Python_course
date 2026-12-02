@@ -24,3 +24,9 @@
 
 # Node Class
 # Node - Value and Pointer to the next node
+# Node class used to create invidiual nodes in the linked list it only cares about a data nd who is the neighbour
+
+class Node:
+    def __init__(self,value):
+        self.value = value
+        self.next = None
