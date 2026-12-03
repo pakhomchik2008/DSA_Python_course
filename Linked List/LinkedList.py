@@ -230,8 +230,8 @@ class LinkedList:
             for _ in range(index-1): 
                 temp_node = temp_node.next
 
-        new_node.next = temp_node.next
-        temp_node.next = new_node
+            new_node.next = temp_node.next
+            temp_node.next = new_node
 
     def __str__(self):
             temp_node = self.head
@@ -248,6 +248,8 @@ new_linked_list.append(10)
 new_linked_list.append(20)
 print(new_linked_list.length)
 new_linked_list.prepend(40)
+print(new_linked_list)
+new_linked_list.insert(0,50)
 print(new_linked_list)
 
 # time complexity ----> O(1)
