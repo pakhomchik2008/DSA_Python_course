@@ -169,15 +169,15 @@
 
 
 
-#     def __str__(self):
-#         temp_node = self.head
-#         result = ''
-#         while temp_node is not None:
-#             result +=str(temp_node.value)
-#             if temp_node.next is not None:
-#                 result += '->'
-#             temp_node = temp_node.next
-#         return result
+    # def __str__(self):
+    #     temp_node = self.head
+    #     result = ''
+    #     while temp_node is not None:
+    #         result +=str(temp_node.value)
+    #         if temp_node.next is not None:
+    #             result += '->'
+    #         temp_node = temp_node.next
+    #     return result
 
     
 # new_linked_list = LinkedList()
@@ -207,6 +207,7 @@ class LinkedList:
             self.tail.next = new_node #------->O(1)
             self.tail = new_node #------->O(1)
         self.length +=1 #------->O(1)
+    
     def prepend(self,value):
         new_node = Node(value)
         if self.head == None:
@@ -216,6 +217,16 @@ class LinkedList:
             new_node.next = self.head
             self.head = new_node
         self.length+=1
+
+    def __str__(self):
+            temp_node = self.head
+            result = ''
+            while temp_node is not None:
+                result +=str(temp_node.value)
+                if temp_node.next is not None:
+                    result += '->'
+                temp_node = temp_node.next
+            return result
 
 new_linked_list = LinkedList()
 new_linked_list.append(10)
