@@ -223,7 +223,7 @@ class LinkedList:
     def insert(self,index,value):
         new_node = Node(value)
         if index<0 or index > self.length:
-                    return False
+            return False
         elif self.length == 0:
             self.head = new_node
             self.tail = new_node
@@ -254,7 +254,7 @@ new_linked_list.append(20)
 print(new_linked_list.length)
 new_linked_list.prepend(40)
 print(new_linked_list)
-new_linked_list.insert(0,50)
+new_linked_list.insert(-5,50)
 print(new_linked_list)
 
 # time complexity ----> O(1)
