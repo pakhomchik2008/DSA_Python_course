@@ -4,7 +4,7 @@ class Person:
         self.age = age
 
     def __str__(self):
-        return f'Person {self.name} - {self.age}'
+        temp
 
 new_person = Person('Elshad',20)
 print(new_person)
