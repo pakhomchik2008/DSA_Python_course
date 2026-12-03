@@ -87,4 +87,3 @@
 # create a new node(next pointer=none by def)
 # update last nodes next pointer to a new node 
 # update a tail to point to a new node
-# 
