@@ -232,7 +232,7 @@ class LinkedList:
             self.head = new_node
         else:
             temp_node = self.head
-            for _ in range(index-1): 
+            for _ in range(index-1):    # ------------->O(n)
                 temp_node = temp_node.next
 
             new_node.next = temp_node.next
