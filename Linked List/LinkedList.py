@@ -210,6 +210,8 @@ class LinkedList:
     
     def prepend(self,value):
         new_node = Node(value)
+
+        
         if self.head == None:
             self.head = new_node
             self.tail = new_node
@@ -217,9 +219,12 @@ class LinkedList:
             new_node.next = self.head
             self.head = new_node
         self.length+=1
+        return True
     def insert(self,index,value):
         new_node = Node(value)
-        if self.length == 0:
+        if index<0 or index > self.length:
+                    return False
+        elif self.length == 0:
             self.head = new_node
             self.tail = new_node
         elif index == 0:
