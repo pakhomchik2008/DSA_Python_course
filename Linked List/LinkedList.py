@@ -237,3 +237,6 @@ print(new_linked_list)
 
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
+
+# -------------------------------------- Insert method in singly linked list -----------------------
+
