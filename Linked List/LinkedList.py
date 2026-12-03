@@ -79,5 +79,6 @@
 # -------------------------------------------------------------------- Inserion to linkedlist in memory --------------------------------------
 
 # At the beginning of the linked list
-# after a node in the middle of libnked list
+# after a node in the middle of linked list
 # at the end of a linked list
+
