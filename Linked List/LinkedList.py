@@ -258,14 +258,13 @@ class LinkedList:
 new_linked_list = LinkedList()
 new_linked_list.append(10)
 new_linked_list.append(20)
-print(new_linked_list.length)
 new_linked_list.prepend(40)
-print(new_linked_list)
 new_linked_list.insert(-5,50)
+
+new_linked_list.traverse()
 print(new_linked_list)
 
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
-# -------------------------------------- Traveral method in linked list -----------------------
 
