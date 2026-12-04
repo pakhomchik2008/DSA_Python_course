@@ -272,10 +272,13 @@ class LinkedList:
             return True
         return False
 
-    def pop(self):
+    def pop(self):          # remove and return 1 
         poped_node = self.head
         self.head = self.head.next
-                    
+        poped_node.next = None
+        self.length-=1
+        return poped_node
+
 
     def __str__(self):
             temp_node = self.head
