@@ -282,6 +282,14 @@ class LinkedList:
         self.length-=1
         return poped_node
 
+    def pop_last(self):
+        popped_node = self.tail
+        temp = self.head
+        while temp.next is not self.tail:
+            temp = temp.next
+        self.length-=1
+        return temp
+
 
     def __str__(self):
             temp_node = self.head
@@ -303,13 +311,13 @@ class LinkedList:
 # print(new_linked_list)
 
 
-new_linked_list = LinkedList()
-new_linked_list.prepend(10)
-new_linked_list.append(50)
-new_linked_list.prepend(150)
+# new_linked_list = LinkedList()
+# new_linked_list.prepend(10)
+# new_linked_list.append(50)
+# new_linked_list.prepend(150)
 
-print(new_linked_list)
-print(new_linked_list.pop())
+# print(new_linked_list)
+# print(new_linked_list.pop())
 
 
 # time complexity ----> O(1)
