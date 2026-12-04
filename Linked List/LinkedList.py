@@ -245,6 +245,15 @@ class LinkedList:
             print(current.value)
             current = current.next
 
+    def search(self,target):
+        current = self.head
+        while current != target:
+            if current.value == target:
+                return True
+            current = current.next
+        return False
+            
+
     def __str__(self):
             temp_node = self.head
             result = ''
