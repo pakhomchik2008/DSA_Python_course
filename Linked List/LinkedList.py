@@ -273,6 +273,7 @@ new_linked_list.insert(-5,50)
 new_linked_list.traverse()
 print(new_linked_list)
 
+print(new_linked_list.search(5))
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
