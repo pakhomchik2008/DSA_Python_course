@@ -220,6 +220,7 @@ class LinkedList:
             self.head = new_node
         self.length+=1
         return True
+
     def insert(self,index,value):
         new_node = Node(value)
         if index<0 or index > self.length:
@@ -237,6 +238,12 @@ class LinkedList:
 
             new_node.next = temp_node.next
             temp_node.next = new_node
+    
+    def traverse(self):
+        current = self.head
+        while current is not None:
+            print(current.value)
+            current = current.next
 
     def __str__(self):
             temp_node = self.head
@@ -262,5 +269,3 @@ print(new_linked_list)
 
 # -------------------------------------- Traveral method in linked list -----------------------
 
-def traverse(self):
-    current = current.next
