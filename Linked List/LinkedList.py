@@ -256,10 +256,12 @@ class LinkedList:
         return -1
 
     def get(self,index):
-        index = 0
+        if index<0 or index >self.length:
+            return None
+        current = self.head
         for _ in range(index):
             current = current.next
-        return current
+        return current.value
 
     
             
@@ -285,6 +287,7 @@ new_linked_list.traverse()
 print(new_linked_list)
 
 print(new_linked_list.search(5))
+print(new_linked_list.get(10))
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
