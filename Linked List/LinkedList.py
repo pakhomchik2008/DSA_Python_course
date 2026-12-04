@@ -258,17 +258,17 @@ class LinkedList:
     def get(self,index):
         if index == -1:
             return self.tail
-        if index<-1 or index >self.length:
+        if index<-1 or index >= self.length:
             return None
         current = self.head
         for _ in range(index):
             current = current.next
-        return current.value
+        return current
 
     def set_value(self,index,value):
         temp = self.get(index)
         if temp is not None:
-            temp = value
+            temp.value = value
             return True
         return False
 
@@ -297,10 +297,10 @@ new_linked_list.prepend(40)
 new_linked_list.insert(-5,50)
 
 new_linked_list.traverse()
-print(new_linked_list)
 
-print(new_linked_list.search(5))
-print(new_linked_list.get(-1))
+
+print(new_linked_list.set_value(2,50))
+print(new_linked_list)
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
