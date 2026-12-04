@@ -254,6 +254,13 @@ class LinkedList:
             current = current.next
             index +=1
         return -1
+
+    def get(self,index):
+        index = 0
+        for _ in range(index):
+            current = current.next
+        return current
+
     
             
 
