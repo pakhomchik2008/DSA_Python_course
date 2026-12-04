@@ -246,16 +246,20 @@ class LinkedList:
             current = current.next
 
     def search(self,target):
+        index = 0
         current = self.head
-        while current != target:
+        while current is not None:
             if current.value == target:
-                return True
+                return index
             current = current.next
-        return False
+            index +=1
+        return -1
+    
             
 
     def __str__(self):
             temp_node = self.head
+            
             result = ''
             while temp_node is not None:
                 result +=str(temp_node.value)
