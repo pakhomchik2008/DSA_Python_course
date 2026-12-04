@@ -274,15 +274,17 @@ class LinkedList:
 
     def pop(self):          # remove and return 1 
         poped_node = self.head
-        self.head = self.head.next
-        poped_node.next = None
+        if self.length ==1:
+            self.head,self.tail = None
+        else:
+            self.head = self.head.next
+            poped_node.next = None
         self.length-=1
         return poped_node
 
 
     def __str__(self):
             temp_node = self.head
-            
             result = ''
             while temp_node is not None:
                 result +=str(temp_node.value)
@@ -308,6 +310,7 @@ new_linked_list.prepend(150)
 
 print(new_linked_list)
 print(new_linked_list.pop())
+
 
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
