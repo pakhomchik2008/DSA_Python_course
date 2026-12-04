@@ -239,7 +239,7 @@ class LinkedList:
             new_node.next = temp_node.next
             temp_node.next = new_node
     
-    def traverse(self):
+    def traverse(self):     # Time Complexity --> O(n).   # Space Complexity ---> O(1)
         current = self.head
         while current is not None:
             print(current.value)
