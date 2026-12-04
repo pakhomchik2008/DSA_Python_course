@@ -260,5 +260,7 @@ print(new_linked_list)
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
-# -------------------------------------- Insert method in singly linked list -----------------------
+# -------------------------------------- Traveral method in linked list -----------------------
 
+def traverse(self):
+    current = current.next
