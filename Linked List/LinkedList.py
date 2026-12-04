@@ -291,17 +291,24 @@ class LinkedList:
                 temp_node = temp_node.next
             return result
 
+# new_linked_list = LinkedList()
+# new_linked_list.append(10)
+# new_linked_list.append(20)
+# new_linked_list.prepend(40)
+# new_linked_list.insert(-5,50)
+# new_linked_list.traverse()
+# print(new_linked_list.set_value(2,50))
+# print(new_linked_list)
+
+
 new_linked_list = LinkedList()
-new_linked_list.append(10)
-new_linked_list.append(20)
-new_linked_list.prepend(40)
-new_linked_list.insert(-5,50)
+new_linked_list.prepend(10)
+new_linked_list.append(50)
+new_linked_list.prepend(150)
 
-new_linked_list.traverse()
-
-
-print(new_linked_list.set_value(2,50))
 print(new_linked_list)
+print(new_linked_list.pop())
+
 # time complexity ----> O(1)
 # Space complexity ---->0(1)
 
