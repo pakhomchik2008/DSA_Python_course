@@ -51,18 +51,26 @@ class LinkedList:
             self.length -= 1
             return popped_node
 
+    # def reverse(self):
+    #     previous = None
+    #     current = self.head
+    #     for _ in range(self.length):
+    #         next_node = current.next
+    #         current.next = previous
+    #         previous = current
+    #         current = next_node
+
+    #     self.head = self.tail
+    #     self.head = previous
+
     def reverse(self):
         previous = None
         current = self.head
         for _ in range(self.length):
             next_node = current.next
             current.next = previous
-            previous = current
             current = next_node
-
-        self.head = previous
-        self.tail = previous.next
-        
+    
             
             
             
