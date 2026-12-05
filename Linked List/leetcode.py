@@ -69,7 +69,10 @@ class LinkedList:
         for _ in range(self.length):
             next_node = current.next
             current.next = previous
+            previous = current
             current = next_node
+        self.tail = self.head
+        self.head = previous
     
             
             
