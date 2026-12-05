@@ -143,48 +143,56 @@
 # solution = Solution()
 # print(solution.deleteDuplicates(head))
 
+# class ListNode(object):
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+
+# class Solution(object):
+#     def removeElements(self, head, val):
+#         curr = head
+#         while curr is not None and curr.next is not None:
+#             if curr.next.val == val:
+#                 curr.next = curr.next.next
+#             else:
+#                 curr = curr.next
+#         return head
+
+# head = ListNode(1)
+# head.next = ListNode(2)
+# head.next.next = ListNode(6)
+
+# val = 6
+
+# sol = Solution()
+# sol.removeElements(head, val)
+
+
+
 class ListNode(object):
     def __init__(self, val=0, next=None):
         self.val = val
         self.next = next
 
+
 class Solution(object):
-    def removeElements(self, head, val):
-        curr = head
-        while curr is not None and curr.next is not None:
-            if curr.next.val == val:
-                curr.next = curr.next.next
-            else:
-                curr = curr.next
-        return head
-
-head = ListNode(1)
-head.next = ListNode(2)
-head.next.next = ListNode(6)
-
-val = 6
-
-sol = Solution()
-sol.removeElements(head, val)
+    def reverseList(self, head):
+        previous = None
+        current = head
+        while current is not None:
+            next_node = current.next
+            current.next = previous
+            previous = current
+            current = next_node
+        return previous
 
 
+# Тест-кейс: [1, 2, 3] -> [3, 2, 1]
+head = ListNode(1, ListNode(2, ListNode(3)))
+result = Solution().reverseList(head)
 
-class ListNode(object):
-    def __init__(self, val=0, next=None):
-        self.val = val
-        self.next = next
- 
-class Solution(object):
-    def removeElements(self, head, val):
-        dummy_head = ListNode(-1)
-        dummy_head.next = head
- 
-        prev_node, curr_node = dummy_head, head
-        while curr_node:
-            if curr_node.val == val:
-                prev_node.next = curr_node.next
-            else:
-                prev_node = curr_node
-            curr_node = curr_node.next
- 
-        return dummy_head.next
+# Вывод результата в консоль
+curr = result
+while curr is not None:
+    print(curr.val, end=" -> " if curr.next else "\n")
+    curr = curr.next
