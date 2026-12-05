@@ -152,9 +152,11 @@ class Solution(object):
     def removeElements(self, head, val):
         curr = head
         while curr.next is not None:
-            if curr.next == val:
+            if curr.next.val == val:
                 curr.next = curr.next.next
-            curr = curr.next
+            else:
+                curr = curr.next
+        return head
 
 head = ListNode(1)
 head.next = ListNode(2)
