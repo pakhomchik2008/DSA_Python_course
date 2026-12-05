@@ -18,6 +18,13 @@ class LinkedList:
             self.tail.next = new_node
             self.tail = new_node
         self.length+=1
+
+    def delete(self,index):
+        popped = self.head
+        for _ in range(index):
+            popped = popped.next
+        popped.next = None
+        return popped
     def __str__(self):
         values = []
         temp = self.head
@@ -29,4 +36,5 @@ class LinkedList:
 new_l_l = LinkedList()
 new_l_l.append(10)
 new_l_l.append(20)
+new_l_l.delete(1)
 print(new_l_l)
