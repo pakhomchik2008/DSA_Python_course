@@ -210,6 +210,8 @@ class LinkedList:
     
     def prepend(self,value):
         new_node = Node(value)
+
+        
         if self.head == None:
             self.head = new_node
             self.tail = new_node
@@ -239,10 +241,9 @@ class LinkedList:
     
     def traverse(self):     # Time Complexity --> O(n).   # Space Complexity ---> O(1)
         current = self.head
-        previous = None
-        while current:
-            current.next = previous
-            previous
+        while current is not None:
+            print(current.value)
+            current = current.next
 
     def search(self,target):
         index = 0
@@ -271,7 +272,7 @@ class LinkedList:
             return True
         return False
 
-    def pop_first(self):          # remove and return 1 
+    def pop(self):          # remove and return 1 
         poped_node = self.head
         if self.length ==1:
             self.head,self.tail = None
@@ -282,6 +283,7 @@ class LinkedList:
         return poped_node
 
     def pop_last(self):
+
         if self.length ==0:
             return None
         popped_node = self.tail
@@ -291,6 +293,7 @@ class LinkedList:
             temp = self.head
             while temp.next is not self.tail:
                 temp = temp.next
+
         self.tail=temp
         temp.next = None
         self.length-=1
@@ -313,8 +316,8 @@ class LinkedList:
     def delete_all(self):
         self.head = None
         self.tail = None
-        self.length = 0
 
+        self.length = 0
 
 
     def __str__(self):

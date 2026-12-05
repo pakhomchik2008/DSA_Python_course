@@ -50,6 +50,13 @@ class LinkedList:
             popped_node.next = None
             self.length -= 1
             return popped_node
+
+    def reverse(self):
+        current = self.head
+        previous = None
+        while current:
+            current = previous
+            current = current.next
             
             
             
