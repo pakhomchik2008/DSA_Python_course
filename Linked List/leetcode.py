@@ -77,47 +77,44 @@ class LinkedList:
         self.head = previous
     
     def find_middle(self):
-        # current = self.head
-        # for _ in range(self.length//2):
-        #     current = current.next
-        # return current
+        slow = self.head
+        fast = self.head
+        while fast is not None and fast.next is not None:
+            slow = slow.next
+            fast = fast.next.next
+        return slow
 
-        # slow = self.head
-        # fast = self.head
+    def remove_duplicates(self):
+        if self.head is None:
+            return False
+        seen = {self.head.value}
+        current = self.head
+        while current.next is not None:
+            if current.next.value in seen:
+                current.next = current.next.next
+                self.length -= 1
+            else:
+                seen.add(current.next.value)
+                current = current.next
+        self.tail = current
 
-        # while slow is not None and fast.next is not None:
-        #     slow = slow.next
-        #     fast = fast.next.next
-        # return slow
-
-        def remove_duplicates(self):
-            current = self.head
-            check = set(self.head)
-            while current.next is not None:
-                if current.next.value not in check:
-                    check.add(current.next.value)
-                    current = current.next
-                else:
-                    current.next = current.next.next
-                    self.length -=1
-                
-            
+    def __str__(self):
+        values = []
+        temp = self.head
+        while temp is not None:
+            values.append(str(temp.value))
+            temp = temp.next
+        return ' -> '.join(values)
 
 
-                    
-
-                
-            
-        def __str__(self):
-            values = []
-            temp = self.head
-            while temp is not None:
-                values.append(str(temp.value))
-                temp = temp.next
-            return ' -> '.join(values)
-
-    new_l_l = LinkedList()
-    new_l_l.append(10)
-    new_l_l.append(20)
-    new_l_l.remove(5)
-    print(new_l_l)
+new_l_l = LinkedList()
+new_l_l.append(10)
+new_l_l.append(20)
+new_l_l.append(10)
+new_l_l.append(20)
+new_l_l.append(30)
+new_l_l.append(30)
+print(new_l_l)
+new_l_l.remove_duplicates()
+print(new_l_l)
+print(new_l_l.length, new_l_l.tail.value)
