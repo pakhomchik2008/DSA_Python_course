@@ -78,12 +78,8 @@ class LinkedList:
     
     def find_middle(self):
         current = self.head
-        if self.length %2 != 0:
-            for _ in range(self.length//2):
-                current = current.next
-        else:
-            for _ in range(self.length//2):
-                current = current.next
+        for _ in range(self.length//2):
+            current = current.next
         return current
             
         def __str__(self):
