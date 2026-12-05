@@ -336,7 +336,7 @@ new_linked_list.prepend(150)
 print(new_linked_list)
 print(new_linked_list.pop())
 
-print(new_linked_list.remove(1))
+print(new_linked_list.remove(10))
 
 
 # time complexity ----> O(1)
