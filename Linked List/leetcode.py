@@ -18,33 +18,51 @@ class LinkedList:
             self.tail.next = new_node
             self.tail = new_node
         self.length+=1
-    def remove(self,index):
-        if index == self.length-1 or self.length == 1:
-            self.tail = popped_node
-        if index == 0:
-            self.head = self.head.next
-            self.head = None
-        prev_node = self.head
-        for _ in range(index-1):
-            prev_node = prev_node.next
-        popped_node = prev_node.next
-        prev_node.next = popped_node.next
-        popped_node.next = None
-        self.length-=1
-        return popped_node
-        
-        
-        
-    def __str__(self):
-        values = []
-        temp = self.head
-        while temp is not None:
-            values.append(str(temp.value))
-            temp = temp.next
-        return ' -> '.join(values)
 
-new_l_l = LinkedList()
-new_l_l.append(10)
-new_l_l.append(20)
-new_l_l.remove(5)
-print(new_l_l)
+    def remove(self, index):
+        if index < 0 or index >= self.length:
+            return None
+    
+        # if node to be removed is the head node
+        elif index == 0:
+            popped_node = self.head
+            if self.length == 1:
+                self.head = None
+                self.tail = None
+            else:
+                self.head = self.head.next
+            popped_node.next = None
+            self.length -= 1
+            return popped_node
+    
+        else:
+            temp = self.head
+            for _ in range(index - 1):
+                temp = temp.next
+    
+            popped_node = temp.next
+            
+            # if node to be removed is the tail node
+            if popped_node.next is None:
+                self.tail = temp
+    
+            temp.next = temp.next.next
+            popped_node.next = None
+            self.length -= 1
+            return popped_node
+            
+            
+            
+        def __str__(self):
+            values = []
+            temp = self.head
+            while temp is not None:
+                values.append(str(temp.value))
+                temp = temp.next
+            return ' -> '.join(values)
+
+    new_l_l = LinkedList()
+    new_l_l.append(10)
+    new_l_l.append(20)
+    new_l_l.remove(5)
+    print(new_l_l)
