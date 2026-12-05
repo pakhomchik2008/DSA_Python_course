@@ -92,13 +92,17 @@ class LinkedList:
 
         def remove_duplicates(self):
             current = self.head
-            check = set()
-            while current is not None:
-                if current.value not in check:
-                    check.append(current.value)
+            check = set(self.head)
+            while current.next is not None:
+                if current.next.value not in check:
+                    check.add(current.next.value)
+                    current = current.next
                 else:
-                    current.next = None
-                    
+                    current.next = current.next.next
+                    self.length -=1
+                
+            
+
 
                     
 
