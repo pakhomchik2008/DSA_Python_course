@@ -32,6 +32,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
             self.tail = new_node
         self.length+=1
 
+    def prepend(self,value):
+        new_node = Node(value)
+        
+
     def __str__(self):
         temp_node = self.head
         result = ''
