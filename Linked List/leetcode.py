@@ -18,28 +18,15 @@ class LinkedList:
             self.tail.next = new_node
             self.tail = new_node
         self.length+=1
-
-    def get(self,index):
-        if index == -1:
-            return self.tail
-        if index<-1 or index >= self.length:
-            return None
-        current = self.head
-        for _ in range(index):
-            current = current.next
-        return current
-
-
     def remove(self,index):
-        previous_node = self.get(index-1)
-        popped_node = previous_node.next
-        if index<0 or index>self.length:
-            return False
-        else:
-            previous_node.next = popped_node.next
-            popped_node.next = None
-        self.length-=1
+        prev_node = self.head
+        for _ in range(index-1):
+            prev_node = prev_node.next
+        popped_node = prev_node.next
+        prev_node.next = popped_node.next
+        popped_node.next = None
         return popped_node
+        
         
         
     def __str__(self):
