@@ -19,12 +19,16 @@ class LinkedList:
             self.tail = new_node
         self.length+=1
     def remove(self,index):
+        if index == 0:
+            self.head = self.head.next
+            self.head = None
         prev_node = self.head
         for _ in range(index-1):
             prev_node = prev_node.next
         popped_node = prev_node.next
         prev_node.next = popped_node.next
         popped_node.next = None
+        self.length-=1
         return popped_node
         
         
