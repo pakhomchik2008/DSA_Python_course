@@ -151,7 +151,7 @@ class ListNode(object):
 class Solution(object):
     def removeElements(self, head, val):
         curr = head
-        while curr.next is not None:
+        while curr is not None and curr.next is not None:
             if curr.next.val == val:
                 curr.next = curr.next.next
             else:
