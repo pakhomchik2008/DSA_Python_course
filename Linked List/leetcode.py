@@ -125,12 +125,20 @@ class ListNode(object):
 
 class Solution(object):
     def deleteDuplicates(self, head):
-        seen = set()
-        for i in head:
-            if i not in seen:
-                seen.add(i)
-        return seen
+        current = head
+        l = {}
+        while current.next is not None:
+            if current.next in l:
+                current.next = current.next.next
+            else:
+                l.add(current.next.value)
+                current = current.next
+       
 
-head = [1,1,2]
 
-print(Solution.deleteDuplicates(head))
+
+
+head = [1,1,2,3,3]
+
+solution = Solution()
+print(solution.deleteDuplicates(head))
