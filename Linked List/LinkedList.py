@@ -239,9 +239,10 @@ class LinkedList:
     
     def traverse(self):     # Time Complexity --> O(n).   # Space Complexity ---> O(1)
         current = self.head
+        previous = None
         while current is not None:
-            print(current.value)
             current = current.next
+            previous
 
     def search(self,target):
         index = 0
