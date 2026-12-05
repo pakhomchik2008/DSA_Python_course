@@ -300,12 +300,18 @@ class LinkedList:
         return popped_node
 
     def remove(self,index):
+        if index>=self.length or index<0:
+            return None
+        if index == 0:
+            return self.pop()
+        if index == self.length-1:
+            return self.pop()
         prev_node = self.get(index-1)
         popped_node = prev_node.next
         prev_node.next = popped_node.next
         popped_node.next = None
         self.length-=1
-        return popped_node
+        return popped_node.value
 
 
     def __str__(self):
@@ -337,7 +343,7 @@ new_linked_list.prepend(150)
 print(new_linked_list)
 print(new_linked_list.pop())
 
-print(new_linked_list.remove(10))
+print(new_linked_list.remove(1))
 
 
 # time complexity ----> O(1)
