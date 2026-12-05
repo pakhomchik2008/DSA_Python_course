@@ -1,3 +1,5 @@
+import math
+
 class Node:
     def __init__(self, value):
         self.value = value
@@ -75,8 +77,14 @@ class LinkedList:
         self.head = previous
     
     def find_middle(self):
-        rem = self.length/2
-            
+        current = self.head
+        if self.length %2 != 0:
+            for _ in range(math.ceil(self.length/2)):
+                current = current.next
+        else:
+            for _ in range(self.length/2 + 1):
+                current = current.next
+        return current
             
         def __str__(self):
             values = []
