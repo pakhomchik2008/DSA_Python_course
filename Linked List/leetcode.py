@@ -53,13 +53,13 @@ class LinkedList:
 
     def reverse(self):
         previous = None
-        current = previous.next
+        current = self.head
         for _ in range(self.length):
-            previous = current
-            current = current.next
+            current.next = previous
+            next_node = current.next
+            next_node.next = current
 
-        current = self.tail
-        previous = self.head
+        
             
             
             
