@@ -287,8 +287,11 @@ class LinkedList:
         temp = self.head
         while temp.next is not self.tail:
             temp = temp.next
+
+        self.tail=temp
+        temp.next = None
         self.length-=1
-        return temp
+        return popped_node
 
 
     def __str__(self):
