@@ -41,6 +41,7 @@ class CSLinkedList:     #creating a circular linked list with nothing
             if temp_node == self.head:
                 break
             result += ' -> '
+        return result
 
 
 # CSLinkedList = CSLinkedList(10)
