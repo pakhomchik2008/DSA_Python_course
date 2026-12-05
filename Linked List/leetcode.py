@@ -24,13 +24,17 @@ class LinkedList:
         for _ in range(value):
             curr = curr.next
         return curr
-    def delete(self,index):
+    def remove(self,index):
         previous_node = self.get(index-1)
         popped_node = previous_node.next
-        previous_node.next = popped_node.next
-        popped_node.next = None
+        if index<0 or index>self.length:
+            return False
+        else:
+            
+            previous_node.next = popped_node.next
+            popped_node.next = None
         self.length-=1
-        return popped_node.value
+        return popped_node
         
         
     def __str__(self):
@@ -44,5 +48,5 @@ class LinkedList:
 new_l_l = LinkedList()
 new_l_l.append(10)
 new_l_l.append(20)
-new_l_l.delete(1)
+new_l_l.remove(5)
 print(new_l_l)
