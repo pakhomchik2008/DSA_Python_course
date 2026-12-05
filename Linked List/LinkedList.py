@@ -299,6 +299,14 @@ class LinkedList:
         self.length-=1
         return popped_node
 
+    def remove(self,index):
+        prev_node = self.get(index-1)
+        popped_node = prev_node.next
+        prev_node.next = popped_node.next
+        popped_node.next = None
+        self.length-=1
+        return popped_node
+
 
     def __str__(self):
             temp_node = self.head
@@ -310,23 +318,25 @@ class LinkedList:
                 temp_node = temp_node.next
             return result
 
-# new_linked_list = LinkedList()
-# new_linked_list.append(10)
-# new_linked_list.append(20)
-# new_linked_list.prepend(40)
-# new_linked_list.insert(-5,50)
-# new_linked_list.traverse()
-# print(new_linked_list.set_value(2,50))
-# print(new_linked_list)
+new_linked_list = LinkedList()
+new_linked_list.append(10)
+new_linked_list.append(20)
+new_linked_list.prepend(40)
+new_linked_list.insert(-5,50)
+new_linked_list.traverse()
+print(new_linked_list.set_value(2,50))
+print(new_linked_list)
 
 
-# new_linked_list = LinkedList()
-# new_linked_list.prepend(10)
-# new_linked_list.append(50)
-# new_linked_list.prepend(150)
+new_linked_list = LinkedList()
+new_linked_list.prepend(10)
+new_linked_list.append(50)
+new_linked_list.prepend(150)
 
-# print(new_linked_list)
-# print(new_linked_list.pop())
+print(new_linked_list)
+print(new_linked_list.pop())
+
+print(new_linked_list.remove(1))
 
 
 # time complexity ----> O(1)
