@@ -317,6 +317,7 @@ class LinkedList:
                     result += '->'
                 temp_node = temp_node.next
             return result
+            
 
 new_linked_list = LinkedList()
 new_linked_list.append(10)
