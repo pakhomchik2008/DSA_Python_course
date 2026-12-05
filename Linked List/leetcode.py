@@ -60,6 +60,8 @@ class LinkedList:
             previous = current
             current = next_node
 
+        self.head = previous
+        self.tail = previous.next
         
             
             
