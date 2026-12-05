@@ -77,10 +77,18 @@ class LinkedList:
         self.head = previous
     
     def find_middle(self):
-        current = self.head
-        for _ in range(self.length//2):
-            current = current.next
-        return current
+        # current = self.head
+        # for _ in range(self.length//2):
+        #     current = current.next
+        # return current
+
+        slow = self.head
+        fast = self.head
+
+        while slow is not None and fast.next is not None:
+            slow = slow.next
+            fast = fast.next.next
+
             
         def __str__(self):
             values = []
