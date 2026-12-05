@@ -20,6 +20,15 @@ class CSLinkedList:     #creating a circular linked list with nothing
         self.length = 0
     def append(self,value):
         new_node = Node(value)
+        if self.length == 0:
+            self.head = new_node
+            self.tail = new_node
+            new_node.next = new_node
+        else:
+            self.tail.next = new_node
+            new_node.next=self.head
+            self.tail = next
+        self.length+=1
 
 # CSLinkedList = CSLinkedList(10)
 
