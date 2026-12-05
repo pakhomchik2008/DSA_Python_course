@@ -82,7 +82,7 @@ class LinkedList:
             for _ in range(math.ceil(self.length/2)):
                 current = current.next
         else:
-            for _ in range(self.length/2 + 1):
+            for _ in range(self.length//2 + 1):
                 current = current.next
         return current
             
