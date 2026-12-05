@@ -19,6 +19,8 @@ class LinkedList:
             self.tail = new_node
         self.length+=1
     def remove(self,index):
+        if index == self.length-1 or self.length == 1:
+            self.tail = popped_node
         if index == 0:
             self.head = self.head.next
             self.head = None
