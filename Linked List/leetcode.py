@@ -67,7 +67,7 @@
 
 #     def reverse(self):
 #         previous = None
-#         current = self.head
+#         current = self.head   
 #         for _ in range(self.length):
 #             next_node = current.next
 #             current.next = previous
