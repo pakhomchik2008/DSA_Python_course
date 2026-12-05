@@ -82,13 +82,24 @@ class LinkedList:
         #     current = current.next
         # return current
 
-        slow = self.head
-        fast = self.head
+        # slow = self.head
+        # fast = self.head
 
-        while slow is not None and fast.next is not None:
-            slow = slow.next
-            fast = fast.next.next
-        return slow
+        # while slow is not None and fast.next is not None:
+        #     slow = slow.next
+        #     fast = fast.next.next
+        # return slow
+
+        def remove_duplicates(self):
+            current = self.head
+            check = []
+            for _ in range(self.length):
+                if current not in check:
+                    check.append(current)
+                    current = current.next
+                    
+
+                
             
         def __str__(self):
             values = []
