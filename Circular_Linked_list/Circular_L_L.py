@@ -18,24 +18,31 @@ class CSLinkedList:     #creating a circular linked list with nothing
         self.head = None
         self.tail = None
         self.length = 0
+
+
     def append(self,value):
         new_node = Node(value)
-        if self.length == 0:
+        if self.length == 0:   #--------> O(1)
             self.head = new_node
             self.tail = new_node
             new_node.next = new_node
-        else:
+        else:       # --------> O(1)
             self.tail.next = new_node
             new_node.next=self.head
-            self.tail = next
+            self.tail = new_node
         self.length+=1
 
 # CSLinkedList = CSLinkedList(10)
 
 # print(CSLinkedList.head.value)  # Output: 10
 
-CSLinkedList = CSLinkedList()
-print(CSLinkedList.head)  # Output: None
+csLinkedList = CSLinkedList()
+# print(CSLinkedList.head)  # Output: None
+
+csLinkedList.append(10)
+csLinkedList.append(30)
+print(csLinkedList.head.value)
+print(csLinkedList.head.next.value)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
