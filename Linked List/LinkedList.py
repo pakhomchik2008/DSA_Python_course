@@ -283,13 +283,16 @@ class LinkedList:
         return poped_node
 
     def pop_last(self):
+
+        if self.length ==0:
+            return None
+        popped_node = self.tail
         if self.length==1:
             self.head,self.tail = None
         else:
-            popped_node = self.tail
             temp = self.head
-        while temp.next is not self.tail:
-            temp = temp.next
+            while temp.next is not self.tail:
+                temp = temp.next
 
         self.tail=temp
         temp.next = None
