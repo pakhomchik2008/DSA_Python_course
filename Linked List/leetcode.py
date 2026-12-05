@@ -78,7 +78,7 @@ class LinkedList:
     
     def find_middle(self):
         current = self.head
-        if self.length %2 == 0:
+        if self.length %2 != 0:
             for _ in range(math.ceil(self.length/2)):
                 current = current.next
         else:
