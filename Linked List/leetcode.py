@@ -156,8 +156,11 @@ class Solution(object):
                 curr.next = curr.next.next
             curr = curr.next
 
-head = [1,2,6,3,4,5,6],
+head = ListNode(1)
+head.next = ListNode(2)
+head.next.next = ListNode(6)
+
 val = 6
 
 sol = Solution()
-print(sol.removeElements(head,val))
+sol.removeElements(head, val)
