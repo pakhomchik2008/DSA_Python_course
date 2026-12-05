@@ -118,29 +118,40 @@
 # new_l_l.remove_duplicates()
 # print(new_l_l)
 
+# class ListNode(object):
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+
+# class Solution(object):
+#     def deleteDuplicates(self, head):
+#         current = head
+#         l = set()
+#         l.add(current.val)
+#         while current.next is not None:
+#             if current.next.val in l:
+#                 current.next = current.next.next
+#             else:
+#                 l.add(current.next.val)
+#                 current = current.next
+#         return head
+       
+
+
+# head = [1,1,2,3,3]
+
+# solution = Solution()
+# print(solution.deleteDuplicates(head))
+
 class ListNode(object):
     def __init__(self, val=0, next=None):
         self.val = val
         self.next = next
 
 class Solution(object):
-    def deleteDuplicates(self, head):
-        current = head
-        l = set()
-        l.add(current.val)
-        while current.next is not None:
-            if current.next.val in l:
-                current.next = current.next.next
-            else:
-                l.add(current.next.val)
-                current = current.next
-        return head
-       
-
-
-
-
-head = [1,1,2,3,3]
-
-solution = Solution()
-print(solution.deleteDuplicates(head))
+    def removeElements(self, head, val):
+        curr = head
+        while curr.next is not None:
+            if curr == val:
+                curr.next = curr.next.next
+            
