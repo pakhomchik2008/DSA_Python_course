@@ -25,3 +25,12 @@ print(CSLinkedList.head.value)  # Output: 10
 
 CSLinkedList_None = CSLinkedList_None()
 print(CSLinkedList_None.head)  # Output: None
+
+# Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
+# Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
+
+
+# ------------------------------------- Append Method -------------------------------------
+
+# append - adding a new node to the end of the circular linked list
+

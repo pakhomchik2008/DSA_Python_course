@@ -6,6 +6,17 @@
     "code-runner.executorMap": {
         "python": "python3 -u"
     },
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.acceptSuggestionOnEnter": "off",
+    "github.copilot.enable": { "*": false },
     "gitdoc.enabled": true,
     "gitdoc.autoPush": "onCommit",
     "gitdoc.autoCommitDelay": 30000
