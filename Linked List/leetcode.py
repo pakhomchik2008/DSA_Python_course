@@ -155,4 +155,9 @@ class Solution(object):
             if curr.next == val:
                 curr.next = curr.next.next
             curr = curr.next
-            
+
+head = [1,2,6,3,4,5,6],
+val = 6
+
+sol = Solution()
+print(sol.removeElements(head,val))
