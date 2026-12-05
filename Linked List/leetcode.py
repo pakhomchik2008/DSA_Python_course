@@ -152,6 +152,7 @@ class Solution(object):
     def removeElements(self, head, val):
         curr = head
         while curr.next is not None:
-            if curr == val:
+            if curr.next == val:
                 curr.next = curr.next.next
+            curr = curr.next
             
