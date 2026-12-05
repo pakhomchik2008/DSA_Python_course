@@ -117,4 +117,4 @@ new_l_l.append(30)
 print(new_l_l)
 new_l_l.remove_duplicates()
 print(new_l_l)
-print(new_l_l.length, new_l_l.tail.value)
+
