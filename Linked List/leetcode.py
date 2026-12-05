@@ -88,7 +88,7 @@ class LinkedList:
         while slow is not None and fast.next is not None:
             slow = slow.next
             fast = fast.next.next
-
+        return slow
             
         def __str__(self):
             values = []
