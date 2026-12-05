@@ -19,12 +19,20 @@ class LinkedList:
             self.tail = new_node
         self.length+=1
 
+    def get(self,value):
+        curr = self.head
+        for _ in range(value):
+            curr = curr.next
+        return curr
     def delete(self,index):
-        popped = self.head
-        for _ in range(index):
-            popped = popped.next
-        popped.next = None
-        return popped
+        previous_node = self.get(index-1)
+        popped_node = previous_node.next
+        previous_node.next = popped_node.next
+        popped_node.next = None
+        self.length-=1
+        return popped_node.value
+        
+        
     def __str__(self):
         values = []
         temp = self.head
