@@ -53,9 +53,9 @@ class LinkedList:
 
     def reverse(self):
         previous = None
-        current = current.
+        current = previous.next
         for _ in range(self.length):
-            current = previous
+            previous = current
             current = current.next
 
         current = self.tail
