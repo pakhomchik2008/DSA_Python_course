@@ -74,7 +74,8 @@ class LinkedList:
         self.tail = self.head
         self.head = previous
     
-            
+    def find_middle(self):
+        rem = self.length/2
             
             
         def __str__(self):
