@@ -42,6 +42,14 @@ class CSLinkedList:     #creating a circular linked list with nothing
             new_node.next = self.head
             self.head = new_node
             self.tail.next = new_node
+
+    def insert(self,index,value):
+        new_node = Node(value)
+        previous = self.head
+        for _ in range(index-1):
+            previous = previous.next
+        previous.next = value
+        value.next = previous.next.next
             
             
             
