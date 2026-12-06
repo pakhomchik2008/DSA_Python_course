@@ -81,6 +81,7 @@ csLinkedList.append(10)
 csLinkedList.append(30)
 
 csLinkedList.prepend(50)
+csLinkedList.insert(2,50)
 print(csLinkedList)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
