@@ -48,8 +48,8 @@ class CSLinkedList:     #creating a circular linked list with nothing
         previous = self.head
         for _ in range(index-1):
             previous = previous.next
-        previous.next = value
-        value.next = previous.next.next
+        new_node.next = previous.next
+        previous.next = new_node
             
             
             
