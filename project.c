@@ -59,6 +59,10 @@ motor_duty_set(side, 0, -duty); // reverse: second input gets the PWM
 }
 
 
+
+int32_t read_left(void){
+    return int32_t 
+}
 void moto_1_2(b)
 {
     #include "encoders.h"
@@ -124,9 +128,6 @@ int32_t prev_right = 0
 // 2. Read the sensor data over and over
 while (1)
 {
-
-
-
 
 uint8_t reg = 0x3B; // first data register
 uint8_t b[14]; // 14 bytes come back
