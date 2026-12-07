@@ -122,6 +122,8 @@ delay_ms(100);
 // 2. Read the sensor data over and over
 while (1)
 {
+
+
 uint8_t reg = 0x3B; // first data register
 uint8_t b[14]; // 14 bytes come back
 
