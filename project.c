@@ -61,8 +61,12 @@ motor_duty_set(side, 0, -duty); // reverse: second input gets the PWM
 
 void moto_1_2(b)
 {
-motor_duty_set(1,b,0);
-motor_duty_set(0,b,0);
+    #include "encoders.h"
+
+    d_left = 
+
+    motor_duty_set(1,b,0);
+    motor_duty_set(0,b,0);
 
 }
 void motors_all_stop(void)
