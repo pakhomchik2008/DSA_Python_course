@@ -119,9 +119,13 @@ uart_printf("MPU6050 detected on I2C bus\r\n");
 i2c_write_reg(MPU6050_ADDR, 0x6B, 0x00);
 delay_ms(100);
 
+int32_t prev_left = 0
+int32_t prev_right = 0
 // 2. Read the sensor data over and over
 while (1)
 {
+
+
 
 
 uint8_t reg = 0x3B; // first data register
