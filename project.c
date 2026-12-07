@@ -67,6 +67,9 @@ motor_set_speed(LEFT, 0);
 motor_set_speed(RIGHT, 0);
 }
 
+void two_motors(void){
+    
+}
 int main(void)
 {
 clock_init();
