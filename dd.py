@@ -16,8 +16,11 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-n = [1]
-for i in range(1,len(n)+2):
-    if i not in n:
+a = [2, 1, 3, 5, 3, 2] 
+s = {}
+for i in a:
+    if i not in s:
+        s.
+    else:
         print(i)
 
