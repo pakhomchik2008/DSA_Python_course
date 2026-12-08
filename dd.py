@@ -37,13 +37,16 @@
 
 # first_duplicate(n)
 
-nums = [1, 1, 1, 1]
-target = 2
+nums = [1, 5, 7, -1, 5]
+target = 6
 s = {}
-l = []
+l = 0 
 for i in nums:
-    if target-i not in s:
-        s[i] = s.get(i,0)+1
+    if target-i in s:
+        l+= s[i]
+    s[i] = s.get(i,0)+1
+    
 
 print(s)
+print(l)
 
