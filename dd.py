@@ -81,18 +81,31 @@
 #             running_maximum = original
 #     return arr
     
-n = [1,1,0,1,1,1,1]
+# n = [1,1,0,1,1,1,1]
 
-var = 0
+# var = 0
+# run_max = 0
+
+# for i in n:
+#     if i == 1:
+#         var+=1
+#     else:   
+#         if var>run_max:
+#             run_max = var
+#         var = 0
+# if var<run_max:
+#     print(run_max)
+# else: print(var)
+
+
+gain = [2, 3, -1, 4, -5]
+
+curr = 0
 run_max = 0
 
-for i in n:
-    if i == 1:
-        var+=1
-    else:   
-        if var>run_max:
-            run_max = var
-        var = 0
-if var<run_max:
-    print(run_max)
-else: print(var)
+for i in gain:
+    curr+=i
+    if curr>run_max:
+        run_max = curr
+
+print(run_max)
