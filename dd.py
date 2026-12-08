@@ -51,14 +51,20 @@
 # print(l)
 
 
-strs = ["flower","flow","flight"]
-count = 0 
-for k in strs[1:] :
-    for j in k:
-        print(j)
-        # if j in strs[0]:
-        #     print(j)
-    
-print(strs[1][:count])
+def maxProfit(prices):
+    min = prices
+    max_profit = 0
+
+
+    for curr in prices:
+        # Update minimum
+        if min<curr:
+            min = curr
+        if max_profit< curr-min:
+            max_profit = curr-min
+
+        # Update max_profit
+
+    return max_profit
 
     
