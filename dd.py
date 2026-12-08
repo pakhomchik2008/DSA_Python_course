@@ -16,12 +16,16 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-k = 2
 nums = [1, 2, 3, 4, 5]
-# print(nums[k:] + nums[:k])
 
-for j in range(k):
-    print(j)
-    nums[j] = nums[-k]
+for i,j in enumerate(nums):
+    k = 2
+    print(i,j)
+    for h in range(k):
+        nums[i] = nums[-k+1]
+        k-=1
+
+
 
 print(nums)
+
