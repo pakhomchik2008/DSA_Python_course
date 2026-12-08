@@ -69,7 +69,7 @@
 
 
 def replaceElements(arr):
-    running_maximum = 1
+    running_maximum = -1
 
     for i in range(len(arr)-1,-1,-1):
         # Save original value
