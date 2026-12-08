@@ -16,10 +16,11 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-k = 5
-nums = [1, 2]
+k = 2
+nums = [1, 2,3,4,5]
 
 for i in range(k):
+    
     if k<len(nums):
         nums[i],nums[-i-1] = nums[-i-1],nums[i]
     else:
