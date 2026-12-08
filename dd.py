@@ -52,13 +52,13 @@
 
 
 def maxProfit(prices):
-    min = prices
+    min = prices[0]
     max_profit = 0
 
 
     for curr in prices:
         # Update minimum
-        if min<curr:
+        if min>curr:
             min = curr
         if max_profit< curr-min:
             max_profit = curr-min
