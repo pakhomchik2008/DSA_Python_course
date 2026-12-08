@@ -42,8 +42,7 @@ s = {}
 for i in nums:
     if i not in s:
         s[i] = s.get(i,0)+1
-
-left 
-for val in s.keys():
-    print(val)
+print(s)
+for k,v in s.items():
+    print(k,v)
     
