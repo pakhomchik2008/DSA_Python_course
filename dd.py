@@ -98,14 +98,23 @@
 # else: print(var)
 
 
-gain = [2, 3, -1, 4, -5]
+# gain = [2, 3, -1, 4, -5]
 
-curr = 0
-run_max = 0
+# curr = 0
+# run_max = 0
 
-for i in gain:
+# for i in gain:
+#     curr+=i
+#     if curr>run_max:
+#         run_max = curr
+
+# print(run_max)
+
+
+nums = [-2,1,-3,4,-1,2,1,-5,4]
+curr = nums[0]
+max = 0
+for i in range(1,len(nums)):
     curr+=i
-    if curr>run_max:
-        run_max = curr
-
-print(run_max)
+    if curr <= nums[i]:
+        curr = nums[i]
