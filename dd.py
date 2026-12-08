@@ -69,14 +69,14 @@
 
 
 def replaceElements(arr):
-    maximum = 1
+    running_maximum = 1
 
-    for i in range(len(arr)):
+    for i in range(len(arr)-1,-1,-1):
         # Save original value
-        original = 1
+        original = arr[i]
         # Replace current element
-        
+        arr[i] = running_maximum
         # Update maximum
-
+        running_maximum = original
     return arr
     
