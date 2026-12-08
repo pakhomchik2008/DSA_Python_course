@@ -19,5 +19,7 @@
 k = 2
 nums = [1, 2, 3, 4, 5]
 
-for i in range(k,-1,-1):
-    print(i)
+for i in range(len(nums)):
+    for j in range(k,-1,-1):
+        print(i,j)
+
