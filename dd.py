@@ -51,20 +51,32 @@
 # print(l)
 
 
-def maxProfit(prices):
-    min = prices[0]
-    max_profit = 0
+# def maxProfit(prices):
+#     min = prices[0]
+#     max_profit = 0
 
 
-    for curr in prices:
-        # Update minimum
-        if min>curr:
-            min = curr
-        if max_profit< curr-min:
-            max_profit = curr-min
+#     for curr in prices:
+#         # Update minimum
+#         if min>curr:
+#             min = curr
+#         if max_profit< curr-min:
+#             max_profit = curr-min
 
-        # Update max_profit
+#         # Update max_profit
 
-    return max_profit
+#     return max_profit
 
+
+def replaceElements(arr):
+    maximum = 1
+
+    for i in range(len(arr)):
+        # Save original value
+        original = 1
+        # Replace current element
+        
+        # Update maximum
+
+    return arr
     
