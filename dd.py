@@ -77,6 +77,7 @@ def replaceElements(arr):
         # Replace current element
         arr[i] = running_maximum
         # Update maximum
-        running_maximum = arr[i]
+        if original>running_maximum:
+            running_maximum = original
     return arr
     
