@@ -42,11 +42,8 @@ target = 2
 s = {}
 l = []
 for i in nums:
-    s[i] = s.get(i,0)+1
+    if target-i in nums:
+        s[i] = s.get(i,0)+1
 
+print(s)
 
-for k,v in s.items():
-    if target-k in s:
-        l.append((target-k,k))
-print(len(l))
-    
