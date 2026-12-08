@@ -16,12 +16,23 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-a = [2, 1, 3, 5, 3, 2] 
-s = {}
-for i in a:
-    if i not in s:
-        s[i] = s.get(i,0)+1
-    else:
-        print(i)
-        break
+# a = [2, 1, 3, 5, 3, 2] 
+# s = {}
+# for i in a:
+#     if i not in s:
+#         s[i] = s.get(i,0)+1
+#     else:
+#         print(i)
+#         break
+def first_duplicate(ids):
+    s = {}
+    for i in ids:
+        if i not in s:
+            s[i] = s.get(i,0)+1
+        else:
+            print(i)
+            break
 
+n = [[5,5],]
+
+first_duplicate(n)
