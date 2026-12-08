@@ -118,6 +118,7 @@ for i in range(1,len(nums)):
     curr+=i
     if curr < nums[i]:
         curr = nums[i]
-    
+        if max<curr:
+            max = curr
 
 print(max)
