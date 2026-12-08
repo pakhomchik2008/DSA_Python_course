@@ -16,9 +16,14 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-k = 2
+k = 3
 nums = [1,2,3,4,5]
 
-for i,j in enumerate(nums):
-    print(i,j)
+for i in range(k):
+    nums.insert(i,nums[i-k])
+
+for _ in range(k):
+    nums.pop()
+
+print(nums)
 
