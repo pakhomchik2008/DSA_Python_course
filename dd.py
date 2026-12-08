@@ -43,7 +43,7 @@ s = {}
 l = 0 
 for i in nums:
     if target-i in s:
-        l+= s[i]
+        l+= s[target-i]
     s[i] = s.get(i,0)+1
     
 
