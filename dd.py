@@ -37,8 +37,8 @@
 
 # first_duplicate(n)
 
-nums = [1, 2,2,5, 7, -1, 5]
-target = 6
+nums = [1,2,3,1,1,3]
+target = 4
 s = {}
 l = 0 
 for i in nums:
