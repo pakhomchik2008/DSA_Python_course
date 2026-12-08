@@ -24,15 +24,26 @@
 #     else:
 #         print(i)
 #         break
-def first_duplicate(ids):
-    s = {}
-    for i in ids:
-        if i not in s:
-            s[i] = s.get(i,0)+1
-        else:
-            print(i)
-            break
+# def first_duplicate(ids):
+#     s = {}
+#     for i in ids:
+#         if i not in s:
+#             s[i] = s.get(i,0)+1
+#         else:
+#             print(i)
+#             break
 
-n = [[5,5],]
+# n = [[5,5],]
 
-first_duplicate(n)
+# first_duplicate(n)
+
+nums = [1, 5, 7, -1, 5]
+s = {}
+for i in nums:
+    if i not in s:
+        s[i] = s.get(i,0)+1
+
+left 
+for val in s.keys():
+    print(val)
+    
