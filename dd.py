@@ -16,14 +16,8 @@
 # nums = [7,7,7]
 # print(second_largest(nums))
 
-k = 3
-nums = [1,2,3,4,5]
-
-for i in range(k):
-    nums.insert(i,nums[i-k])
-
-for _ in range(k):
-    nums.pop()
-
-print(nums)
+n = [1]
+for i in range(1,len(n)+2):
+    if i not in n:
+        print(i)
 
