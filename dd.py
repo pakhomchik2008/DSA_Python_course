@@ -42,7 +42,7 @@ target = 2
 s = {}
 l = []
 for i in nums:
-    if target-i in nums:
+    if target-i not in s:
         s[i] = s.get(i,0)+1
 
 print(s)
