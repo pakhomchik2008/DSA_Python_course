@@ -113,7 +113,7 @@
 
 nums = [-2,1,-3,4,-1,2,1,-5,4]
 curr = nums[0]
-max = float('-inf')
+max = nums[0]
 for i in range(1,len(nums)):
     curr+=nums[i]
     if curr < nums[i]:
