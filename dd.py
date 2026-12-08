@@ -37,16 +37,18 @@
 
 # first_duplicate(n)
 
-nums = [1,2,3,1,1,3]
-target = 4
-s = {}
-l = 0 
-for i in nums:
-    if target-i in s:
-        l+= s[target-i]
-    s[i] = s.get(i,0)+1
+# nums = [1,2,3,1,1,3]
+# target = 4
+# s = {}
+# l = 0 
+# for i in nums:
+#     if target-i in s:
+#         l+= s[target-i]
+#     s[i] = s.get(i,0)+1
     
 
-print(s)
-print(l)
+# print(s)
+# print(l)
+
+
 
