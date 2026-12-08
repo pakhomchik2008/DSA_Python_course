@@ -18,9 +18,10 @@
 
 k = 2
 nums = [1, 2, 3, 4, 5]
-print(nums[:k] + nums[k:])
-# for i,j in enumerate(nums):
-#     print(i,j)
-#     nums = nums[k:]+nums[:k]
+# print(nums[k:] + nums[:k])
 
+for j in range(k):
+    print(j)
+    nums[j] = nums[-k]
 
+print(nums)
