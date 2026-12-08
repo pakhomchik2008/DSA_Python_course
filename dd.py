@@ -54,7 +54,10 @@
 strs = ["flower","flow","flight"]
 count = 0 
 for k in strs[1:] :
-    print(k)
+    for j in k:
+        print(j)
+        # if j in strs[0]:
+        #     print(j)
     
 print(strs[1][:count])
 
