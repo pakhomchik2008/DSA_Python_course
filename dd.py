@@ -18,8 +18,9 @@
 
 k = 2
 nums = [1, 2, 3, 4, 5]
+print(nums[:k] + nums[k:])
+# for i,j in enumerate(nums):
+#     print(i,j)
+#     nums = nums[k:]+nums[:k]
 
-for i in range(len(nums)):
-    for j in range(k,-1,-1):
-        print(i,j)
 
