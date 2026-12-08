@@ -20,7 +20,8 @@ a = [2, 1, 3, 5, 3, 2]
 s = {}
 for i in a:
     if i not in s:
-        s.
+        s.get(i,0)+1
     else:
         print(i)
 
+print(s)
