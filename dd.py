@@ -51,4 +51,12 @@
 # print(l)
 
 
+strs = ["flower","flow","flight"]
+count = 0 
+print(strs)
+for k in strs[0] :
+    if k in strs[1] and k in strs[2]:
+        count+=1
+print(strs[1][:count])
 
+    
