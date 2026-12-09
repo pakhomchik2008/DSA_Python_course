@@ -206,12 +206,15 @@
 tokens = ['2','3','+','4','5','+','*']
 result = []
 subres = []
-for value in tokens:
-    for key,value in enumerate(tokens):
-        if value in '+-*/':
-            subres = tokens[key-2:key+1]
-            if value == '+':
-                result.append(int(subres[0]) + int(subres[1]))
+
+for key,value in enumerate(tokens):
+    if value == '+':
+        subres = tokens[key-2:key+1]
+        a = (int(subres[0]) + int(subres[1]))
+        del tokens[key-2:key+1]
+        result.append(a)
+        print(tokens)
+                
             # elif value == '-':
             #     result.append(int(subres[0]) - int(subres[1]))
             # elif value == '*':
@@ -219,7 +222,6 @@ for value in tokens:
             # elif value == '/':
             #     result.append(int(subres[0]) / int(subres[1]))
 
-print(result)
            
-
+print(result)
             
