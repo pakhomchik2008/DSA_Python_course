@@ -208,5 +208,9 @@ result = []
 for value in tokens:
     for key,value in enumerate(tokens):
         if value in '+-*/':
-            tokens[key-2:key+1] = [str(result)]
-print(result)
+            subres = tokens[key-2:key+1]
+            res = f'{subres[0]},{str(subres[-1])},{subres[1]}'
+            result.append(res)
+ 
+
+            
