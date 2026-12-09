@@ -190,14 +190,20 @@
 # print(best)
 
 
-s = ['2','*','2']
+# s = ['2','*','2']
 
-anotehr = []
+# anotehr = []
 
-a = s.pop(-1)
-b = s.pop(-1)
-c = s.pop(-1)
-print(a)
-print(b)
-d = int((a,b,c))
-print(type(b))
+# a = s.pop(-1)
+# b = s.pop(-1)
+# c = s.pop(-1)
+# print(a)
+# print(b)
+# d = int((a,b,c))
+# print(type(b))
+
+
+tokens = ["2", "5", "3", "*", "-"]
+
+g = tokens[1:4]
+print(g)
