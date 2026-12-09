@@ -161,7 +161,7 @@ for current_index in range(1,len(nums)):
 
     if best<current_index:
         best = current_index
-    
+    if best<max_sum:
+        best = max_sum
 
-
-    
+print(best) 
