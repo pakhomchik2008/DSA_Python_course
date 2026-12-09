@@ -231,12 +231,13 @@
 # print(int(tokens[0]))
 
 inp = ['abbc']
-bla = []
-a = inp[0][0]
-b = inp[0][1:]
+res = []
 
-for i in inp[1:]:
-    if a!=i:
-        bla
+for i in inp:
+    for b in i:
+        print(b)
+        if b not in res:
+            res.append(b)
+print(res)
     
 
