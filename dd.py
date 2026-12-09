@@ -143,23 +143,38 @@
     
    
     
-nums = [2,4,5,6]
+# nums = [2,4,5,6]
 
-pointer = 0
+# pointer = 0
+# # for curr_index in range(1,len(nums)):
+# #     if nums[max_index]<nums[curr_index]:
+# #         max_index = curr_index
+# #     if nums[min_index]<nums[max_index]:
+# #         min_index = curr_index
+
+# #     do_1 = (curr_index-pointer) * min(nums[curr_index],nums[pointer])
+# #     do_2 = (curr_index - max_index) * min(nums[max_index],nums[curr_index])
+# #     do_3 = (max(min_index,max_index),min(min_index,max_index)) * min(nums[min_index],nums[max])
+# best = 0
 # for curr_index in range(1,len(nums)):
-#     if nums[max_index]<nums[curr_index]:
-#         max_index = curr_index
-#     if nums[min_index]<nums[max_index]:
-#         min_index = curr_index
+#     for pointer in range(curr_index):
+#         width = curr_index-pointer
+#         area = width * min(nums[pointer], nums[curr_index])
+#         best = max(best,area)
 
-#     do_1 = (curr_index-pointer) * min(nums[curr_index],nums[pointer])
-#     do_2 = (curr_index - max_index) * min(nums[max_index],nums[curr_index])
-#     do_3 = (max(min_index,max_index),min(min_index,max_index)) * min(nums[min_index],nums[max])
+# print(best)
+
+
+nums = [1,1,1]
+
+
+target = 2
+first = nums[0]
+counter = 0
 best = 0
-for curr_index in range(1,len(nums)):
-    for pointer in range(curr_index):
-        width = curr_index-pointer
-        area = width * min(nums[pointer], nums[curr_index])
-        best = max(best,area)
-
-print(best)
+for curr in range(1,len(nums)):
+    first+=nums[curr]
+    if first == target:
+        counter = curr
+print(counter)
+        
