@@ -179,13 +179,14 @@
 # print(counter)
         
 s = 'abcabcbb'
+c=1
+g = f'{s[:1]}'
 
-p = s[0]
-c=0
-g = f'{p}'
-for i in s:
-    if p!=i and i not in g:
+for i in s[1:]:
+    if i not in g:
         g+=i
         c+=1
-        p=i
+    
+if len(s) == 0:
+    c=0
 print(c)
