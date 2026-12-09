@@ -250,12 +250,12 @@ t = 'ad#c'
 for i in s:
     if i =='#':
         s_s.pop()
-    s_s.append(i)
+    else: s_s.append(i)
     
 for j in t:
     if j == '#':
         s_t.pop()
-    s_t.append(j)
+    else: s_t.append(j)
 
 print(s_s)
 print(s_t)
