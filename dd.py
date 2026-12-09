@@ -178,13 +178,26 @@
 #         counter = curr
 # print(counter)
         
-s = 'abcdgabb'
-g = ''
-best = 0
+# s = 'abcdgabb'
+# g = ''
+# best = 0
 
-for i in s:
-    if i in g:
-        g = g[g.index(i)+1:]
-    g+=i
-    best = max(best,len(g))
-print(best)
+# for i in s:
+#     if i in g:
+#         g = g[g.index(i)+1:]
+#     g+=i
+#     best = max(best,len(g))
+# print(best)
+
+
+s = ['2','*','2']
+
+anotehr = []
+
+a = s.pop(-1)
+b = s.pop(-1)
+c = s.pop(-1)
+print(a)
+print(b)
+d = int((a,b,c))
+print(type(b))
