@@ -138,12 +138,12 @@ for curr in range(1,len(prices)):
     if best_deal<deal:
         best_deal = deal
 
-    if min_price<prices[curr]:
-        best_buy = min_price
-    if min_price>prices[curr]:
-        best_sell = prices[curr]
-    if best_buy+best_sell > best_deal:
-        best_deal = best_buy+best_sell
+    # if min_price<prices[curr]:
+    #     best_buy = min_price
+    # if min_price>prices[curr]:
+    #     best_sell = prices[curr]
+    # if best_buy+best_sell > best_deal:
+    #     best_deal = best_buy+best_sell
 
     min_price = prices[curr]
 
