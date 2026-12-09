@@ -178,7 +178,7 @@
 #         counter = curr
 # print(counter)
         
-s = 'abcabcbb'
+s = 'abcad'
 c=1
 g = f'{s[:1]}'
 
