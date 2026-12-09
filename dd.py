@@ -230,4 +230,13 @@
 #     break
 # print(int(tokens[0]))
 
+inp = ['abbc']
+bla = []
+a = inp[0][0]
+b = inp[0][1:]
+
+for i in inp[1:]:
+    if a!=i:
+        bla
+    
 
