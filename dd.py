@@ -165,16 +165,27 @@
 # print(best)
 
 
-nums = [1,-1,1]
+# nums = [1,-1,1]
 
 
-target = 1
-first = nums[0]
-counter = 0
-best = 0
-for curr in range(1,len(nums)):
-    first+=nums[curr]
-    if first == target:
-        counter = curr
-print(counter)
+# target = 1
+# first = nums[0]
+# counter = 0
+# best = 0
+# for curr in range(1,len(nums)):
+#     first+=nums[curr]
+#     if first == target:
+#         counter = curr
+# print(counter)
         
+s = 'abcabcbb'
+
+p = s[0]
+c=0
+g = f'{p}'
+for i in s:
+    if p!=i and i not in g:
+        g+=i
+        c+=1
+        p=i
+print(c)
