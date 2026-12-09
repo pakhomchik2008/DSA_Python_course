@@ -125,21 +125,43 @@
 
 
 # prices = [7, 4, 8, 2, 5]
-prices = [2,5,8]
-min_price = prices[0]
-deal = 0
+# prices = [2,5,8]
+# min_price = prices[0]
+# deal = 0
 
-best_deal = float('-inf')
+# best_deal = float('-inf')
 
-for curr in range(1,len(prices)):
-    deal = prices[curr]-min_price
-    if best_deal<deal:
-        best_deal = deal
+# for curr in range(1,len(prices)):
+#     deal = prices[curr]-min_price
+#     if best_deal<deal:
+#         best_deal = deal
 
-    if prices[curr]<min_price:
-        min_price = prices[curr]
-        
-print(best_deal)
+#     if prices[curr]<min_price:
+#         min_price = prices[curr]
+
+# print(best_deal)
     
    
+    
+nums = [2,5,3,4]
+
+pointer = 0
+index = 0
+index_nums = 0
+max = 0
+max_index = 0
+
+best = 0
+for current_index in range(1,len(nums)):
+    if max<nums[current_index]:
+        max = nums[current_index]
+        max_index = current_index
+    current_sum = (current_index-pointer) * min((nums[current_index],nums[pointer]))
+    max_sum = (max_index - current_index) * min(nums[current_index],nums[pointer])
+
+    if best<current_index:
+        best = current_index
+    
+
+
     
