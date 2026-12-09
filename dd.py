@@ -165,10 +165,10 @@
 # print(best)
 
 
-nums = [1,1,1]
+nums = [1,-1,1]
 
 
-target = 2
+target = 1
 first = nums[0]
 counter = 0
 best = 0
