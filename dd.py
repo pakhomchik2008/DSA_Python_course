@@ -206,7 +206,7 @@
 tokens = ['2','3','+','4','5','+','*']
 result = []
 for value in tokens:
-    if value in '+-*/':
-        tokens[value-2:value+1] = [str(result)]
-
+    for key,value in enumerate(tokens):
+        if value in '+-*/':
+            tokens[key-2:key+1] = [str(result)]
 print(result)
