@@ -230,14 +230,26 @@
 #     break
 # print(int(tokens[0]))
 
-inp = ['azzxyy']
-res = []
+# inp = ['azzxyy']
+# res = []
 
-for i in inp:
-    for b in i:
-        if res and res[-1] == b:
-            res.pop()
-        else:
-            res.append(b)
-print(''.join(res))
-    
+# for i in inp:
+#     for b in i:
+#         if res and res[-1] == b:
+#             res.pop()
+#         else:
+#             res.append(b)
+# print(''.join(res))
+
+
+s = ['ab#c']
+s_r = []
+t = 'ad#c'
+
+for i in s:
+    for k,v in enumerate(i):
+        if v == '#':
+            print('d')
+            del s[k-1]
+print(s)
+            
