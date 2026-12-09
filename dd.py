@@ -185,5 +185,6 @@ best = 0
 for i in s:
     if i in g:
         g = g[g.index(i)+1:]
-
-print(max(best,len(g)))
+    g+=i
+    best = max(best,len(g))
+print(best)
