@@ -230,16 +230,14 @@
 #     break
 # print(int(tokens[0]))
 
-inp = ['abbc']
+inp = ['azzxyy']
 res = []
 
 for i in inp:
     for b in i:
-        if b not in res:
-            res.append(b)
-            print(res)
-        if b !=res[-1]:
+        if res and res[-1] == b:
             res.pop()
-            print(res)
+        else:
+            res.append(b)
+print(''.join(res))
     
-
