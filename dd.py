@@ -238,7 +238,7 @@ for i in inp:
         if b not in res:
             res.append(b)
             print(res)
-        if b in res:
+        if b !=res[-1]:
             res.pop()
             print(res)
     
