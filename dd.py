@@ -180,13 +180,17 @@
         
 s = 'abcad'
 c=1
+best = c
 g = f'{s[:1]}'
 
 for i in s[1:]:
     if i not in g:
         g+=i
         c+=1
+    if i in g:
+        best = c
+        c = 0
     
 if len(s) == 0:
-    c=0
-print(c)
+    best,c=0
+print(best)
