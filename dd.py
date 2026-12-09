@@ -263,7 +263,16 @@
 
 
 
+inp = '([)]'
+correct = {'()','[]', '{}'}
+stack = []
 
-
-
+for char in inp:
+    if char in '([{':
+        stack.append(char)
+    else:
+        if not stack or stack[-1] + char not in correct:
+            print('false')
+        stack.pop()
+    print(not stack)
             
