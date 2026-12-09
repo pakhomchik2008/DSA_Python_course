@@ -261,19 +261,9 @@
 # print(s_t)
 # print(s_s == s_t) 
 
-inp = '()'
 
 
-def idk(inp):
-    res = []
-    for i in inp:
-        if i in ')}]' and ''.join(res) not in '([{': 
-            return False
-        res.append(i)
-        
-    return True
 
-print(idk(inp))
 
 
             
