@@ -261,14 +261,14 @@
 # print(s_t)
 # print(s_s == s_t) 
 
-inp = '(){[[]))])'
+inp = '()'
 
 
 def idk(inp):
     res = []
     for i in inp:
         res.append(i)
-        if i in ')}]' and ')]}' not in ''.join(res):
+        if i in ')}]' and '([{' not in ''.join(res):
             return False
         
     return True
