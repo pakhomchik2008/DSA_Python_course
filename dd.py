@@ -203,29 +203,31 @@
 # print(type(b))
 
 
-tokens = ['2','3','+','4','5','+','*']
-result = []
-subres = []
-sub_total = 0
+# tokens = ['2','3','+','4','5','+','*']
+# result = []
+# subres = []
+# sub_total = 0
 
-while len(tokens>1):
-    for key,value in enumerate(tokens):
-        if value in '+-*/':
-            subres = tokens[key - 2:key + 1]
-            left = subres[0]
-            right = subres[1]
+# while len(tokens>1):
+#     for key,value in enumerate(tokens):
+#         if value in '+-*/':
+#             subres = tokens[key - 2:key + 1]
+#             left = subres[0]
+#             right = subres[1]
 
-        if value == '+':
-            sub_total = left+right
-        if value == '-':
-            sub_total = left-right
-        if value == '*':
-            sub_total * left+right
-        if value == '/':
-            sub_total = left/right
+#         if value == '+':
+#             sub_total = left+right
+#         if value == '-':
+#             sub_total = left-right
+#         if value == '*':
+#             sub_total * left+right
+#         if value == '/':
+#             sub_total = left/right
 
-    del tokens[key - 2:key + 1]
-    tokens.insert(k-2,sub_total)
-    print(tokens)
-    break
-print(int(tokens[0]))
+#     del tokens[key - 2:key + 1]
+#     tokens.insert(k-2,sub_total)
+#     print(tokens)
+#     break
+# print(int(tokens[0]))
+
+
