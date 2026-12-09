@@ -238,6 +238,8 @@ for i in inp:
         print(b)
         if b not in res:
             res.append(b)
+        if b in res:
+            res.pop()
 print(res)
     
 
