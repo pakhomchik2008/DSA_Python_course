@@ -242,14 +242,23 @@
 # print(''.join(res))
 
 
-s = ['ab#c']
-s_r = []
+s = 'ab#c'
+s_s = []
+s_t = []
 t = 'ad#c'
 
 for i in s:
-    for k,v in enumerate(i):
-        if v == '#':
-            print('d')
-            del s[k-1]
-print(s)
+    if i =='#':
+        s_s.pop()
+    s_s.append(i)
+    
+for j in t:
+    if j == '#':
+        s_t.pop()
+    s_t.append(i)
+
+print(s_s)
+print(s_t)
+print(s_s == s_t) 
+
             
