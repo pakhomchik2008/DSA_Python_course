@@ -211,7 +211,7 @@ for key,value in enumerate(tokens):
     if value == '+':
         subres = tokens[key-2:key+1]
         a = (int(subres[0]) + int(subres[1]))
-        tokens.insert(key,a)
+        tokens.insert(key - 2, str(a))
         
                 
             # elif value == '-':
@@ -222,5 +222,5 @@ for key,value in enumerate(tokens):
             #     result.append(int(subres[0]) / int(subres[1]))
 
            
-print(result)
+print(tokens)
             
