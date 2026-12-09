@@ -235,11 +235,11 @@ res = []
 
 for i in inp:
     for b in i:
-        print(b)
         if b not in res:
             res.append(b)
+            print(res)
         if b in res:
             res.pop()
-print(res)
+            print(res)
     
 
