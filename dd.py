@@ -178,19 +178,12 @@
 #         counter = curr
 # print(counter)
         
-s = 'abcad'
-c=1
-best = c
-g = f'{s[:1]}'
+s = 'abcdgabb'
+g = ''
+best = 0
 
-for i in s[1:]:
-    if i not in g:
-        g+=i
-        c+=1
+for i in s:
     if i in g:
-        best = c
-        c = 0
-    
-if len(s) == 0:
-    best,c=0
-print(best)
+        g = g[g.index(i)+1:]
+
+print(max(best,len(g)))
