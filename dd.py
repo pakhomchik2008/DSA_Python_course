@@ -153,15 +153,10 @@ max_index = 0
 
 best = 0
 for current_index in range(1,len(nums)):
-    if max<nums[current_index]:
-        max = nums[current_index]
+    if nums[current_index]>nums[pointer]:
+        # max = nums[current_index]
         max_index = current_index
     current_sum = (current_index-pointer) * min((nums[current_index],nums[pointer]))
-    max_sum = (max_index - current_index) * min(nums[current_index],nums[pointer])
-
-    if best<current_index:
-        best = current_index
-    if best<max_sum:
-        best = max_sum
+    max_sum = (current_index - max_index) * min(nums[current_index],nums[max_index])
 
 print(best) 
