@@ -255,7 +255,7 @@ for i in s:
 for j in t:
     if j == '#':
         s_t.pop()
-    s_t.append(i)
+    s_t.append(j)
 
 print(s_s)
 print(s_t)
