@@ -146,19 +146,13 @@
 nums = [2,5,3,4]
 
 pointer = 0
-index = 0
-index_nums = 0
-max = nums[0]
 max_index = 0
 
-for current_index in range(1,len(nums)):
-    if nums[current_index]>max:
-        max = nums[current_index]
-        max_index = current_index
-    current_sum = (current_index-pointer) * min((nums[current_index],nums[pointer]))
-    max_sum = (current_index - max_index) * min(nums[current_index],nums[max_index])
+for curr_index in range(1,len(nums)):
+    if nums[max_index]<nums[curr_index]:
+        max_index = curr_index
 
-if current_index<max_sum:
-    print(current_index)
-else:
-    print(max_sum)
+    do_1 = (curr_index-pointer) * min(nums[curr_index],nums[pointer])
+    do_2 = (curr_index - max_index) * min(nums[curr_index],nums[pointer])
+
+print(max(do_1,do_2))
