@@ -212,12 +212,12 @@ for value in tokens:
             subres = tokens[key-2:key+1]
             if value == '+':
                 result.append(int(subres[0]) + int(subres[1]))
-            elif value == '-':
-                result.append(int(subres[0]) - int(subres[1]))
-            elif value == '*':
-                result.append(int(subres[0]) * int(subres[1]))
-            elif value == '/':
-                result.append(int(subres[0]) / int(subres[1]))
+            # elif value == '-':
+            #     result.append(int(subres[0]) - int(subres[1]))
+            # elif value == '*':
+            #     result.append(int(subres[0]) * int(subres[1]))
+            # elif value == '/':
+            #     result.append(int(subres[0]) / int(subres[1]))
 
 print(result)
            
