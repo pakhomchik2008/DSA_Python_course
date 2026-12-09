@@ -267,9 +267,9 @@ inp = '()'
 def idk(inp):
     res = []
     for i in inp:
-        if i in ')}]' and '([{' not in ''.join(res):
+        res.append(i)
+        if i in any(')}]') and '([{' not in ''.join(res):
             return False
-    res.append(i)
         
     return True
 
