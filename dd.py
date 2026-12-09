@@ -143,7 +143,7 @@
     
    
     
-nums = [2,5,3,4]
+nums = [1,4,5,6]
 
 pointer = 0
 max_index = 0
@@ -153,6 +153,6 @@ for curr_index in range(1,len(nums)):
         max_index = curr_index
 
     do_1 = (curr_index-pointer) * min(nums[curr_index],nums[pointer])
-    do_2 = (curr_index - max_index) * min(nums[curr_index],nums[pointer])
+    do_2 = (curr_index - max_index) * min(nums[max_index],nums[curr_index])
 
 print(max(do_1,do_2))
