@@ -127,14 +127,16 @@
 prices = [7, 4, 8, 2, 5]
 
 min_price = prices[0]
-deal = float('-inf')
-best_deal = 0
+deal = 0
+best_deal = float('-inf')
 
 for curr in range(1,len(prices)):
     deal = curr-min_price
-    min_price = curr
     if best_deal<deal:
         best_deal = deal
+    min_price = curr
+
+print(best_deal)
     
    
     
