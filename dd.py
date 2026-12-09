@@ -211,9 +211,8 @@ for key,value in enumerate(tokens):
     if value == '+':
         subres = tokens[key-2:key+1]
         a = (int(subres[0]) + int(subres[1]))
-        del tokens[key-2:key+1]
-        result.append(a)
-        print(tokens)
+        tokens.insert(key,a)
+        
                 
             # elif value == '-':
             #     result.append(int(subres[0]) - int(subres[1]))
