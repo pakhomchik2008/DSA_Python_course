@@ -111,14 +111,28 @@
 # print(run_max)
 
 
-nums = [-2,1,-3,4,-1,2,1,-5,4]
-curr = nums[0]
-max = nums[0]
-for i in range(1,len(nums)):
-    curr+=nums[i]
-    if curr < nums[i]:
-        curr = nums[i]
-    if max<curr:
-        max = curr
+# nums = [-2,1,-3,4,-1,2,1,-5,4]
+# curr = nums[0]
+# max = nums[0]
+# for i in range(1,len(nums)):
+#     curr+=nums[i]
+#     if curr < nums[i]:
+#         curr = nums[i]
+#     if max<curr:
+#         max = curr
 
-print(max)
+# print(max)
+
+
+prices = [7, 4, 8, 2, 5]
+
+min_price = prices[0]
+best_deal = 0
+
+for curr in range(1,len(prices)):
+    min_price+=curr
+    best_deal = min_price
+    if min_price<0:
+        min_price = curr
+   
+    
