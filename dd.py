@@ -207,6 +207,6 @@ tokens = ['2','3','+','4','5','+','*']
 result = []
 for value in tokens:
     if value in '+-*/':
-        tokens[value-2:value+1] = [str[result]]
+        tokens[value-2:value+1] = [str(result)]
 
 print(result)
