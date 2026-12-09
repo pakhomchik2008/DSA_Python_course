@@ -242,23 +242,38 @@
 # print(''.join(res))
 
 
-s = 'ab#c'
-s_s = []
-s_t = []
-t = 'ad#c'
+# s = 'ab#c'
+# s_s = []
+# s_t = []
+# t = 'ad#c'
 
-for i in s:
-    if i =='#':
-        s_s.pop()
-    else: s_s.append(i)
+# for i in s:
+#     if i =='#':
+#         s_s.pop()
+#     else: s_s.append(i)
     
-for j in t:
-    if j == '#':
-        s_t.pop()
-    else: s_t.append(j)
+# for j in t:
+#     if j == '#':
+#         s_t.pop()
+#     else: s_t.append(j)
 
-print(s_s)
-print(s_t)
-print(s_s == s_t) 
+# print(s_s)
+# print(s_t)
+# print(s_s == s_t) 
+
+inp = '([}]'
+
+
+def idk(inp):
+    res = []
+    for i in inp:
+        res.append(i)
+        if i in ')}]' and ')]}' not in ''.join(res):
+            return False
+        else:
+            return True
+
+print(idk(inp))
+
 
             
