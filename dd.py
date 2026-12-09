@@ -203,7 +203,7 @@
 # print(type(b))
 
 
-tokens = ["2", "5", "3", "*", "-"]
+tokens = ['2','3','+']
 
 g = tokens[1:4]
 print(g)
