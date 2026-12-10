@@ -156,8 +156,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
         self.length-=1
         return pointer
 
-
-
+    def delete_all(self):
+        self.tail.next = None
+        self.head = None
+        self.tail = None
+        self.length == 0
 
     def __str__(self):
         temp_node = self.head
@@ -198,6 +201,10 @@ print(csLinkedList)
 print(csLinkedList.remove(0))
 print(csLinkedList)
 
+csLinkedList.delete_all()
+print(csLinkedList)
+csLinkedList.append(10)
+print(csLinkedList)
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
 
