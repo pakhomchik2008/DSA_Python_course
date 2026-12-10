@@ -125,13 +125,21 @@ class CSLinkedList:
             self.tail = new_node
         self.length += 1
  
+    # def count_numbers(self):
+    #     pointer = self.head
+    #     seen = {}
+    #     for i in range(self.length):
+    #         seen[pointer.value] = seen.get(pointer.value,0) + 1
+    #         pointer = pointer.next
+    #     return seen
+
     def count_nodes(self):
         pointer = self.head
-        seen = {}
-        for i in range(self.length):
-            seen[i] = seen.get(pointer.value,0) + 1
+        counter = 0
+        for _ in range(self.length):
+            counter+=1
             pointer = pointer.next
-        return seen
+        return counter
 
 cs = CSLinkedList()
 cs.append(10)
