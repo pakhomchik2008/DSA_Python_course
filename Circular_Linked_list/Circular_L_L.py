@@ -113,6 +113,9 @@ class CSLinkedList:     #creating a circular linked list with nothing
         self.length-=1
         return pointer.value
 
+    def pop_last(self):
+        pointer = self.tail
+        
 
 
     def __str__(self):
