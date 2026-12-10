@@ -50,6 +50,12 @@ class CSLinkedList:
             while pointer.value != value:
                 prev = prev.next
                 pointer = pointer.next
+            
+            if pointer == self.length:
+                prev = self.tail
+                self.tail.next = self.head
+                pointer.next = None
+                
             prev.next = prev.next.next
             pointer.next = None
 
