@@ -89,6 +89,20 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def get(self,index):
         pointer = self.head
 
+        if index == -1:
+            return self.tail
+        
+        elif index>self.length or index<self.length:
+            return Exception('Index Out of range')
+        
+        else:
+            for _ in range(index):
+                pointer = pointer.next
+            return pointer.value
+    
+        
+        
+
 
     def __str__(self):
         temp_node = self.head
@@ -121,7 +135,8 @@ print("After insert:", csLinkedList.head.value)    # expected 2
 
 csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
-print(csLinkedList.search(120))
+# print(csLinkedList.search(120))
+print(csLinkedList.get(2))
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
