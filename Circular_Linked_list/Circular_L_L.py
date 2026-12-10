@@ -141,6 +141,14 @@ class CSLinkedList:     #creating a circular linked list with nothing
         return pointer
 
     def remove(self,index):
+        if index < 0 or index >=self.length:
+            return None
+
+        elif index == 0:
+            return self.pop_first()
+        elif index == self.length:
+            return self.pop_last
+        
         prev = self.get(index-1)
         pointer = prev.next
         prev.next = prev.next.next
@@ -187,7 +195,7 @@ csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
 csLinkedList.set(0,1001)
 print(csLinkedList)
-print(csLinkedList.remove(10))
+print(csLinkedList.remove(0))
 print(csLinkedList)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
