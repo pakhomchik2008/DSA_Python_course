@@ -4,4 +4,7 @@
 #pop()
 #peek() - return last el, but last element is saved just check the top element
 #isEmpty
-# Delete All - 
+# Delete All 
+
+# Using Array/List
+# Using Linked List
