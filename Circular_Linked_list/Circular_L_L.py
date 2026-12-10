@@ -99,6 +99,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
             for _ in range(index):
                 pointer = pointer.next
             return pointer.value
+
+    def set(self,index,value):
+        pointer = self.get(index)
+        
+
     
         
         
