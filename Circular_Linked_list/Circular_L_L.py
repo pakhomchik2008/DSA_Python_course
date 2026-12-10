@@ -105,6 +105,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
         pointer.value = value
         return True
 
+    def pop_first(self):
+        self.head = self.head.next
+
+
 
     def __str__(self):
         temp_node = self.head
