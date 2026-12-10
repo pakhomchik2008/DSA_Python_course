@@ -128,7 +128,7 @@ class CSLinkedList:     #creating a circular linked list with nothing
         while temp.next is not self.tail:
             temp = temp.next
         temp = self.tail
-        
+        self.tail.next = self.head
 
 
 
