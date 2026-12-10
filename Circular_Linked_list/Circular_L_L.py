@@ -141,8 +141,8 @@ class CSLinkedList:     #creating a circular linked list with nothing
         return pointer
 
     def remove(self,index):
-        pointer = self.get(index)
         prev = self.get(index-1)
+        pointer = prev.next
         prev.next = prev.next.next
         pointer.next = None
         self.length-=1
