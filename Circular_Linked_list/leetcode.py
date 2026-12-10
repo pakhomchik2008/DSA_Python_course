@@ -42,6 +42,16 @@ class CSLinkedList:
             self.head = prev.next
             prev.next = None
             self.tail.next = self.head
+        elif pointer.value == value:
+            prev.next = prev.next.next
+            pointer.next = None
+
+        while pointer.value != value:
+            prev = prev.next
+            pointer = pointer.next
+        prev.next = prev.next.next
+        pointer.next = None
+
         self.length -=1
 
 
@@ -52,5 +62,5 @@ cs.append(10)
 cs.append(20)
 cs.append(30)
 cs.append(40)
-cs.delete_by_value(10)
+cs.delete_by_value(30)
 print(cs)
