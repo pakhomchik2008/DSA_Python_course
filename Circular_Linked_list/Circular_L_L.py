@@ -71,7 +71,7 @@ class CSLinkedList:     #creating a circular linked list with nothing
         
     def traverse(self):
         pointer = self.head
-        while pointer:
+        while pointer is not None:
             print(pointer.value)
             pointer = pointer.next
             if pointer == self.head:
@@ -104,7 +104,7 @@ csLinkedList.insert(0,2)
 
 # print(csLinkedList.tail.next.value)
 # print(csLinkedList.tail.value)
-csLinkedList.traverse()
+print(csLinkedList.traverse())
 
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
