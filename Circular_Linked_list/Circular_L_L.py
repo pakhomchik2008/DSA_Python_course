@@ -54,7 +54,7 @@ class CSLinkedList:     #creating a circular linked list with nothing
         if index == 0:
             new_node.next = self.head
             self.head = new_node
-        
+            self.tail.next = self.head
             
 
     def __str__(self):
