@@ -192,12 +192,14 @@ class CSLinkedList:
         mid = (self.length+1)//2
         count = 1
         curr = self.head
-        
+
+        first_list.head = self.head
         while count<=mid:
             first_list.append(curr.value)
             curr = curr.next
             count+=1 
-
+        
+        second_list.head = self.head
         while curr!=self.head:
             second_list.append(curr.value)
             curr = curr.next
