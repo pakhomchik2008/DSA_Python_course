@@ -21,6 +21,8 @@ class Stack:
         return len(self.items) == 0
 
     def pop(self):      #pop element - removes element and returns it
+        if self.is_empty():
+            return 'Stack is empty'
         return self.items.pop()
     
     def __str__(self):      #Time compl,space compl ---> O(N)
@@ -33,4 +35,5 @@ class Stack:
 my_stack = Stack()
 my_stack.push(10)
 my_stack.push(20)
+my_stack.pop()
 print(my_stack)
