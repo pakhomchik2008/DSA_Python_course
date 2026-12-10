@@ -187,7 +187,8 @@ csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
 csLinkedList.set(0,1001)
 print(csLinkedList)
-print(csLinkedList.pop_first())
+print(csLinkedList.remove(10))
+print(csLinkedList)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
