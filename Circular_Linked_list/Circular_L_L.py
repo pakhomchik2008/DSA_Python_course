@@ -123,15 +123,31 @@ class CSLinkedList:     #creating a circular linked list with nothing
         
 
     def pop_last(self):
-        pointer = self.tail
-        temp = self.head
-        while temp.next is not self.tail:
-            temp = temp.next
-        self.tail = temp
-        self.tail.next = self.head
+        if self.length == 1:
+            self.head = None
+            self.tail = None
+            return pointer
+        if self.length == 0:
+            return None
+        else:
+            pointer = self.tail
+            temp = self.head
+            while temp.next is not self.tail:
+                temp = temp.next
+            self.tail = temp
+            self.tail.next = self.head
+            pointer.next = None
+        self.length-=1
+        return pointer
+
+    def remove(self,index):
+        pointer = self.get(index)
+        prev = self.get(index-1)
+        prev.next = prev.next.next
         pointer.next = None
         self.length-=1
         return pointer
+
 
 
 
