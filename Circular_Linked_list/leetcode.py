@@ -186,10 +186,10 @@ class CSLinkedList:
         self.length += 1
 
     def split_list(self):
-        first_list = CSLinkedList
-        second_list = CSLinkedList
+        first_list = CSLinkedList()
+        second_list = CSLinkedList()
         
-        mid = (self.length//2)
+        mid = self.length//2
         count = 1
         curr = self.head
         
@@ -197,7 +197,12 @@ class CSLinkedList:
             first_list.append(curr.value)
             curr = curr.next
             count+=1 
-        return first_list
+
+        while self.length+1 != count:
+            second_list.append(curr.value)
+            curr = curr.next
+            count+=1
+        return first_list, second_list
 
 
 cs = CSLinkedList()
@@ -207,5 +212,6 @@ cs.append(30)
 cs.append(40)
 cs.append(50)
 cs.append(60)
+cs.append(70)
 print(cs)
 print(cs.split_list())
