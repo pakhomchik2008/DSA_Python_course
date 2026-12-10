@@ -41,6 +41,7 @@ class CSLinkedList:
         if prev.value == value:
             self.head = prev.next
             prev.next = None
+            self.tail.next = self.head
         self.length -=1
 
 
