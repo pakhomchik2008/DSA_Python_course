@@ -86,23 +86,24 @@ class CSLinkedList:     #creating a circular linked list with nothing
             pointer = pointer.next
         return False
 
-    def get(self,index):
-        pointer = self.head
+    def get(self, index):
         if index == -1:
             return self.tail
-        elif index>self.length or index<self.length:
-            return Exception('Index Out of range')
-        else:
-            for _ in range(index):
-                pointer = pointer.next
-            return pointer.value
+        if index < 0 or index >= self.length:
+            return None
 
-    def set(self,index,value):
+        pointer = self.head
+        for _ in range(index):
+            pointer = pointer.next
+        return pointer
+
+    def set(self, index, value):
         pointer = self.get(index)
-        if pointer:
-            pointer.value = value
-            return True
-        return False
+        if pointer is None:
+            return False
+
+        pointer.value = value
+        return True
 
 
     def __str__(self):
