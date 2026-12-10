@@ -198,7 +198,10 @@ class CSLinkedList:
             first_list.append(curr.value)
             curr = curr.next
             count+=1 
-        
+        first_list.tail = curr
+        first_list.tail.next = self.head
+
+
         head2 = curr
         second_list.head = curr
         while curr!=self.head:
@@ -206,6 +209,7 @@ class CSLinkedList:
             curr = curr.next
             count+=1
         second_list.tail = curr
+        second_list.tail.next = head2
         return first_list, second_list
 
 
