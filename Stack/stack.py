@@ -58,7 +58,9 @@ class Node:
         self.next = None
 
 class Stack:
-    def __init__(self):
+    def __init__(self,value):
         new_node = Node(value)
         self.top = None
-        self.length = 1
+        self.length = 0
+
+new_stack = Stack()
