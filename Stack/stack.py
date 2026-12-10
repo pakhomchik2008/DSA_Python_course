@@ -9,36 +9,45 @@
 # Using Array/List
 # Using Linked List
 
-class Stack:
-    def __init__(self):
-        self.items = []
-        self.length = 0
+# class Stack:
+#     def __init__(self):
+#         self.items = []
+#         self.length = 0
 
-    def push(self,element): #pushes el on the top of the stack
-        self.items.append(element)
+#     def push(self,element): #pushes el on the top of the stack
+#         self.items.append(element)
 
-    def is_empty(self): #check whether is empty
-        return len(self.items) == 0
+#     def is_empty(self): #check whether is empty
+#         return len(self.items) == 0
 
-    def pop(self):      #pop element - removes element and returns it
-        if self.is_empty():
-            return 'Stack is empty'
-        return self.items.pop()
-    def peek(self):
-        if self.is_empty():
-            return 'Stack is empty'
-        return self.items[-1]
+#     def pop(self):      #pop element - removes element and returns it
+#         if self.is_empty():
+#             return 'Stack is empty'
+#         return self.items.pop()
+#     def peek(self):
+#         if self.is_empty():
+#             return 'Stack is empty'
+#         return self.items[-1]
     
-    def __str__(self):      #Time compl,space compl ---> O(N)
-        if self.is_empty():
-            return 'Stack is empty'
-        values = [str(x) for x in reversed(self.items)]
-        return '\n'.join(values)
+#     def __str__(self):      #Time compl,space compl ---> O(N)
+#         if self.is_empty():
+#             return 'Stack is empty'
+#         values = [str(x) for x in reversed(self.items)]
+#         return '\n'.join(values)
+#     def size(self):
+#         return len(self.items)
+#     def clear(self):
+#         self.items = []
 
 
-my_stack = Stack()
-my_stack.push(10)
-my_stack.push(20)
-my_stack.pop()
-print(my_stack)
-print(my_stack.peek)
+# my_stack = Stack()
+# my_stack.push(10)
+# my_stack.push(20)
+# my_stack.pop()
+# print(my_stack)
+# print(my_stack.peek())
+
+
+# --------------------------------------------- Stack using Linked List -----------------------------
+
+#linked list -> stack
