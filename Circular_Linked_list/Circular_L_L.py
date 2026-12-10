@@ -47,18 +47,22 @@ class CSLinkedList:     #creating a circular linked list with nothing
         new_node = Node(value)
         previous = self.head
         if index == 0:
-            new_node.next = self.head
-            self.head = new_node
-            self.tail.next = self.head
-        elif self.length == 0:
-            self.head = new_node
-            self.tail = new_node
-            self.tail.next = new_node
+            if self.length == 0:
+                self.head = new_node
+                self.tail = new_node
+                self.tail.next = new_node
+            else:
+                new_node.next = self.head
+                self.head = new_node
+                self.tail.next = self.head       
         else:
             for _ in range(index-1):
                 previous = previous.next
             new_node.next = previous.next
             previous.next = new_node
+            self.tail.next = new_node
+            new_node.next = self.head
+            self.tail = new_node
         self.length+=1
         
             
@@ -81,12 +85,19 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
 csLinkedList = CSLinkedList()
 # print(CSLinkedList.head)  # Output: None
-# csLinkedList.append(10)
-# csLinkedList.prepend(50)
+csLinkedList.append(10)
+csLinkedList.prepend(50)
+csLinkedList.append(100)
 
 
-csLinkedList.insert(0,100)
-print(csLinkedList)
+csLinkedList.insert(0,2)
+
+# print(csLinkedList.tail.next.value)
+# print(csLinkedList.tail.value)
+csLinkedList.insert(4,1010)
+print(csLinkedList.tail.value)
+
+
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
