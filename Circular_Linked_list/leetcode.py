@@ -51,13 +51,13 @@ class CSLinkedList:
                 prev = prev.next
                 pointer = pointer.next
             
-            if pointer == self.length:
+            if pointer == self.tail:
                 prev = self.tail
+                prev.next = None
                 self.tail.next = self.head
+            else:
+                prev.next = prev.next.next
                 pointer.next = None
-                
-            prev.next = prev.next.next
-            pointer.next = None
 
         self.length -=1
 
