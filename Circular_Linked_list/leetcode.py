@@ -48,7 +48,7 @@ class CSLinkedList:
         
 
         else:
-            while pointer.value != value:
+            while pointer.value:
                 prev = prev.next
                 pointer = pointer.next
             
