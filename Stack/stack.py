@@ -16,7 +16,8 @@ class Stack:
     def push(self,element):
         self.items.append(element)
     def __str__(self):
-        pass
+        values = [str(x) for x in reversed(self.items)]
+        return '\n'.join(values)
 
 my_stack = Stack()
 
