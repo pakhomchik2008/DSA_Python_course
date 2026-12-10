@@ -79,8 +79,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
                 break
     def search(self,value):
         pointer = self.head
-        while pointer is not None:
+        for i in range(self.length):
             pointer = pointer.next
+            if pointer == value:
+                print(i)
+
 
     def __str__(self):
         temp_node = self.head
