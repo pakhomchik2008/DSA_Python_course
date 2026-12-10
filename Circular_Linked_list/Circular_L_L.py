@@ -102,11 +102,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
     def set(self,index,value):
         pointer = self.get(index)
-        
-
-    
-        
-        
+        if pointer:
+            pointer.value = value
+            return True
+        return False
 
 
     def __str__(self):
@@ -141,7 +140,10 @@ print("After insert:", csLinkedList.head.value)    # expected 2
 csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
 # print(csLinkedList.search(120))
-print(csLinkedList.get(2))
+# print(csLinkedList.get(2))
+
+csLinkedList.set(2,000)
+print(csLinkedList)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
