@@ -80,9 +80,9 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def search(self,value):
         pointer = self.head
         for i in range(self.length):
-            pointer = pointer.next
             if pointer == value:
                 print(i)
+            pointer = pointer.next
 
 
     def __str__(self):
