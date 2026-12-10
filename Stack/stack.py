@@ -18,7 +18,10 @@ class Stack:
 
     def is_empty(self):
         return len(self.items) == 0
+    
     def __str__(self):
+        if self.is_empty():
+            ret
         values = [str(x) for x in reversed(self.items)]
         return '\n'.join(values)
 
