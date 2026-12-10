@@ -86,6 +86,9 @@ class CSLinkedList:     #creating a circular linked list with nothing
             pointer = pointer.next
         return False
 
+    def get(self,index):
+        pointer = self.head
+
 
     def __str__(self):
         temp_node = self.head
