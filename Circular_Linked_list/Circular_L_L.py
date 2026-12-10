@@ -50,6 +50,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
             new_node.next = self.head
             self.head = new_node
             self.tail.next = self.head
+        elif self.length == 0:
+            self.head = new_node
+            self.tail = new_node
+            self.tail.next = new_node
         else:
             for _ in range(index-1):
                 previous = previous.next
@@ -77,10 +81,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
 csLinkedList = CSLinkedList()
 # print(CSLinkedList.head)  # Output: None
+# csLinkedList.append(10)
+# csLinkedList.prepend(50)
 
-csLinkedList.append(10)
 
-csLinkedList.prepend(50)
 csLinkedList.insert(0,100)
 print(csLinkedList)
 
