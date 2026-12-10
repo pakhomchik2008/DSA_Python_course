@@ -107,15 +107,24 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
     def pop_first(self):
         pointer = self.head
-        self.head = self.head.next
-        self.tail = self.head
-        pointer.next = None
+        if self.length == 0:
+            return None
+        
+        if self.length == 1:
+            self.head = None
+            self.tail = None
+            return pointer
+        else:
+            self.head = self.head.next
+            self.tail = self.head
+            pointer.next = None
         self.length-=1
         return pointer.value
+        
 
     def pop_last(self):
         pointer = self.tail
-        
+
 
 
     def __str__(self):
