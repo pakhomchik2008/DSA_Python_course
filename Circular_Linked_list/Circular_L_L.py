@@ -94,17 +94,19 @@ class CSLinkedList:     #creating a circular linked list with nothing
 # print(CSLinkedList.head.value)  # Output: 10
 
 csLinkedList = CSLinkedList()
-# print(CSLinkedList.head)  # Output: None
 csLinkedList.append(10)
+print("After append:", csLinkedList.head.value)    # expected 10
+
 csLinkedList.prepend(50)
+print("After prepend:", csLinkedList.head.value)   # expected 50
+
 csLinkedList.append(100)
+print("After append:", csLinkedList.head.value)    # expected 50
 
+csLinkedList.insert(0, 2)
+print("After insert:", csLinkedList.head.value)    # expected 2
 
-csLinkedList.insert(0,2)
-
-# print(csLinkedList.tail.next.value)
-# print(csLinkedList.tail.value)
-print(csLinkedList.traverse())
+csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
