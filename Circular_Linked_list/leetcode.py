@@ -198,7 +198,7 @@ class CSLinkedList:
             curr = curr.next
             count+=1 
 
-        while curr!=se:
+        while curr!=self.head:
             second_list.append(curr.value)
             curr = curr.next
             count+=1
