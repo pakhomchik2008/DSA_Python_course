@@ -77,6 +77,9 @@ class CSLinkedList:     #creating a circular linked list with nothing
             if pointer == self.head:
                 print('None')
                 break
+    def search(self,value):
+        pointer = csLinkedList.traverse()
+        print(pointer)
 
     def __str__(self):
         temp_node = self.head
