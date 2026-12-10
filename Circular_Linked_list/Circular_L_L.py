@@ -72,9 +72,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def traverse(self):
         pointer = self.head
         while pointer is not None:
-            print(pointer.value)
+            print(pointer.value,end=' -> ')
             pointer = pointer.next
             if pointer == self.head:
+                print('None')
                 break
 
     def __str__(self):
