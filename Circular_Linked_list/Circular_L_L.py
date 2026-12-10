@@ -107,9 +107,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
     def pop_first(self):
         pointer = self.head
-        self.head = pointer.next
-        pointer = None
+        self.head = self.head.next
         self.tail = self.head
+        pointer.next = None
+        self.length-=1
+        return pointer.value
 
 
 
@@ -149,6 +151,7 @@ csLinkedList.traverse()  # expected: 2, 50, 10, 100 on separate lines
 
 csLinkedList.set(0,1001)
 print(csLinkedList)
+print(csLinkedList.pop_first())
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
 # Space Complexity: O(1) for both classes since we are only storing a single node or no nodes at all.
