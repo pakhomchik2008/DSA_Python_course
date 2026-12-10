@@ -81,8 +81,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
         pointer = self.head
         for i in range(self.length):
             if pointer == value:
-                print(i)
+                print('Found at index: ', i)
+                return True
             pointer = pointer.next
+        return False
 
 
     def __str__(self):
