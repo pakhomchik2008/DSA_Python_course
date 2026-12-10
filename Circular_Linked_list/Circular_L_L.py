@@ -124,6 +124,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
     def pop_last(self):
         pointer = self.tail
+        temp = self.head
+        while temp.next is not self.tail:
+            temp = temp.next
+        temp = self.tail
+        
 
 
 
