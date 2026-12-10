@@ -199,11 +199,13 @@ class CSLinkedList:
             curr = curr.next
             count+=1 
         
-        second_list.head = self.head
+        head2 = curr
+        second_list.head = curr
         while curr!=self.head:
             second_list.append(curr.value)
             curr = curr.next
             count+=1
+        second_list.tail = curr
         return first_list, second_list
 
 
