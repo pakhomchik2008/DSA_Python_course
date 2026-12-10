@@ -46,23 +46,27 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def insert(self,index,value):
         new_node = Node(value)
         previous = self.head
-        if index == 0:
+        if index>self.length or index<0:
+            raise Exception('index out of range')
+        if index == 0:  # index = 0, nothing in the LL 
             if self.length == 0:
                 self.head = new_node
                 self.tail = new_node
                 self.tail.next = new_node
-            else:
+            else: #if ll IS NOT EMPTY
                 new_node.next = self.head
                 self.head = new_node
-                self.tail.next = self.head       
-        else:
+                self.tail.next = self.head 
+        elif index == self.length: # if we insert the node which is the last element
+            self.tail.next = new_node
+            new_node.next = self.head
+            self.tail = new_node      
+        else:       # if we inseret somewhere in the middle and list is not empty 
             for _ in range(index-1):
                 previous = previous.next
             new_node.next = previous.next
             previous.next = new_node
-            self.tail.next = new_node
-            new_node.next = self.head
-            self.tail = new_node
+        
         self.length+=1
         
             
