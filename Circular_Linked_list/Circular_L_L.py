@@ -35,13 +35,14 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def prepend(self,value):
         new_node = Node(value)
         if self.length == 0:
-            self.head,self.tail = new_node
+            self.head = self.tail = new_node
             new_node.next = new_node
         
         else:
             new_node.next = self.head
             self.head = new_node
             self.tail.next = new_node
+        self.length+=1
 
     def insert(self,index,value):
         new_node = Node(value)
@@ -116,18 +117,15 @@ class CSLinkedList:     #creating a circular linked list with nothing
             return pointer
         else:
             self.head = self.head.next
-            self.tail = self.head
-            pointer.next = None
-        self.tail.next = self.head
+            self.tail.next = self.head
+        pointer.next = None
         self.length-=1
         return pointer.value
         
 
     def pop_last(self):
         if self.length == 1:
-            self.head = None
-            self.tail = None
-            return pointer
+            return self.pop_first
         if self.length == 0:
             return None
         else:
@@ -147,8 +145,8 @@ class CSLinkedList:     #creating a circular linked list with nothing
 
         elif index == 0:
             return self.pop_first()
-        elif index == self.length:
-            return self.pop_last
+        elif index == self.length1-1:
+            return self.pop_last()
         
         prev = self.get(index-1)
         pointer = prev.next
@@ -158,7 +156,8 @@ class CSLinkedList:     #creating a circular linked list with nothing
         return pointer
 
     def delete_all(self):
-        self.tail.next = None
+        if self.tail is not None:
+            self.tail.next = None
         self.head = None
         self.tail = None
         self.length == 0
