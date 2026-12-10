@@ -46,15 +46,17 @@ class CSLinkedList:     #creating a circular linked list with nothing
     def insert(self,index,value):
         new_node = Node(value)
         previous = self.head
-        for _ in range(index-1):
-            previous = previous.next
-        new_node.next = previous.next
-        previous.next = new_node
-        self.length+=1
         if index == 0:
             new_node.next = self.head
             self.head = new_node
             self.tail.next = self.head
+        else:
+            for _ in range(index-1):
+                previous = previous.next
+            new_node.next = previous.next
+            previous.next = new_node
+        self.length+=1
+        
             
 
     def __str__(self):
@@ -79,7 +81,7 @@ csLinkedList = CSLinkedList()
 csLinkedList.append(10)
 
 csLinkedList.prepend(50)
-csLinkedList.insert(2,10)
+csLinkedList.insert(0,100)
 print(csLinkedList)
 
 # Time Complexity: O(1) for both classes since we are just initializing the linked list with a single node or with nothing.
