@@ -15,6 +15,8 @@ class Stack:
         self.length = 0
     def push(self,element):
         self.items.append(element)
+    def __str__(self):
+        pass
 
 my_stack = Stack()
 
