@@ -19,14 +19,14 @@ class Stack:
     def is_empty(self):
         return len(self.items) == 0
     
-    def __str__(self):
+    def __str__(self):      #Time compl,space compl ---> O(N)
         if self.is_empty():
             return 'Stack is empty'
         values = [str(x) for x in reversed(self.items)]
         return '\n'.join(values)
 
-my_stack = Stack()
 
+my_stack = Stack()
 my_stack.push(10)
 my_stack.push(20)
-print(my_stack.items)
+print(my_stack)
