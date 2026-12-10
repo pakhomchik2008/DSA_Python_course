@@ -45,6 +45,7 @@ class CSLinkedList:
         elif pointer.value == value:
             prev.next = prev.next.next
             pointer.next = None
+        
 
         else:
             while pointer.value != value:
@@ -59,7 +60,7 @@ class CSLinkedList:
                 prev.next = prev.next.next
                 pointer.next = None
 
-        self.length -=1
+            self.length -=1
 
 
 
