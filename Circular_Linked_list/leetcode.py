@@ -40,9 +40,9 @@ class CSLinkedList:
             return None
         prev = self.head
         pointer = prev.next
-        if prev == value:
+        if prev.value == value:
             prev.next = None
-        elif pointer == value:
+        elif pointer.value == value:
             prev.next = prev.next.next
             pointer.next = None
 
@@ -55,10 +55,10 @@ class CSLinkedList:
             else:
                 return 'Value not in list'
         self.length -=1
-            
-            
-                
-                
+
+
+
+
 cs = CSLinkedList()
 cs.append(10)
 cs.append(20)
