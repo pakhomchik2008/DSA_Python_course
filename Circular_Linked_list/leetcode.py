@@ -36,33 +36,39 @@ class CSLinkedList:
         self.length += 1
     
     def delete_by_value(self, value):
+        if self.length == 0:
+            return None
         prev = self.head
         pointer = prev.next
         if prev.value == value:
-            self.head = prev.next
+            if self.length == 1:
+                self.head = None
+                self.tail = None
+            else:
+                self.head = prev.next
+                self.tail.next = self.head
             prev.next = None
-            self.tail.next = self.head
         elif pointer.value == value:
-            prev.next = prev.next.next
-            pointer.next = None
-        
-
-        else:
-            while pointer.value:
-                prev = prev.next
-                pointer = pointer.next
-            
+            prev.next = pointer.next
             if pointer == self.tail:
                 self.tail = prev
-                prev.next = None
+            pointer.next = None
+        else:
+            while pointer.value != value:
+                prev = pointer
+                pointer = pointer.next
+                if pointer == self.head:
+                    return 'Value not in list'
+
+            if pointer == self.tail:
+                self.tail = prev
                 self.tail.next = self.head
+                pointer.next = None
             else:
-                prev.next = prev.next.next
+                prev.next = pointer.next
                 pointer.next = None
 
-            self.length -=1
-
-
+        self.length -= 1
 
 
 cs = CSLinkedList()
