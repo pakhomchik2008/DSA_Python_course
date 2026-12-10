@@ -50,11 +50,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
             previous = previous.next
         new_node.next = previous.next
         previous.next = new_node
-            
-            
-            
-            
         self.length+=1
+        if index == 0:
+            new_node.next = self.head
+            self.head = new_node
         
             
 
