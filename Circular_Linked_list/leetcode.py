@@ -133,17 +133,79 @@ class CSLinkedList:
     #         pointer = pointer.next
     #     return seen
 
-    def count_nodes(self):
-        pointer = self.head
-        counter = 0
-        for _ in range(self.length):
-            counter+=1
-            pointer = pointer.next
-        return counter
+#     def count_nodes(self):
+#         pointer = self.head
+#         counter = 0
+#         for _ in range(self.length):
+#             counter+=1
+#             pointer = pointer.next
+#         return counter
+
+# cs = CSLinkedList()
+# cs.append(10)
+# cs.append(10)
+# cs.append(10)
+# cs.append(30)
+# print(cs.count_nodes())
+
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self.next = None
+
+    def __str__(self):
+        return str(self.value)
+
+class CSLinkedList:
+    def __init__(self):
+        self.head = None
+        self.tail = None
+        self.length = 0
+
+    def __str__(self):
+        temp_node = self.head
+        result = ''
+        while temp_node is not None:
+            result += str(temp_node.value)
+            temp_node = temp_node.next
+            if temp_node == self.head:  # Stop condition for circular list
+                break
+            result += ' -> '
+        return result
+
+    def append(self, value):
+        new_node = Node(value)
+        if self.length == 0:
+            self.head = new_node
+            self.tail = new_node
+            new_node.next = new_node
+        else:
+            self.tail.next = new_node
+            new_node.next = self.head
+            self.tail = new_node
+        self.length += 1
+
+    def split_list(self):
+        first_list = CSLinkedList
+        second_list = CSLinkedList
+        
+        mid = (self.length//2)
+        count = 1
+        curr = self.head
+        
+        while count<=mid:
+            first_list.append(curr.value)
+            curr = curr.next
+            count+=1 
+        return first_list
+
 
 cs = CSLinkedList()
 cs.append(10)
-cs.append(10)
-cs.append(10)
+cs.append(20)
 cs.append(30)
-print(cs.count_nodes())
+cs.append(40)
+cs.append(50)
+cs.append(60)
+print(cs)
+print(cs.split_list())
