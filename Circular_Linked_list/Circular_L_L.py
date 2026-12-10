@@ -127,8 +127,11 @@ class CSLinkedList:     #creating a circular linked list with nothing
         temp = self.head
         while temp.next is not self.tail:
             temp = temp.next
-        temp = self.tail
+        self.tail = temp
         self.tail.next = self.head
+        pointer.next = None
+        self.length-=1
+        return pointer
 
 
 
