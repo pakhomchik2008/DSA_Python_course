@@ -106,7 +106,10 @@ class CSLinkedList:     #creating a circular linked list with nothing
         return True
 
     def pop_first(self):
-        self.head = self.head.next
+        pointer = self.head
+        self.head = pointer.next
+        pointer = None
+        self.tail = self.head
 
 
 
