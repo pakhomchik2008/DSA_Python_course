@@ -36,38 +36,47 @@ class CSLinkedList:
         self.length += 1
     
     def delete_by_value(self, value):
+        # ADDED: guard for empty list
         if self.length == 0:
             return None
         prev = self.head
         pointer = prev.next
         if prev.value == value:
+            # ADDED: single node list -> head and tail become None
             if self.length == 1:
                 self.head = None
                 self.tail = None
             else:
                 self.head = prev.next
+                # ADDED: tail must point to new head, else circle breaks
                 self.tail.next = self.head
             prev.next = None
         elif pointer.value == value:
             prev.next = pointer.next
+            # ADDED: 2nd node is tail -> move tail back to prev
             if pointer == self.tail:
                 self.tail = prev
             pointer.next = None
         else:
+            # FIXED: was `while pointer.value:` (never compared with value)
             while pointer.value != value:
                 prev = pointer
                 pointer = pointer.next
+                # ADDED: wrapped around full circle -> value not found, stop infinite loop
                 if pointer == self.head:
                     return 'Value not in list'
 
             if pointer == self.tail:
+                # FIXED: was `prev = self.tail`, must move tail back
                 self.tail = prev
                 self.tail.next = self.head
+                # FIXED: was `prev.next = None` (broke circle), cut the removed node
                 pointer.next = None
             else:
                 prev.next = pointer.next
                 pointer.next = None
 
+        # FIXED: moved out of `else`, so length decreases in every delete branch
         self.length -= 1
 
 
