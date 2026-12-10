@@ -13,11 +13,15 @@ class Stack:
     def __init__(self):
         self.items = []
         self.length = 0
-    def push(self,element):
+
+    def push(self,element): #pushes el on the top of the stack
         self.items.append(element)
 
-    def is_empty(self):
+    def is_empty(self): #check whether is empty
         return len(self.items) == 0
+
+    def pop(self):      #pop element - removes element and returns it
+        return self.items.pop()
     
     def __str__(self):      #Time compl,space compl ---> O(N)
         if self.is_empty():
