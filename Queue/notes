@@ -17,3 +17,5 @@ isEmpty-> to check elements in the queue
 isFull -> inside enque -> check if the capacity is rich or no
 
 delete() - > deletion of entire list
+
+queue with fixed capacity
