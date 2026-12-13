@@ -65,6 +65,13 @@ class Queue:
             return True
         else:
             return False
+    def enqueue(self):
+        if self.isFull():
+            return 'cannopt mate'
+        elif self.top+1 == self.maxSize:
+            self.top = 0
+        else:
+            self.top += 1
 
 customQueue = Queue(3)
 print(customQueue.isEmpty())
