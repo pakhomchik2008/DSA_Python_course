@@ -93,6 +93,12 @@ class Queue:
                 self.items[start] = None
                 return firstElement
 
+    def peek(self):
+        if self.isEmpty():
+            return 'Nothing to dequeue'
+        else:
+            return self.items[self.start]
+
                 
 
 
@@ -101,5 +107,4 @@ customQueue.enqueue(1)
 customQueue.enqueue(5)
 customQueue.enqueue(2)
 print(customQueue.dequeue())
-
-print(customQueue)
+print(customQueue.peek())
