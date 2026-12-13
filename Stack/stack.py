@@ -67,6 +67,11 @@ class Stack:
         new_node.next = self.top
         self.top = new_node
         self.length+=1
+
+    def pop(self):
+        if self.top is None:
+            return None
+        
     
         
 
