@@ -72,4 +72,6 @@ class Stack:
 
 new_stack = Stack()
 new_stack.push(50)
+new_stack.push(1)
 print(new_stack.top.value)
+print(new_stack.top.next.value)
