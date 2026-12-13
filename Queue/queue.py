@@ -1,46 +1,48 @@
+# class Queue:
+#     def __init__(self):
+#         self.items = []
+
+#     def __str__(self):
+#         values = ''
+#         for item in self.items:
+#             values += str(item)
+#         return ' -> '.join(values)
+
+#     def isEmpty(self):
+#         if len(self.items) == 0:
+#             return True
+#         else:
+#             return False
+#     def enqueue(self,value): #insert at the end of the list
+#         self.items.append(value)
+#         return 'element is inserted at the end of the queue'
+#     def dequeue(self):
+#         if self.isEmpty():
+#             return 'it is empty'
+#         else:
+#             return self.items.pop(0) #0-because o is the lement of 1st element of the list
+
+#     def peek(self):
+#         if self.isEmpty():
+#             return 'list is empty'
+#         else:
+#             return self.items[0]
+
+#     def delete(self):
+#         self.items = None
+
+    
+# queue = Queue()
+# print(queue.isEmpty())
+# queue.enqueue(50)
+# queue.enqueue(1)
+# queue.enqueue(5)
+# queue.dequeue()
+# print(queue)
+
 class Queue:
-    def __init__(self):
-        self.items = []
-
-    def __str__(self):
-        values = ''
-        for item in self.items:
-            values += str(item)
-        return ' -> '.join(values)
-
-    def isEmpty(self):
-        if len(self.items) == 0:
-            return True
-        else:
-            return False
-    def enqueue(self,value): #insert at the end of the list
-        self.items.append(value)
-        return 'element is inserted at the end of the queue'
-    def dequeue(self):
-        if self.isEmpty():
-            return 'it is empty'
-        else:
-            return self.items.pop(0) #0-because o is the lement of 1st element of the list
-
-    def peek(self):
-        if self.isEmpty():
-            return 'list is empty'
-        else:
-            return self.items[0]
-
-    def delete(self):
-        self.items = None
-
-    
-
-
-    
-
-queue = Queue()
-print(queue.isEmpty())
-queue.enqueue(50)
-queue.enqueue(1)
-queue.enqueue(5)
-queue.dequeue()
-print(queue)
-
+    def __init__(self,maxSize):
+        self.items = maxSize *[None]
+        self.maxSize = maxSize
+        self.start = -1
+        self.top = -1
