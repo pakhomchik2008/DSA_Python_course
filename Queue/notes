@@ -13,3 +13,7 @@ if we ran deque in case of e,pty que -> t will raise an error
 peek -> same but the begginning of the queue wont be updated
 
 isEmpty-> to check elements in the queue
+
+isFull -> inside enque -> check if the capacity is rich or no
+
+delete() - > deletion of entire list
