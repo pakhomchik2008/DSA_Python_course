@@ -4,5 +4,6 @@ Example - mcdonalds, printer algotithms
 Implementation:
 - Python List
 - Quesue with capacity
-
 Linked List
+
+if we insert el it is inserted at the top if deque at the last
