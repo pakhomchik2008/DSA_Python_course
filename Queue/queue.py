@@ -28,6 +28,10 @@ class Queue:
         else:
             return self.items[0]
 
+    def delete(self):
+        self.items = None
+        
+
     
 
 queue = Queue()
