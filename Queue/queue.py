@@ -51,7 +51,7 @@ class Queue:
         result = ''
         for item in self.items:
             result += str(item)
-        return '->'.join(result)
+        return ' ->'.join(result)
 
     def isFull(self):
         if self.top +1 == self.start:
@@ -76,15 +76,29 @@ class Queue:
                 self.start = 0
         self.items[self.top] = value
         return 'element is inserted'
+
+    def dequeue(self,value):
+        if self.isEmpty():
+            return 'Nothing to dequeue'
+        else:
+            firstElement = self.items[self.start]
+            start = self.start
+            if self.start == self.top:
+                self.start = -1
+                self.top = -1
+            elif self.start +1 == self.maxSize:
+                self.start = 0
+            else:
+                self.start +=1
+                self.items[start] = None
+                return firstElement
+
                 
 
 
 customQueue = Queue(3)
 customQueue.enqueue(5)
 customQueue.enqueue(5)
-customQueue.enqueue(5)
-customQueue.enqueue(5)
-customQueue.enqueue(5)
-customQueue.enqueue(5)
 
-print(customQueue.isFull())
+
+print(customQueue)
