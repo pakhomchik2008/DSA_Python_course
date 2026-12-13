@@ -98,6 +98,13 @@ class Queue:
             return 'Nothing to dequeue'
         else:
             return self.items[self.start]
+    def delete(self):
+        self.items = self.maxSize *[None]
+        self.top = -1
+        self.start = -1
+    
+
+        
 
                 
 
@@ -108,3 +115,4 @@ customQueue.enqueue(5)
 customQueue.enqueue(2)
 print(customQueue.dequeue())
 print(customQueue.peek())
+print(customQueue.delete())
