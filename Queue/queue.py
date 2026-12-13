@@ -80,4 +80,11 @@ class Queue:
 
 
 customQueue = Queue(3)
-print(customQueue.isEmpty())
+customQueue.enqueue(5)
+customQueue.enqueue(5)
+customQueue.enqueue(5)
+customQueue.enqueue(5)
+customQueue.enqueue(5)
+customQueue.enqueue(5)
+
+print(customQueue.isFull())
