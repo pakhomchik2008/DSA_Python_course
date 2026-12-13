@@ -11,3 +11,5 @@ if we insert el it is inserted at the top if deque at the last
 if we ran deque in case of e,pty que -> t will raise an error
 
 peek -> same but the begginning of the queue wont be updated
+
+isEmpty-> to check elements in the queue
