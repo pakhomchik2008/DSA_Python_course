@@ -71,12 +71,13 @@ class Stack:
     def pop(self):
         if self.top is None:
             return None
-        
+        popped_node = self.top
+        self.top = self.top.next
+        self.length -= 1
+        return popped_node
     
-        
-
 new_stack = Stack()
 new_stack.push(50)
 new_stack.push(1)
 print(new_stack.top.value)
-print(new_stack.top.next.value)
+print(new_stack.pop().value)
