@@ -73,7 +73,7 @@ class Queue:
         else:
             self.top+=1
             if self.start == -1:
-                self.start == 0
+                self.start = 0
         self.items[self.top] == value
         return 'element is inserted'
                 
