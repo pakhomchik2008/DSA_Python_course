@@ -1,3 +1,5 @@
+# ---------------------------- Queue using simple Python list ----------------------
+
 # class Queue:
 #     def __init__(self):
 #         self.items = []
@@ -40,70 +42,91 @@
 # queue.dequeue()
 # print(queue)
 
+# ---------------------------- Circular Queue ----------------------
+
+# class Queue:
+#     def __init__(self,maxSize):
+#         self.items = maxSize *[None]
+#         self.maxSize = maxSize
+#         self.start = -1
+#         self.top = -1
+
+#     def __str__(self):
+#         result = ''
+#         for item in self.items:
+#             result += str(item)
+#         return ''.join(result)
+
+#     def isFull(self):
+#         if self.top +1 == self.start:
+#             return True
+#         elif self.start == 0 and self.top == self.maxSize-1:
+#             return True
+#         else:
+#             return False
+#     def isEmpty(self):
+#         if self.top == -1:
+#             return True
+#         else:
+#             return False
+#     def enqueue(self,value):
+#         if self.isFull():
+#             return 'stack is full'
+#         elif self.top+1 == self.maxSize:
+#             self.top = 0
+#         else:
+#             self.top+=1
+#             if self.start == -1:
+#                 self.start = 0
+#         self.items[self.top] = value
+#         return 'element is inserted'
+
+#     def dequeue(self):
+#         if self.isEmpty():
+#             return 'Nothing to dequeue'
+#         else:
+#             firstElement = self.items[self.start]
+#             start = self.start
+#             if self.start == self.top:
+#                 self.start = -1
+#                 self.top = -1
+#             elif self.start +1 == self.maxSize:
+#                 self.start = 0
+#             else:
+#                 self.start +=1
+#                 self.items[start] = None
+#                 return firstElement
+
+#     def peek(self):
+#         if self.isEmpty():
+#             return 'Nothing to dequeue'
+#         else:
+#             return self.items[self.start]
+#     def delete(self):
+#         self.items = self.maxSize *[None]
+#         self.top = -1
+#         self.start = -1
+
+# ---------------------------- Queue Linked List operations ----------------------
+
 class Queue:
-    def __init__(self,maxSize):
-        self.items = maxSize *[None]
-        self.maxSize = maxSize
-        self.start = -1
-        self.top = -1
+    def __init__(self,value =None):
+        self.value = value
+        self.next = None
 
     def __str__(self):
-        result = ''
-        for item in self.items:
-            result += str(item)
-        return ''.join(result)
+        return str(self.value)
 
-    def isFull(self):
-        if self.top +1 == self.start:
-            return True
-        elif self.start == 0 and self.top == self.maxSize-1:
-            return True
-        else:
-            return False
-    def isEmpty(self):
-        if self.top == -1:
-            return True
-        else:
-            return False
-    def enqueue(self,value):
-        if self.isFull():
-            return 'stack is full'
-        elif self.top+1 == self.maxSize:
-            self.top = 0
-        else:
-            self.top+=1
-            if self.start == -1:
-                self.start = 0
-        self.items[self.top] = value
-        return 'element is inserted'
+class LinkedList:
+    def __init__(self):
+        self.head = None
+        self.tail = None
 
-    def dequeue(self):
-        if self.isEmpty():
-            return 'Nothing to dequeue'
-        else:
-            firstElement = self.items[self.start]
-            start = self.start
-            if self.start == self.top:
-                self.start = -1
-                self.top = -1
-            elif self.start +1 == self.maxSize:
-                self.start = 0
-            else:
-                self.start +=1
-                self.items[start] = None
-                return firstElement
-
-    def peek(self):
-        if self.isEmpty():
-            return 'Nothing to dequeue'
-        else:
-            return self.items[self.start]
-    def delete(self):
-        self.items = self.maxSize *[None]
-        self.top = -1
-        self.start = -1
-
-    
+    def __iter__(self):
+        curNode = self.head
+        while curNode:
+            yield curNode
+            curNode = curNode.next
     
 
         
