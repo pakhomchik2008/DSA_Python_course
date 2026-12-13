@@ -65,6 +65,8 @@ class Stack:
     def push(self,value):
         new_node = Node(value)
         new_node.next = self.top
+        self.top = new_node
+        self.length+=1
         
 
 new_stack = Stack()
