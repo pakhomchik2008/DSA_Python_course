@@ -6,7 +6,7 @@ class Queue:
         values = ''
         for item in self.items:
             values += str(item)
-        return ''.join(values)
+        return ' -> '.join(values)
 
     def isEmpty(self):
         if len(self.items) == 0:
@@ -16,7 +16,20 @@ class Queue:
     def enqueue(self,value): #insert at the end of the list
         self.items.append(value)
         return 'element is inserted at the end of the queue'
+    def dequeue(self):
+        if self.isEmpty():
+            return 'it is empty'
+        else:
+            return self.items.pop(0) #0-because o is the lement of 1st element of the list
+        
+
     
 
 queue = Queue()
 print(queue.isEmpty())
+queue.enqueue(50)
+queue.enqueue(1)
+queue.enqueue(5)
+queue.dequeue()
+print(queue)
+
