@@ -73,6 +73,7 @@ class Stack:
             return None
         popped_node = self.top
         self.top = self.top.next
+        popped_node.next = None
         self.length -= 1
         return popped_node
     
