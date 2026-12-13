@@ -76,6 +76,8 @@ class Stack:
         popped_node.next = None
         self.length -= 1
         return popped_node
+    def peek(self):
+        return self.peek
     
 new_stack = Stack()
 new_stack.push(50)
