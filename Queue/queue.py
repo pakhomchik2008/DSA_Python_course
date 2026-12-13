@@ -21,7 +21,12 @@ class Queue:
             return 'it is empty'
         else:
             return self.items.pop(0) #0-because o is the lement of 1st element of the list
-        
+
+    def peek(self):
+        if self.isEmpty():
+            return 'list is empty'
+        else:
+            return self.items[0]
 
     
 
