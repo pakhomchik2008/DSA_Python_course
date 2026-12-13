@@ -1,2 +1,8 @@
 Uses FIFO - first in first out system
 Example - mcdonalds, printer algotithms
+
+Implementation:
+- Python List
+- Quesue with capacity
+
+Linked List
