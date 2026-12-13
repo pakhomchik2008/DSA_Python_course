@@ -46,3 +46,18 @@ class Queue:
         self.maxSize = maxSize
         self.start = -1
         self.top = -1
+
+    def __str__(self):
+        result = ''
+        for item in self.items():
+            result += str(item)
+        return '->'.join(result)
+
+    def isFull(self):
+        if self.top +1 == self.start:
+            return True
+        elif self.start == 0 and self.top == self.maxSize:
+            return True
+        else:
+            return False
+        
