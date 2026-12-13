@@ -56,7 +56,7 @@ class Queue:
     def isFull(self):
         if self.top +1 == self.start:
             return True
-        elif self.start == 0 and self.top == self.maxSize:
+        elif self.start == 0 and self.top == self.maxSize-1:
             return True
         else:
             return False
