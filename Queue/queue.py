@@ -196,3 +196,5 @@ customQueue.append(3)
 customQueue.append(4)
 
 print(customQueue)
+print(customQueue.popleft()) #2(first element) is removed and returned
+print(customQueue.clear())
