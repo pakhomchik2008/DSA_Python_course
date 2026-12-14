@@ -1,0 +1,5 @@
+Recursion = a wway of solving a problm by having a function calling itself
+example - russian doll
+
+-performing the same operation multiple times with different inputs
+- in every step we try smaller inputs to make problem smaller
