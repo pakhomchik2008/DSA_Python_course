@@ -41,4 +41,5 @@ Factorial
 -it is the product of all posotive integers less than or equal to n
 
 Step 1: Recursive case - the flow
-n! = n * (n-1) * (n-2) -> n! = n *(n-1)!
+n! = n * (n-1) * (n-2) -> n! = n * (n-1)!
+

@@ -15,12 +15,16 @@
 
 # print(poweOfTwo(5))
 
-def powerOfTwoIt(n):
-    i=0
-    power = 1
-    while i<n:
-        power = power * 2
-        i +=1
-    return power
+# def powerOfTwoIt(n):
+#     i=0
+#     power = 1
+#     while i<n:
+#         power = power * 2
+#         i +=1
+#     return power
 
-print(powerOfTwoIt(6))
+# print(powerOfTwoIt(6))
+
+def factorial(n):
+    return n * factorial(n-1)
+print(factorial(5))
