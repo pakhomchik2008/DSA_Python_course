@@ -143,7 +143,7 @@ class Queue:
             self.linkedlist.tail = new_node
         else:
             self.linkedlist.tail.next = new_node
-            self.tail = new_node
+            self.linkedlist.tail = new_node
 
     def isEmpty(self):
         if self.linkedlist.head.next == None:
