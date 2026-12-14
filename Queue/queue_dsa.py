@@ -203,14 +203,22 @@
 # LIFO queue - Stack
 # Priority queue 
 
-import queue as q
+# import queue as q
 
-customQueue = q.Queue(maxsize=3)
+# customQueue = q.Queue(maxsize=3)
+# customQueue.put(1)
+# customQueue.put(2)
+# customQueue.put(3)
+# print(customQueue.qsize())
+# print(customQueue.empty())
+# print(customQueue.full())
+# print(customQueue.get()) #return 1st element
+# print(customQueue.qsize())
+
+# -------------------------------------- Multiprocessing module ---------------
+
+from multiprocessing import Queue
+
+customQueue = Queue(maxsize=3)
 customQueue.put(1)
-customQueue.put(2)
-customQueue.put(3)
-print(customQueue.qsize())
-print(customQueue.empty())
-print(customQueue.full())
-print(customQueue.get()) #return 1st element
-print(customQueue.qsize())
+print(customQueue.get()) # like dequeue
