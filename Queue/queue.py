@@ -168,6 +168,10 @@ class Queue:
         else:
             return self.linkedlist.head
 
+    def delete(self):
+        self.linkedlist.head = None
+        self.linkedlist.tail = None
+
 
 customQueue = Queue()
 customQueue.enqueue(1)
