@@ -26,9 +26,11 @@
 # print(powerOfTwoIt(6))
 
 
-import sys 
-sys.setrecursionlimit(1000)
 def factorial(n):
-    print(n)
-    return n * factorial(n-1)
-factorial(3)
+    if n in [0,1]:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+
+print(factorial(4))
