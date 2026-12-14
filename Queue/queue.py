@@ -109,7 +109,7 @@
 
 # ---------------------------- Queue Linked List operations ----------------------
 
-class Queue:
+class Node:
     def __init__(self,value =None):
         self.value = value
         self.next = None
@@ -131,18 +131,41 @@ class LinkedList:
 class Queue:
     def __init__(self):
         self.linkedlist = LinkedList()
+
+    def __str__(self):
+        values = [str(x) for x in self.linkedlist]
+        return ' '.join(values)  
+
+    def enqueue(self,value):
+        new_node = Node(value)
+        if self.linkedlist.head == None:
+            self.linkedlist.head = new_node
+            self.linkedlist.tail = new_node
+        else:
+            self.linkedlist.tail.next = new_node
+            self.tail = new_node
+
+    def isEmpty(self):
+        if self.linkedlist.head.next == None:
+            return True
+        else:
+            return False
         
-    
+    def dequeue(self):
+        if self.isEmpty():
+            return 'nothing to dequeue'
+        else:
+            popped_node = self.linkedlist.head
+            if self.linkedlist.tail == popped_node:
+                self.linkedlist.head = None
+                self.linkedlist.tail = None
+            else:
+                self.linkedlist.head = self.linkedlist.head.next
+            return popped_node
 
-        
 
-                
-
-
-customQueue = Queue(3)
+customQueue = Queue()
 customQueue.enqueue(1)
 customQueue.enqueue(5)
 customQueue.enqueue(2)
-print(customQueue.dequeue())
-print(customQueue.peek())
-print(customQueue.delete())
+print(customQueue)
