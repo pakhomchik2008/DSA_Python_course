@@ -32,7 +32,7 @@ class MultiStack:
             return 'stack is empty'
         else:
             value = self.custList(self.indexOftop(stacknum))
-            self.custList(self.indexOftop(stacknum)) = 0
+            self.custList(self.indexOftop(stacknum)) == 0
             self.sizes[stacknum]-=1
             return value
     def peek(self,stacknum):
@@ -41,3 +41,6 @@ class MultiStack:
         else:
             value = self.custList[self.indexOftop(stacknum)]
             return value
+
+customStack = MultiStack()
+print(customStack.isFull(0))
