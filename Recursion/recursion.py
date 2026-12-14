@@ -1,7 +1,16 @@
-def recursivemethod(n):
-    if n<1:
-        print('n is less that 1')
+# def recursivemethod(n):
+#     if n<1:
+#         print('n is less that 1')
+#     else:
+#         recursivemethod(n-1)
+#         print(n)
+# recursivemethod(1)
+
+def poweOfTwo(n):
+    if n==0:
+        return 1
     else:
-        recursivemethod(n-1)
-        print(n)
-recursivemethod(1)
+        power = poweOfTwo(n-1)
+        return power*2
+
+print(poweOfTwo(5))
