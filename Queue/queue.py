@@ -185,19 +185,24 @@
 # - popleft()
 # - clear()
 
-from collections import deque
+# from collections import deque
 
-customQueue = deque(maxlen=3)
+# customQueue = deque(maxlen=3)
 
-customQueue.append(1)   #is overwriten
-customQueue.append(2)
-customQueue.append(3)
-customQueue.append(4)
+# customQueue.append(1)   #is overwriten
+# customQueue.append(2)
+# customQueue.append(3)
+# customQueue.append(4)
 
-print(customQueue)
-print(customQueue.popleft()) #2(first element) is removed and returned
-print(customQueue.clear())
+# print(customQueue)
+# print(customQueue.popleft()) #2(first element) is removed and returned
+# print(customQueue.clear())
 
+# -----------------------------------------------------------------
 # FIFO queue
 # LIFO queue - Stack
 # Priority queue 
+
+import queue as q
+customQueue = q.Queue(maxsize=3)
+print(customQueue.qsize())
