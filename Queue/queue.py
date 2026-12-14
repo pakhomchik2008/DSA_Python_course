@@ -172,13 +172,27 @@
 #         self.linkedlist.head = None
 #         self.linkedlist.tail = None
 
+# customQueue = Queue()
+# customQueue.enqueue(1)
+# customQueue.enqueue(5)
+# customQueue.enqueue(2)
+# print(customQueue.peek())
+# print(customQueue)
 
 # ---------------------------- Python Queue Modules ----------------------
+# - degue()
+# - append()
+# - popleft()
+# - clear()
+
+from collections import deque
+
+customQueue = deque(maxlen=3)
 
 
-customQueue = Queue()
-customQueue.enqueue(1)
-customQueue.enqueue(5)
-customQueue.enqueue(2)
-print(customQueue.peek())
+customQueue.append(1)   #is overwriten
+customQueue.append(2)
+customQueue.append(3)
+customQueue.append(4)
+
 print(customQueue)
