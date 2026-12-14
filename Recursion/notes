@@ -18,3 +18,6 @@ the prominent usage of recursion in data structures like trees and graphs
 interviews
 
 it is used in many algorithms (divide and conquer,greedy and dynamic programming)
+
+how recursion works?
+a method calls itself
