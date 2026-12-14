@@ -4,4 +4,4 @@ def recursivemethod(n):
     else:
         recursivemethod(n-1)
         print(n)
-recursivemethod(5)
+recursivemethod(1)
