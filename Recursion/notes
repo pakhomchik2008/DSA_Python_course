@@ -3,3 +3,12 @@ example - russian doll
 
 -performing the same operation multiple times with different inputs
 - in every step we try smaller inputs to make problem smaller
+
+why recursion? 
+1.recursion thinking is really important to programming and it helps u break down bih problems into smaller ones and easier to use
+- when do we choose recursion?
+If u can divine the problem into similar sub problems
+design an algorithm to compute nth
+write code to list the n
+implement a method to compute all
+practice
