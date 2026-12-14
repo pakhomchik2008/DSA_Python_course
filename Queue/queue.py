@@ -164,11 +164,14 @@ class Queue:
             return popped_node
     def peek(self):
         if self.isEmpty():
-            return 'there is not '
+            return 'there is nothing to peek '
+        else:
+            return self.linkedlist.head
 
 
 customQueue = Queue()
 customQueue.enqueue(1)
 customQueue.enqueue(5)
 customQueue.enqueue(2)
+print(customQueue.peek())
 print(customQueue)
