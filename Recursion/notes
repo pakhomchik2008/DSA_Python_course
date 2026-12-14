@@ -44,3 +44,5 @@ Step 1: Recursive case - the flow
 n! = n * (n-1) * (n-2) -> n! = n * (n-1)!
 
 Step 2: Base case - the stopping criterion
+
+Step 3: Unintentional case - the constraint
