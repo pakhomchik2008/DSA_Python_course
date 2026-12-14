@@ -30,3 +30,8 @@ when to use recursion?
 - when we need a quick working solution instead of efficient one
 - when traverse a tree
 - preorder tree traversal
+
+when to avoid it?
+-if time and space cimplexity matters for us
+- recursion uses more emory.If we use embedded memory.For ex: an application that takes more memory in the phone is not efficient
+-recursion can be slow
