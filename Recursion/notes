@@ -27,3 +27,4 @@ when to use recursion?
 
 - when we can easily breakdown a problem into similar subproblem
 - when we are fine with extra overhead (both time and space) that comes with it
+- when we need a quick working solution instead of efficient one
