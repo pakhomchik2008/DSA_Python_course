@@ -18,7 +18,5 @@ class MultiStack:
             return False
 
     def indexOftop(self,stacknum):
-        if self.isEmpty():
-            return 'nothing to return'
-        else:
-            return self.
+        offset = stacknum * self.stacksize
+        return offset + self.sizes[stacknum]-1
