@@ -197,7 +197,11 @@ def deleteNodeBT(rootNode, node):
         customQueue = queue.Queue()
         customQueue.enqueue(rootNode)
         while not(customQueue.isEmpty()):
-            ro
+            root = customQueue.dequeue()
+            if root.value.data == node:
+                dNode = getDeepest(rootNode)
+                root.value.data = dNode.data
+                deleteDeepest(rootNode,dNode)
 
 
 # LevelOrder(newBT)  
