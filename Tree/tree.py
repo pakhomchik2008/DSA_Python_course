@@ -150,6 +150,22 @@ def insertNodeBT(rootNode, newNode):
                 root.value.rightChild = newNode
                 return 'Success'
 
+def getDeepest(rootNode):
+    if not rootNode:
+        return
+    else:
+        customQueue = queue.Queue()
+        customQueue.enqueue(rootNode)
+        while not customQueue.isEmpty():
+            root = customQueue.dequeue()
+            if root.value.leftChild is not None:
+                customQueue.enqueue(root.value.leftChild)
+            if root.value.rightChild is not None:
+                customQueue.enqueue(root.value.rightChild)
+        deepestNode = root.value.data
+        return deepestNode
+
+
 # LevelOrder(newBT)  
 # print(searchBT(newBT,'Tesa') )
 # preOrderTraversal(newBT)
@@ -157,6 +173,8 @@ def insertNodeBT(rootNode, newNode):
 # postOrder(newBT)
 # gleborder(newBT)
 
-newN = TreeNode('cola')
-print(insertNodeBT(newBT, newN))
-LevelOrder(newN)
+# newN = TreeNode('cola')
+# print(insertNodeBT(newBT, newN))
+# LevelOrder(newN)
+
+print(getDeepest(newBT))
