@@ -146,10 +146,7 @@ class Queue:
             self.linkedlist.tail = new_node
 
     def isEmpty(self):
-        if self.linkedlist.head.next == None:
-            return True
-        else:
-            return False
+        return self.linkedlist.head.next is None
         
     def dequeue(self):
         if self.isEmpty():
