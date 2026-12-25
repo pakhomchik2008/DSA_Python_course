@@ -188,7 +188,17 @@ def deleteDeepest(rootNode, dNode):
                     return
                 else:
                     customQueue.enqueue(root.value.leftChild)
-            
+
+
+def deleteNodeBT(rootNode, node):
+    if not rootNode:
+        return 'Bt doesnt exist'
+    else:
+        customQueue = queue.Queue()
+        customQueue.enqueue(rootNode)
+        while not(customQueue.isEmpty()):
+            ro
+
 
 # LevelOrder(newBT)  
 # print(searchBT(newBT,'Tesa') )
@@ -201,6 +211,8 @@ def deleteDeepest(rootNode, dNode):
 # print(insertNodeBT(newBT, newN))
 # LevelOrder(newN)
 
-newnode = getDeepest(newBT)
-deleteDeepest(newBT,newnode)
-LevelOrder(newBT)
+
+
+# newnode = getDeepest(newBT)
+# deleteDeepest(newBT,newnode)
+# LevelOrder(newBT)
