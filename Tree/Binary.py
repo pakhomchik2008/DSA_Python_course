@@ -5,6 +5,8 @@ class BinaryTree:
         self.maxSize = size
 
     def insert(self, value):
+        if len(self.customList+1) == self.maxSize: 
+            return 'finary tree is full'
         self.customList[self.lastUsedIndex]+1 = value
         self.customList+=1
         return 'value inserted'
@@ -15,7 +17,14 @@ class BinaryTree:
                 return 'Found'
         return 'not found'
 
-    
+    def preorder(self,index): 
+        if index>self.lastUsedIndex:
+            return 
+        print(self.customList[index])
+        self.preorder(index*2)
+        self.preorder(index*2 +1 )        
+
+
 
 
 newBT = BinaryTree(8)
