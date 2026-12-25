@@ -108,7 +108,7 @@ def LevelOrder(rootNode):
         customQueue.enqueue(rootNode)   # -----> O(1)
         while not(customQueue.isEmpty()):   # -----> O(n)
             root = customQueue.dequeue()
-            print(root.value)
+            print(root.value.data)
             if root.value.leftChild is not None:
                 customQueue.enqueue(root.value.leftChild)
             if root.value.rightChild is not None:
@@ -158,5 +158,5 @@ def insertNodeBT(rootNode, newNode):
 # gleborder(newBT)
 
 newN = TreeNode('cola')
-print(insertNodeBT(newN, 'pepsi'))
+print(insertNodeBT(newBT, newN))
 LevelOrder(newN)
