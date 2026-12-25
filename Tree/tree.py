@@ -113,7 +113,8 @@ def LevelOrder(rootNode):
                 customQueue.enqueue(root.value.leftChild)
             if root.value.rightChild is not None:
                 customQueue.enqueue(root.value.rightChild)
-                            
+
+
     
 
 LevelOrder(newBT)   
