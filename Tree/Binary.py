@@ -5,15 +5,15 @@ class BinaryTree:
         self.maxSize = size
 
     def insert(self, value):
-        if len(self.customList+1) == self.maxSize: 
+        if len(self.customList)+1 == self.maxSize: 
             return 'finary tree is full'
-        self.customList[self.lastUsedIndex]+1 = value
-        self.customList+=1
+        self.customList[self.lastUsedIndex+1] = value
+        self.lastUsedIndex+=1
         return 'value inserted'
 
     def search(self,nodeValue):
         for i in range(len(self.customList)):
-            if self.customList[i] == nodeValue:
+            if self.customList[i+1]== nodeValue:
                 return 'Found'
         return 'not found'
 
@@ -29,5 +29,9 @@ class BinaryTree:
 
 newBT = BinaryTree(8)
 newBT.insert('drinks')
-print(newBT.insert('hot'))
-print(newBT.insert('cold'))
+newBT.insert('hot')
+newBT.insert('cold')
+newBT.insert('tea')
+newBT.insert('coffee')
+
+newBT.preorder(1)
