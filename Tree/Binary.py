@@ -22,7 +22,14 @@ class BinaryTree:
             return 
         print(self.customList[index])
         self.preorder(index*2)
-        self.preorder(index*2 +1 )        
+        self.preorder(index*2 +1 )
+
+    def inorder(self,index):
+        if index>self.lastUsedIndex:
+            return
+        self.inorder(index*2)
+        print(self.customList[index])   # time complexity ----> O(n/2)
+        self.inorder(index*2+1)     
 
 
 
