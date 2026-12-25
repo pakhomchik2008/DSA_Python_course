@@ -100,5 +100,5 @@ def gleborder(rootNode):
     
 # preOrderTraversal(newBT)
 # inorder(newBT)
-# postOrder(newBT)
-gleborder(newBT)
+postOrder(newBT)
+# gleborder(newBT)
