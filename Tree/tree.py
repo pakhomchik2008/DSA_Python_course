@@ -54,6 +54,8 @@
 # preorder(newBT)
 
 
+
+import Queue.queue_dsa as queue
 class TreeNode:
     def __init__(self, data):
         self.data = data
@@ -94,9 +96,22 @@ def postOrder(rootNode):
 def gleborder(rootNode):
     if not rootNode:
         return
-    gleborder(rootNode.rightChild)
-    gleborder(rootNode.leftChild)
+    gleborder(rootNode.rightChild) # -----> O(n/2) --> total time complexity: O(n)
+    gleborder(rootNode.leftChild)    # ---> Space complexity: O(n)
     print(rootNode.data)
+
+def LevelOrder(rootNode):
+    if not rootNode:
+        return
+    else:
+        customQueue = queue.Queue()
+        customQueue.enqueue(rootNode)
+        while not(customQueue.isEmpty()):
+            root = customQueue.dequeue()
+            print(root.value.data)
+            if root.value.leftChild is not None:
+                customQueue.enqueue(root.value.leftChild)
+    
     
 # preOrderTraversal(newBT)
 # inorder(newBT)
