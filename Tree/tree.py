@@ -136,6 +136,20 @@ def insertNodeBT(rootNode, newNode):
         rootNode = newBT
     else:
         customQueue = queue.Queue()
+        customQueue.dequeue(rootNode)
+        while not customQueue.isEmpty():
+            root = customQueue.dequeue()
+            if root.value.leftChild is not None:
+                customQueue.enqueue(root.value.leftChild)
+            else:
+                root.value.leftChild = newNode
+                return 'Success'
+            if root.value.rightChild is not None:
+                customQueue.enqueue(root.value.rightChild)
+            else:
+                root.value.rightChild = newNode
+                return 'Success'
+
 # LevelOrder(newBT)  
 print(searchBT(newBT,'Tesa') )
 # preOrderTraversal(newBT)
