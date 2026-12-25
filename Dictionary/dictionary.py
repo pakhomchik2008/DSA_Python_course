@@ -116,7 +116,7 @@
 # ---------------------------------------- Dictionary Method -----------------------------
 
 # my_dict = {'name': 'Edy', 'age': 27, 'address': 'London'}
-
+# print(my_dict.pop('name','not'))
 #clear()
 # my_dict.clear()
 # print(my_dict)
@@ -221,3 +221,8 @@
 # above_25 = {city: temp for (city,temp) in city_temps.items() if temp>25}
 # print(above_25) # {'Paris': 29, 'London': 30}
 
+
+q2 = [{'role':1 , 'bravo': 45}, {'role':2 , 'udduf': 45}]
+# del q2[0]
+q2.pop(0)
+print(q2)

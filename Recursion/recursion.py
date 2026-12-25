@@ -37,10 +37,33 @@
 # print(factorial(10))
 
 
-def fibonacci(n):
-    assert n>=0 and int(n) == n, 'number must be pos and int'
-    if n in [0,1]:
-        return n
-    else:
-        return fibonacci(n-1) + fibonacci(n-2)
-print(fibonacci(-1))
+# def fibonacci(n):
+#     assert n>=0 and int(n) == n, 'number must be pos and int'
+#     if n in [0,1]:
+#         return n
+#     else:
+#         return fibonacci(n-1) + fibonacci(n-2)
+# print(fibonacci(-1))
+
+# def findMaxNumRec(sampleArr,n):
+#     if n ==1:
+#         return sampleArr[0]
+#     return max(sampleArr[n-1],findMaxNumRec(sampleArr,n-1))
+
+# time complexity ---> O(n)
+
+# def f(n):
+#     if n<=1:
+#         return 1
+#     return f(n-1) + f(n-1)
+# print(f(4))
+
+# time complexity ---> O(2^n)
+
+# ----------------------------------------------------------------------------------------
+print(5//10)
+assert n>=0 and int(n) = n, 'the number has to be a positive integer only'
+def sumOfTwoDigits(k):
+    if k == 0:
+        return 0
+    return int(k%10) + int(sumOfTwoDigits(k//10))

@@ -37,6 +37,7 @@ when to avoid it?
 -recursion can be slow
 
 How to write recursion in 3 steps?
+
 Factorial
 -it is the product of all posotive integers less than or equal to n
 
