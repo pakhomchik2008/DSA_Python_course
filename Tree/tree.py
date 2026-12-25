@@ -115,8 +115,9 @@ def LevelOrder(rootNode):
                 customQueue.enqueue(root.value.rightChild)
                             
     
-    
+
+LevelOrder(newBT)   
 # preOrderTraversal(newBT)
 # inorder(newBT)
-postOrder(newBT)
+# postOrder(newBT)
 # gleborder(newBT)
