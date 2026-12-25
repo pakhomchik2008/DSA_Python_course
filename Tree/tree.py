@@ -151,8 +151,12 @@ def insertNodeBT(rootNode, newNode):
                 return 'Success'
 
 # LevelOrder(newBT)  
-print(searchBT(newBT,'Tesa') )
+# print(searchBT(newBT,'Tesa') )
 # preOrderTraversal(newBT)
 # inorder(newBT)
 # postOrder(newBT)
 # gleborder(newBT)
+
+newN = TreeNode('cola')
+print(insertNodeBT(newN, 'pepsi'))
+LevelOrder(newN)
