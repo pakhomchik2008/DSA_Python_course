@@ -131,7 +131,11 @@ def searchBT(rootNode, nodeValue):
                 customQueue.enqueue(root.value.rightChild)
         return 'not found'
 
-
+def insertNodeBT(rootNode, newNode):
+    if not rootNode:
+        rootNode = newBT
+    else:
+        customQueue = queue.Queue()
 # LevelOrder(newBT)  
 print(searchBT(newBT,'Tesa') )
 # preOrderTraversal(newBT)
