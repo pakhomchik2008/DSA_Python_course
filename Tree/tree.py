@@ -105,8 +105,8 @@ def LevelOrder(rootNode):
         return
     else:
         customQueue = queue.Queue()
-        customQueue.enqueue(rootNode)
-        while not(customQueue.isEmpty()):
+        customQueue.enqueue(rootNode)   # -----> O(1)
+        while not(customQueue.isEmpty()):   # -----> O(n)
             root = customQueue.dequeue()
             print(root.value.data)
             if root.value.leftChild is not None:
