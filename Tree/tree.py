@@ -202,21 +202,13 @@ def deleteNodeBT(rootNode, node):
                 dNode = getDeepest(rootNode)
                 root.value.data = dNode.data
                 deleteDeepest(rootNode,dNode)
+                return 'success'
+            if root.value.leftChild is not None:
+                customQueue.enqueue(root.value.leftChild)
+            if root.value.rightChild is not None:
+                customQueue.enqueue(root.value.rightChild) 
+        return 'failed'
+    
 
-
-# LevelOrder(newBT)  
-# print(searchBT(newBT,'Tesa') )
-# preOrderTraversal(newBT)
-# inorder(newBT)
-# postOrder(newBT)
-# gleborder(newBT)
-
-# newN = TreeNode('cola')
-# print(insertNodeBT(newBT, newN))
-# LevelOrder(newN)
-
-
-
-# newnode = getDeepest(newBT)
-# deleteDeepest(newBT,newnode)
-# LevelOrder(newBT)
+deleteNodeBT(newBT,'Coffee')
+LevelOrder(newBT)
