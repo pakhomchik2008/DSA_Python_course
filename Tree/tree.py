@@ -172,7 +172,7 @@ def deleteDeepest(rootNode, dNode):
         customQueue = queue.Queue()
         customQueue.enqueue(rootNode)
         while not customQueue.isEmpty():
-            root = customQueue.dequeue 
+            root = customQueue.dequeue()
             if root.value is dNode:
                 root.value = None
                 return 'success'
