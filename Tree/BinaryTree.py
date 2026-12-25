@@ -21,7 +21,7 @@ newBT.rightChild = rightChild
 
 def preOrderTraversal(rootNode):
     if not rootNode:
-        return
+        returnif 
     print(rootNode.data)
     preOrderTraversal(rootNode.leftChild)
     preOrderTraversal(rootNode.rightChild)
