@@ -115,9 +115,25 @@ def LevelOrder(rootNode):
                 customQueue.enqueue(root.value.rightChild)
 
 
-    
+def searchBT(rootNode, nodeValue):
+    if not rootNode:
+        return
+    else:
+        customQueue = queue.Queue()
+        customQueue.enqueue(rootNode)
+        while not customQueue.isEmpty():
+            root = customQueue.dequeue()
+            if nodeValue == root.value.data:
+                return f'{root.value.data} is found'
+            if root.value.leftChild is not None:
+                customQueue.enqueue(root.value.leftChild)
+            if root.value.rightChild is not None:
+                customQueue.enqueue(root.value.rightChild)
+        return 'not found'
 
-LevelOrder(newBT)   
+
+# LevelOrder(newBT)  
+print(searchBT(newBT,'Tesa') )
 # preOrderTraversal(newBT)
 # inorder(newBT)
 # postOrder(newBT)
