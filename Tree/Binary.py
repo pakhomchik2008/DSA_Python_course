@@ -9,6 +9,13 @@ class BinaryTree:
         self.customList+=1
         return 'value inserted'
 
+    def search(self,nodeValue):
+        for i in range(len(self.customList)):
+            if self.customList[i] == nodeValue:
+                return 'Found'
+        return 'not found'
+
+    
 
 
 newBT = BinaryTree(8)
