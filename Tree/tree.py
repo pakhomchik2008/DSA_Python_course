@@ -108,7 +108,7 @@ def LevelOrder(rootNode):
         customQueue.enqueue(rootNode)   # -----> O(1)
         while not(customQueue.isEmpty()):   # -----> O(n)
             root = customQueue.dequeue()
-            print(root.value.data)
+            print(root.value)
             if root.value.leftChild is not None:
                 customQueue.enqueue(root.value.leftChild)
             if root.value.rightChild is not None:
@@ -136,7 +136,7 @@ def insertNodeBT(rootNode, newNode):
         rootNode = newBT
     else:
         customQueue = queue.Queue()
-        customQueue.dequeue(rootNode)
+        customQueue.enqueue(rootNode)
         while not customQueue.isEmpty():
             root = customQueue.dequeue()
             if root.value.leftChild is not None:
