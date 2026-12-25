@@ -208,7 +208,12 @@ def deleteNodeBT(rootNode, node):
             if root.value.rightChild is not None:
                 customQueue.enqueue(root.value.rightChild) 
         return 'failed'
-    
 
+
+
+def deleteBT(rootNode):
+    rootNode.data = None
+    rootNode.leftChild = None
+    rootNode.rightChild = None
 deleteNodeBT(newBT,'Coffee')
 LevelOrder(newBT)
