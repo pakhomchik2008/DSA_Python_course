@@ -66,6 +66,7 @@ def search(rootNode,node):
             search(rootNode.leftChild,node)
     else:
         if rootNode.rightChild.data == node:
+            
             return 'found'
         else:
             search(rootNode.rightChild,node)      
