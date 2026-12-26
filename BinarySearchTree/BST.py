@@ -60,12 +60,15 @@ def search(rootNode,node):
     if rootNode.data == node:
         return 'root is found'
     elif node<rootNode.data:
-        if node<rootNode.value.leftChild:
-            search(rootNode.leftChild,node)
+        if rootNode.leftChild.data == node:
+            return 'found'
         else:
-            search(rootNode.rightChild,node)
-    if node > rootNode.data:
-            search(rootNode.rightChild,node)
+            search(rootNode.leftChild,node)
+    else:
+        if rootNode.rightChild.data == node:
+            return 'found'
+        else:
+            search(rootNode.rightChild,node)      
     return 'not found'
         
 
