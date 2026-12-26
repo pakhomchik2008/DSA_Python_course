@@ -71,9 +71,17 @@ def search(rootNode,node):
         else:
             search(rootNode.rightChild,node)      
     
+def minimumValue(bstNode):
+    curr = bstNode
+    while curr.leftChild is not None:
+        curr = curr.leftChild
+    return curr
 
-
-newBST = BSTNode(1)
+def deleteNode(rootNode,nodeValue):
+    if rootNode is None:
+        return rootNode
+    
+newBST = BSTNode(None)
 insert(newBST,70)
 insert(newBST,60)
 insert(newBST,50)
@@ -82,3 +90,5 @@ insert(newBST,10)
 insert(newBST,5)
 levelorder(newBST)
 print(search(newBST,30))
+
+print(minimumValue(newBST))
