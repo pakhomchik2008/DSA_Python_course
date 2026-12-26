@@ -46,8 +46,10 @@ class BinaryTree:
         for i in range(self.lastUsedIndex+1):
             if self.customList[i] == node:
                 self.customList[self.lastUsedIndex] == self.customList[i]
-                del self.customList[i]
-
+                self.customList[self.lastUsedIndex] = None
+                self.lastUsedIndex-=1
+                return 'noded has been successfully deleted'
+    
 
 
 newBT = BinaryTree(8)
