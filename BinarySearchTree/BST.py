@@ -58,16 +58,16 @@ def levelorder(rootNode):
 
 def search(rootNode,node):
     if rootNode.data == node:
-        return 'root is found'
+        print('root is found') 
     elif node<rootNode.data:
         if rootNode.leftChild.data == node:
-            return 'found'
+            print('found')
         else:
             search(rootNode.leftChild,node)
     else:
         if rootNode.rightChild.data == node:
-            
-            return 'found'
+
+            print('found')
         else:
             search(rootNode.rightChild,node)      
     
