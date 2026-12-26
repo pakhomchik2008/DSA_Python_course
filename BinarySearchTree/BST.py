@@ -106,7 +106,5 @@ insert(newBST,50)
 insert(newBST,30)
 insert(newBST,10)
 insert(newBST,5)
+deleteNode(newBST,70)
 levelorder(newBST)
-print(search(newBST,30))
-
-print(minimumValue(newBST))
