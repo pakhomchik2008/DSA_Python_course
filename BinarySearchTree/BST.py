@@ -95,6 +95,9 @@ def deleteNode(rootNode,nodeValue):
             rootNode = None
             return temp
         temp = minimumValue(rootNode.rightChild)
+        rootNode.data = temp.data
+        rootNode.rightChild = deleteNode(rootNode.rightChild, temp.data)
+    return rootNode
 
 newBST = BSTNode(None)
 insert(newBST,70)
