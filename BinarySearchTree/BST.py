@@ -1,7 +1,7 @@
 #   Created by Elshad Karimov 
 #   Copyright © 2020 AppMillers. All rights reserved.
 
-import QueueLinkedList as queue
+from Queue import queue_dsa as queue
 
 class BSTNode:
     def __init__(self, data):
@@ -123,6 +123,6 @@ insertNode(newBST,80)
 insertNode(newBST,100)
 insertNode(newBST,20)
 insertNode(newBST,40)
-deleteBST(newBST,70)
+deleteNode(newBST,70)
 levelOrderTraversal(newBST)
 
