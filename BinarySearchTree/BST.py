@@ -18,6 +18,13 @@ def insert(rootNode,node):
         else:
             insert(rootNode.rightChild, node)
     return 'node is inserted'
+
+def preorder(rootNode):
+    if not rootNode: 
+        return
+    print(rootNode.data)
+    preorder(rootNode.leftChild)
+    preorder(rootNode.rightchild)
         
 newBST = BSTNode(1)
 insert(newBST,70)

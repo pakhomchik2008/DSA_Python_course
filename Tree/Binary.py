@@ -54,6 +54,7 @@ class BinaryTree:
     def deleteBT(self):
         self.customList = None
         return ' BT has been successfully deleted'
+
 newBT = BinaryTree(8)
 newBT.insert('drinks')
 newBT.insert('hot')
