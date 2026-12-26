@@ -43,13 +43,13 @@ class BinaryTree:
 
 
     def deleteNode(self,node):
-        for i in range(self.lastUsedIndex+1):
+        for i in range(1,self.lastUsedIndex+1):
             if self.customList[i] == node:
-                self.customList[self.lastUsedIndex] == self.customList[i]
+                self.customList[i] == self.customList[self.lastUsedIndex]
                 self.customList[self.lastUsedIndex] = None
                 self.lastUsedIndex-=1
-                return 'noded has been successfully deleted'
-    
+                return 'node has been successfully deleted'
+
 
 
 newBT = BinaryTree(8)
@@ -58,5 +58,8 @@ newBT.insert('hot')
 newBT.insert('cold')
 newBT.insert('tea')
 newBT.insert('coffee')
+
+newBT.deleteNode('tea')
+
 
 newBT.preorder(1)
