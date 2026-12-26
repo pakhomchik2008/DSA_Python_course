@@ -69,8 +69,7 @@ def search(rootNode,node):
             return 'found'
         else:
             search(rootNode.rightChild,node)      
-    return 'not found'
-        
+    
 
 
 newBST = BSTNode(1)
