@@ -42,3 +42,8 @@ what is a binary search tree?
 - in the right subtree the value of a node greater than its parent nodes value
 
 it performs faster than binary tree when inserting ad deleting nodes
+
+
+DFS - preorder , inorder,postorder
+
+BFS - Level order(queue, FIFO)
