@@ -28,8 +28,19 @@ class BinaryTree:
         if index>self.lastUsedIndex:
             return
         self.inorder(index*2)
-        print(self.customList[index])   # time complexity ----> O(n/2)
-        self.inorder(index*2+1)     
+        print(self.customList[index])   # time complexity ----> O(n)
+        self.inorder(index*2+1)  
+    def postorder(self,index):
+        if index>self.lastUsedIndex:
+            return
+        self.postorder(index*2)
+        self.postorder(index*2+1)
+        print(self.customList[index])
+
+    def levelOrder(self,index):
+        for i in range(index,self.lastUsedIndex+1):
+            print(self.customList[i])
+            
 
 
 
