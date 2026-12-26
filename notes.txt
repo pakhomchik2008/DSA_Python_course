@@ -47,3 +47,6 @@ it performs faster than binary tree when inserting ad deleting nodes
 DFS - preorder , inorder,postorder
 
 BFS - Level order(queue, FIFO)
+
+AVL tree is a self-balancing BST Binary Search tree where the difference
+between heights of left adn right subtrees cannot be more tha. one for all nodes
