@@ -101,6 +101,13 @@ def deleteNode(rootNode,nodeValue):
         rootNode.rightChild = deleteNode(rootNode.rightChild, temp.data)
     return rootNode
 
+def deleteBST(rootNode): 
+    rootNode = None
+    rootNode.leftChild = None
+    rootNode.rightChild = None
+    return 'BST deleted'
+
+
 newBST = BSTNode(None)
 insert(newBST,70)
 insert(newBST,60)
@@ -108,5 +115,5 @@ insert(newBST,50)
 insert(newBST,30)
 insert(newBST,10)
 insert(newBST,5)
-deleteNode(newBST,5)
+deleteBST(newBST)
 levelorder(newBST)
