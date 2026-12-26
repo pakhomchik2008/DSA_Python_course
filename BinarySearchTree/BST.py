@@ -12,10 +12,10 @@ def insert(rootNode,node):
             rootNode.leftChild = BSTNode(node)
         else:
             insert(rootNode.leftChild, node)
-        if rootNode.rightChild is None:
-            rootNode.rightChild = BSTNode(node)
-        else:
-            insert(rootNode.rightChild, node)
+    elif rootNode.rightChild is None:
+        rootNode.rightChild = BSTNode(node)
+    else:
+        insert(rootNode.rightChild, node)
     return 'node is inserted'
         
 newBST = BSTNode(1)
