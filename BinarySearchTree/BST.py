@@ -7,15 +7,16 @@ class BSTNode:
 def insert(rootNode,node):
     if rootNode.data is None:
         rootNode.data = node
-    elif node<rootNode.data:
+    elif node<=rootNode.data:
         if rootNode.leftChild is None:
             rootNode.leftChild = BSTNode(node)
         else:
             insert(rootNode.leftChild, node)
-    elif rootNode.rightChild is None:
-        rootNode.rightChild = BSTNode(node)
     else:
-        insert(rootNode.rightChild, node)
+        if rootNode.rightChild is None:
+            rootNode.rightChild = BSTNode(node)
+        else:
+            insert(rootNode.rightChild, node)
     return 'node is inserted'
         
 newBST = BSTNode(1)
