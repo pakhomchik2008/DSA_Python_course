@@ -24,7 +24,7 @@ def preorder(rootNode):
         return
     print(rootNode.data)
     preorder(rootNode.leftChild)
-    preorder(rootNode.rightchild)
+    preorder(rootNode.rightChild)
 
 def inorder(rootNode):
     if not rootNode:
@@ -36,8 +36,8 @@ def inorder(rootNode):
 def postorder(rootNode):
     if not rootNode: 
         return
-    preorder(rootNode.leftChild)
-    preorder(rootNode.rightChild)
+    postorder(rootNode.leftChild)
+    postorder(rootNode.rightChild)
     print(rootNode.data)
 
 
