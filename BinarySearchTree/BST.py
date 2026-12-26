@@ -51,9 +51,9 @@ def levelorder(rootNode):
         while not(customqueue.isEmpty()):
             root = customqueue.dequeue()
             print(root.value.data)
-            if root.leftChild is not None:
+            if root.value.leftChild is not None:
                 customqueue.enqueue(root.value.leftChild)
-            if root.rightChild is not None:
+            if root.value.rightChild is not None:
                 customqueue.enqueue(root.value.rightChild)
         
 newBST = BSTNode(1)
