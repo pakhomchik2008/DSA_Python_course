@@ -55,7 +55,21 @@ def levelorder(rootNode):
                 customqueue.enqueue(root.value.leftChild)
             if root.value.rightChild is not None:
                 customqueue.enqueue(root.value.rightChild)
+
+def search(rootNode,node):
+    if rootNode.data == node:
+        return 'root is found'
+    elif node<rootNode.data:
+        if node<rootNode.value.leftChild:
+            search(rootNode.leftChild,node)
+        else:
+            search(rootNode.rightChild,node)
+    if node > rootNode.data:
+            search(rootNode.rightChild,node)
+    return 'not found'
         
+
+
 newBST = BSTNode(1)
 insert(newBST,70)
 insert(newBST,60)
@@ -64,3 +78,4 @@ insert(newBST,30)
 insert(newBST,10)
 insert(newBST,5)
 levelorder(newBST)
+print(search(newBST,30))

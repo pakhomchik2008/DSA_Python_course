@@ -30,6 +30,7 @@ class BinaryTree:
         self.inorder(index*2)
         print(self.customList[index])   # time complexity ----> O(n)
         self.inorder(index*2+1)  
+        
     def postorder(self,index):
         if index>self.lastUsedIndex:
             return
