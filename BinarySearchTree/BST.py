@@ -82,6 +82,7 @@ def deleteNode(rootNode,nodeValue):
         return rootNode
     if nodeValue<rootNode.data:
         rootNode.leftChild = deleteNode(rootNode.leftChild, nodeValue)
+        
     elif nodeValue>rootNode.data:
         rootNode.rightChild = deleteNode(rootNode.rightChild, nodeValue)
     else: 
@@ -94,6 +95,7 @@ def deleteNode(rootNode,nodeValue):
             temp = rootNode.leftChild
             rootNode = None
             return temp
+        
         temp = minimumValue(rootNode.rightChild)
         rootNode.data = temp.data
         rootNode.rightChild = deleteNode(rootNode.rightChild, temp.data)
