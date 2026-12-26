@@ -39,9 +39,15 @@ class BinaryTree:
 
     def levelOrder(self,index):
         for i in range(index,self.lastUsedIndex+1):
-            print(self.customList[i])
-            
+            print(self.customList[i])   #Time,Space complexity O(n)
 
+    def deepestNode(self):
+        return[self.lastUsedIndex]
+    def deleteNode(self,node):
+        for i in range(self.lastUsedIndex+1):
+            if self.customList[i] == node:
+                self.customList[self.lastUsedIndex] == self.customList[i]
+                 
 
 
 
