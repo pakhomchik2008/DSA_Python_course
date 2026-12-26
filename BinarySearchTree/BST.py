@@ -80,7 +80,11 @@ def minimumValue(bstNode):
 def deleteNode(rootNode,nodeValue):
     if rootNode is None:
         return rootNode
-    
+    if nodeValue<rootNode.data:
+        deleteNode(rootNode.leftChild, nodeValue)
+    else:
+        deleteNode(rootNode.rightChild, nodeValue)
+
 newBST = BSTNode(None)
 insert(newBST,70)
 insert(newBST,60)
