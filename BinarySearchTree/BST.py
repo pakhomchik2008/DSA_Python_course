@@ -82,8 +82,17 @@ def deleteNode(rootNode,nodeValue):
         return rootNode
     if nodeValue<rootNode.data:
         rootNode.leftChild = deleteNode(rootNode.leftChild, nodeValue)
-    else:
+    elif nodeValue>rootNode.data:
         rootNode.rightChild = deleteNode(rootNode.rightChild, nodeValue)
+    else: 
+        if rootNode.leftChild is None:
+            temp = rootNode.rightChild
+            rootNode = None
+            return temp
+        if rootNode.leftChild is None:
+            temp = rootNode.rightChild
+            rootNode = None
+            return temp
 
 newBST = BSTNode(None)
 insert(newBST,70)
