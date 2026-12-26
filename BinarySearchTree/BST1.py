@@ -41,7 +41,7 @@ def postorder(rootNode):
     print(rootNode.data)
 
 
-import Queue.queue_dsa as queue
+from Queue import queue_dsa as queue
 def levelorder(rootNode):
     if not rootNode:
         return
