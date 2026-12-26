@@ -40,3 +40,5 @@ Tree Terminology
 what is a binary search tree?
 - in the left subtree the value of node is less than or qual to its parent node's value
 - in the right subtree the value of a node greater than its parent nodes value
+
+it performs faster than binary tree when inserting ad deleting nodes
