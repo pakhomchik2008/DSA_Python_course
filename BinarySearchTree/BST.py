@@ -25,6 +25,36 @@ def preorder(rootNode):
     print(rootNode.data)
     preorder(rootNode.leftChild)
     preorder(rootNode.rightchild)
+
+def inorder(rootNode):
+    if not rootNode:
+        return
+    inorder(rootNode.leftChild)
+    print(rootNode.data)
+    inorder(rootNode.rightChild)
+
+def postorder(rootNode):
+    if not rootNode: 
+        return
+    preorder(rootNode.leftChild)
+    preorder(rootNode.rightChild)
+    print(rootNode.data)
+
+
+import Queue.queue_dsa as queue
+def levelorder(rootNode):
+    if not rootNode:
+        return
+    else:
+        customqueue = queue.Queue()
+        customqueue.enqueue(rootNode)
+        while not(customqueue.isEmpty()):
+            root = customqueue.dequeue()
+            print(root.value.data)
+            if root.leftChild is not None:
+                customqueue.enqueue(root.value.leftChild)
+            if root.rightChild is not None:
+                customqueue.enqueue(root.value.rightChild)
         
 newBST = BSTNode(1)
 insert(newBST,70)
@@ -33,4 +63,4 @@ insert(newBST,50)
 insert(newBST,30)
 insert(newBST,10)
 insert(newBST,5)
-print(newBST.data)
+levelorder(newBST)
