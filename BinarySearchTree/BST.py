@@ -5,7 +5,7 @@ class BSTNode:
         self.rightChild = None
 
 def insert(rootNode,node):
-    if rootNode.data == None:
+    if rootNode.data is None:
         rootNode.data = node
     elif node<rootNode.data:
         if rootNode.leftChild is None:
