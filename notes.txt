@@ -54,3 +54,5 @@ between heights of left adn right subtrees cannot be more tha. one for all nodes
 AVL makes sure BST is balanced
 
 leaf ode doesnt come into play cause their heights 0 by default
+
+AVL makes tree balanced via rotation
