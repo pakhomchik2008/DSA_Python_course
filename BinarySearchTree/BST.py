@@ -1,91 +1,95 @@
-class BSTNode: 
-    def __init__(self,data):
+#   Created by Elshad Karimov 
+#   Copyright © 2020 AppMillers. All rights reserved.
+
+import QueueLinkedList as queue
+
+class BSTNode:
+    def __init__(self, data):
         self.data = data
         self.leftChild = None
         self.rightChild = None
 
-def insert(rootNode,node):
-    if rootNode.data is None:
-        rootNode.data = node
-    elif node<=rootNode.data:
+def insertNode(rootNode, nodeValue):
+    if rootNode.data == None:
+        rootNode.data = nodeValue
+    elif nodeValue <= rootNode.data:
         if rootNode.leftChild is None:
-            rootNode.leftChild = BSTNode(node)
+            rootNode.leftChild = BSTNode(nodeValue)
         else:
-            insert(rootNode.leftChild, node)
+            insertNode(rootNode.leftChild, nodeValue)
     else:
         if rootNode.rightChild is None:
-            rootNode.rightChild = BSTNode(node)
+            rootNode.rightChild = BSTNode(nodeValue)
         else:
-            insert(rootNode.rightChild, node)
-    return 'node is inserted'
+            insertNode(rootNode.rightChild, nodeValue)
+    return "The node has been successfully inserted"
 
-def preorder(rootNode):
-    if not rootNode: 
-        return
-    print(rootNode.data)
-    preorder(rootNode.leftChild)
-    preorder(rootNode.rightChild)
-
-def inorder(rootNode):
+def preOrderTraversal(rootNode):
     if not rootNode:
         return
-    inorder(rootNode.leftChild)
     print(rootNode.data)
-    inorder(rootNode.rightChild)
+    preOrderTraversal(rootNode.leftChild)
+    preOrderTraversal(rootNode.rightChild)
 
-def postorder(rootNode):
-    if not rootNode: 
+def inOrderTraversal(rootNode):
+    if not rootNode:
         return
-    postorder(rootNode.leftChild)
-    postorder(rootNode.rightChild)
+    inOrderTraversal(rootNode.leftChild)
+    print(rootNode.data)
+    inOrderTraversal(rootNode.rightChild)
+
+def postOrderTraversal(rootNode):
+    if not rootNode:
+        return
+    postOrderTraversal(rootNode.leftChild)
+    postOrderTraversal(rootNode.rightChild)
     print(rootNode.data)
 
-
-import Queue.queue_dsa as queue
-def levelorder(rootNode):
+def levelOrderTraversal(rootNode):
     if not rootNode:
         return
     else:
-        customqueue = queue.Queue()
-        customqueue.enqueue(rootNode)
-        while not(customqueue.isEmpty()):
-            root = customqueue.dequeue()
+        customQueue = queue.Queue()
+        customQueue.enqueue(rootNode)
+        while not(customQueue.isEmpty()):
+            root = customQueue.dequeue()
             print(root.value.data)
             if root.value.leftChild is not None:
-                customqueue.enqueue(root.value.leftChild)
+                customQueue.enqueue(root.value.leftChild)
             if root.value.rightChild is not None:
-                customqueue.enqueue(root.value.rightChild)
+                customQueue.enqueue(root.value.rightChild)
+            
 
-def search(rootNode,node):
-    if rootNode.data == node:
-        print('root is found') 
-    elif node<rootNode.data:
-        if rootNode.leftChild.data == node:
-            print('found')
+def searchNode(rootNode, nodeValue):
+    if rootNode.data == nodeValue:
+        print("The value is found")
+    elif nodeValue < rootNode.data:
+        if rootNode.leftChild.data == nodeValue:
+            print("The value is found")
         else:
-            search(rootNode.leftChild,node)
+            searchNode(rootNode.leftChild, nodeValue)
     else:
-        if rootNode.rightChild.data == node:
-
-            print('found')
+        if rootNode.rightChild.data == nodeValue:
+            print("The value is found")
         else:
-            search(rootNode.rightChild,node)      
-    
-def minimumValue(bstNode):
-    curr = bstNode
-    while curr.leftChild is not None:
-        curr = curr.leftChild
-    return curr
+            searchNode(rootNode.rightChild, nodeValue)
 
-def deleteNode(rootNode,nodeValue):
+
+def minValueNode(bstNode):
+    current = bstNode
+    while (current.leftChild is not None):
+        current = current.leftChild
+    return current
+
+
+def deleteNode(rootNode, nodeValue):
     if rootNode is None:
         return rootNode
-    if nodeValue<rootNode.data:
+    if nodeValue < rootNode.data:
         rootNode.leftChild = deleteNode(rootNode.leftChild, nodeValue)
-        
-    elif nodeValue>rootNode.data:
+    elif nodeValue > rootNode.data:
         rootNode.rightChild = deleteNode(rootNode.rightChild, nodeValue)
-    else: 
+    else:
         if rootNode.leftChild is None:
             temp = rootNode.rightChild
             rootNode = None
@@ -96,17 +100,29 @@ def deleteNode(rootNode,nodeValue):
             rootNode = None
             return temp
         
-        temp = minimumValue(rootNode.rightChild)
-        rootNode.data = temp.data
+        temp = minValueNode(rootNode.rightChild)
+        rootNode.data = temp.data 
         rootNode.rightChild = deleteNode(rootNode.rightChild, temp.data)
     return rootNode
 
+def deleteBST(rootNode):
+    rootNode.data = None
+    rootNode.leftChild = None
+    rootNode.rightChild = None
+    return "The BST has been successfully deleted"
+
+
+
 newBST = BSTNode(None)
-insert(newBST,70)
-insert(newBST,60)
-insert(newBST,50)
-insert(newBST,30)
-insert(newBST,10)
-insert(newBST,5)
-deleteNode(newBST,70)
-levelorder(newBST)
+insertNode(newBST, 70)
+insertNode(newBST,50)
+insertNode(newBST,90)
+insertNode(newBST, 30)
+insertNode(newBST,60)
+insertNode(newBST,80)
+insertNode(newBST,100)
+insertNode(newBST,20)
+insertNode(newBST,40)
+print(deleteBST(newBST))
+levelOrderTraversal(newBST)
+
